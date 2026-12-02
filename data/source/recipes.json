@@ -82159,6 +82159,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Small Desert Vase",
       "facility": "Build Menu",
       "materials": [
         {
@@ -82191,6 +82192,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Small Desert Vase"
+    ],
     "output": [
       "Small Desert Vase"
     ]
@@ -82203,6 +82207,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Medium Desert Vase",
       "facility": "Build Menu",
       "materials": [
         {
@@ -82235,6 +82240,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Medium Desert Vase"
+    ],
     "output": [
       "Medium Desert Vase"
     ]
@@ -82247,6 +82255,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Desert Vase Collection 02",
       "facility": "Build Menu",
       "materials": [
         {
@@ -82279,6 +82288,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Desert Vase Collection 02"
+    ],
     "output": [
       "Desert Vase Collection 02"
     ]
@@ -82291,6 +82303,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Rolled Moon Garou Carpet 01",
       "facility": "Build Menu",
       "materials": [
         {
@@ -82322,6 +82335,9 @@
     },
     "uses_facility": [
       "Build Menu"
+    ],
+    "uses_recipe": [
+      "PLAN: Rolled Moon Garou Carpet 01"
     ],
     "output": [
       "Rolled Moon Garou Carpet 01"
@@ -82384,6 +82400,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Moon Garou Sunshade 01",
       "facility": "Build Menu",
       "materials": [
         {
@@ -82424,6 +82441,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Moon Garou Sunshade 01"
+    ],
     "output": [
       "Moon Garou Sunshade 01"
     ]
@@ -82437,6 +82457,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Moon Garou Sunshade 02",
       "facility": "Build Menu",
       "materials": [
         {
@@ -82477,14 +82498,33 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Moon Garou Sunshade 02"
+    ],
     "output": [
       "Moon Garou Sunshade 02"
     ]
   },
   {
+    "uses_material": [
+      "Clay Vessel"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
     "json": {
+      "recipe": "PLAN: Large Desert Vase",
       "facility": "Build Menu",
-      "materials": [],
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Clay Vessel",
+          "link": "Clay Vessel",
+          "qty": "3",
+          "item": "Clay Vessel",
+          "image": "[[File:Clay Vessel.png|30px|link=Clay Vessel]]"
+        }
+      ],
       "skills": [
         {
           "name": "Construction",
@@ -82506,8 +82546,8 @@
     "uses_facility": [
       "Build Menu"
     ],
-    "uses_skill": [
-      "Construction"
+    "uses_recipe": [
+      "PLAN: Large Desert Vase"
     ],
     "output": [
       "Large Desert Vase"
@@ -82521,13 +82561,14 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Desert Vase Collection 04",
       "facility": "Build Menu",
       "materials": [
         {
-          "quantity": "",
+          "quantity": "38",
           "name": "Clay Vessel",
           "link": "Clay Vessel",
-          "qty": "",
+          "qty": "38",
           "item": "Clay Vessel",
           "image": "[[File:Clay Vessel.png|30px|link=Clay Vessel]]"
         }
@@ -82553,6 +82594,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Desert Vase Collection 04"
+    ],
     "output": [
       "Desert Vase Collection 04"
     ]
@@ -82565,13 +82609,14 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Desert Vase Collection 03",
       "facility": "Build Menu",
       "materials": [
         {
-          "quantity": "",
+          "quantity": "6",
           "name": "Clay Vessel",
           "link": "Clay Vessel",
-          "qty": "",
+          "qty": "6",
           "item": "Clay Vessel",
           "image": "[[File:Clay Vessel.png|30px|link=Clay Vessel]]"
         }
@@ -82597,6 +82642,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Desert Vase Collection 03"
+    ],
     "output": [
       "Desert Vase Collection 03"
     ]
@@ -82609,13 +82657,14 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Desert Vase Collection 01",
       "facility": "Build Menu",
       "materials": [
         {
-          "quantity": "",
+          "quantity": "6",
           "name": "Clay Vessel",
           "link": "Clay Vessel",
-          "qty": "",
+          "qty": "6",
           "item": "Clay Vessel",
           "image": "[[File:Clay Vessel.png|30px|link=Clay Vessel]]"
         }
@@ -82640,6 +82689,9 @@
     },
     "uses_facility": [
       "Build Menu"
+    ],
+    "uses_recipe": [
+      "PLAN: Desert Vase Collection 01"
     ],
     "output": [
       "Desert Vase Collection 01"
@@ -83163,6 +83215,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Moon Garou Armchair",
       "facility": "Build Menu",
       "materials": [
         {
@@ -83203,6 +83256,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Moon Garou Armchair"
+    ],
     "output": [
       "Moon Garou Armchair"
     ]
@@ -83219,6 +83275,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Moon Garou Table 02",
       "facility": "Build Menu",
       "materials": [
         {
@@ -83282,6 +83339,9 @@
     },
     "uses_facility": [
       "Build Menu"
+    ],
+    "uses_recipe": [
+      "PLAN: Moon Garou Table 02"
     ],
     "output": [
       "Moon Garou Table 02"
@@ -85507,6 +85567,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Moon Garou Carpet 01",
       "facility": "Build Menu",
       "materials": [
         {
@@ -85539,6 +85600,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Moon Garou Carpet 01"
+    ],
     "output": [
       "Moon Garou Carpet 01"
     ]
@@ -85551,6 +85615,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Moon Garou Carpet 02",
       "facility": "Build Menu",
       "materials": [
         {
@@ -85583,6 +85648,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Moon Garou Carpet 02"
+    ],
     "output": [
       "Moon Garou Carpet 02"
     ]
@@ -85595,6 +85663,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Rolled Moon Garou Carpet 02",
       "facility": "Build Menu",
       "materials": [
         {
@@ -85627,6 +85696,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Rolled Moon Garou Carpet 02"
+    ],
     "output": [
       "Rolled Moon Garou Carpet 02"
     ]
@@ -85639,6 +85711,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Standing Moon Garou Carpet 01",
       "facility": "Build Menu",
       "materials": [
         {
@@ -85671,6 +85744,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Standing Moon Garou Carpet 01"
+    ],
     "output": [
       "Standing Moon Garou Carpet 01"
     ]
@@ -85683,6 +85759,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Standing Moon Garou Carpet 02",
       "facility": "Build Menu",
       "materials": [
         {
@@ -85715,6 +85792,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Standing Moon Garou Carpet 02"
+    ],
     "output": [
       "Standing Moon Garou Carpet 02"
     ]
@@ -85727,6 +85807,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Coiled Desert Rope",
       "facility": "Build Menu",
       "materials": [
         {
@@ -85759,6 +85840,9 @@
     "uses_facility": [
       "Build Menu"
     ],
+    "uses_recipe": [
+      "PLAN: Coiled Desert Rope"
+    ],
     "output": [
       "Coiled Desert Rope"
     ]
@@ -85772,6 +85856,7 @@
       "Construction"
     ],
     "json": {
+      "recipe": "PLAN: Moon Garou Table 01",
       "facility": "Build Menu",
       "materials": [
         {
@@ -85794,7 +85879,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "40"
         }
       ],
       "outputs": [
@@ -85811,6 +85896,9 @@
     },
     "uses_facility": [
       "Build Menu"
+    ],
+    "uses_recipe": [
+      "PLAN: Moon Garou Table 01"
     ],
     "output": [
       "Moon Garou Table 01"
@@ -90937,77 +91025,6 @@
   },
   {
     "uses_material": [
-      "Undead Bone",
-      "Fine Cloth",
-      "Willow Logs",
-      "Ectoplasm"
-    ],
-    "uses_skill": [
-      "Construction"
-    ],
-    "json": {
-      "facility": "Build Menu",
-      "materials": [
-        {
-          "quantity": "2",
-          "name": "Undead Bone",
-          "link": "Undead Bone",
-          "qty": "2",
-          "item": "Undead Bone",
-          "image": "[[File:Undead Bone.png|30px|link=Undead Bone]]"
-        },
-        {
-          "quantity": "2",
-          "name": "Fine Cloth",
-          "link": "Fine Cloth",
-          "qty": "2",
-          "item": "Fine Cloth",
-          "image": "[[File:Fine Cloth.png|30px|link=Fine Cloth]]"
-        },
-        {
-          "quantity": "2",
-          "name": "Willow Logs",
-          "link": "Willow Logs",
-          "qty": "2",
-          "item": "Willow Logs",
-          "image": "[[File:Willow Logs.png|30px|link=Willow Logs]]"
-        },
-        {
-          "quantity": "2",
-          "name": "Ectoplasm",
-          "link": "Ectoplasm",
-          "qty": "2",
-          "item": "Ectoplasm",
-          "image": "[[File:Ectoplasm.png|30px|link=Ectoplasm]]"
-        }
-      ],
-      "skills": [
-        {
-          "name": "Construction",
-          "experience": "0"
-        }
-      ],
-      "outputs": [
-        "Mucher's Basket"
-      ],
-      "output": {
-        "quantity": "1",
-        "name": "Mucher's Basket",
-        "link": "Mucher's Basket",
-        "qty": "1",
-        "item": "Mucher's Basket",
-        "image": "[[File:Mucher's Basket.png|30px|link=Mucher's Basket]]"
-      }
-    },
-    "uses_facility": [
-      "Build Menu"
-    ],
-    "output": [
-      "Mucher's Basket"
-    ]
-  },
-  {
-    "uses_material": [
       "Coarse Thread",
       "Ash Logs"
     ],
@@ -95809,6 +95826,168 @@
     ],
     "output": [
       "Silver Penguin Miniature"
+    ]
+  },
+  {
+    "uses_material": [
+      "Coarse Thread",
+      "Ash Logs"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "recipe": "PLAN: Polar Bear Decorative Tapestry",
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Coarse Thread",
+          "link": "Coarse Thread",
+          "qty": "4",
+          "item": "Coarse Thread",
+          "image": "[[File:Coarse Thread.png|30px|link=Coarse Thread]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "2",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Polar Bear Tapestry"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Polar Bear Tapestry",
+        "link": "Polar Bear Tapestry",
+        "qty": 1,
+        "item": "Polar Bear Tapestry",
+        "image": "[[File:Polar Bear Tapestry.png|30px|link=Polar Bear Tapestry]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "uses_recipe": [
+      "PLAN: Polar Bear Decorative Tapestry"
+    ],
+    "output": [
+      "Polar Bear Tapestry"
+    ]
+  },
+  {
+    "uses_material": [
+      "Coarse Thread"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "recipe": "PLAN: Penguin Statue 01",
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "24",
+          "name": "Coarse Thread",
+          "link": "Coarse Thread",
+          "qty": "24",
+          "item": "Coarse Thread",
+          "image": "[[File:Coarse Thread.png|30px|link=Coarse Thread]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Penguin Statue 01"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Penguin Statue 01",
+        "link": "Penguin Statue 01",
+        "qty": 1,
+        "item": "Penguin Statue 01",
+        "image": "[[File:Penguin Statue 01.png|30px|link=Penguin Statue 01]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "uses_recipe": [
+      "PLAN: Penguin Statue 01"
+    ],
+    "output": [
+      "Penguin Statue 01"
+    ]
+  },
+  {
+    "uses_material": [
+      "Coarse Thread",
+      "Ash Logs"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "recipe": "PLAN: Penguin Decorative Tapestry",
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Coarse Thread",
+          "link": "Coarse Thread",
+          "qty": "4",
+          "item": "Coarse Thread",
+          "image": "[[File:Coarse Thread.png|30px|link=Coarse Thread]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "2",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Penguin Tapestry"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Penguin Tapestry",
+        "link": "Penguin Tapestry",
+        "qty": 1,
+        "item": "Penguin Tapestry",
+        "image": "[[File:Penguin Tapestry.png|30px|link=Penguin Tapestry]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "uses_recipe": [
+      "PLAN: Penguin Decorative Tapestry"
+    ],
+    "output": [
+      "Penguin Tapestry"
     ]
   }
 ]
