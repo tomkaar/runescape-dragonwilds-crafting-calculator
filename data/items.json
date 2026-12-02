@@ -61242,7 +61242,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Small Desert Vase"
+        ]
       }
     ],
     "skills": [
@@ -61282,7 +61284,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Medium Desert Vase"
+        ]
       }
     ],
     "skills": [
@@ -61322,7 +61326,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Desert Vase Collection 02"
+        ]
       }
     ],
     "skills": [
@@ -61362,7 +61368,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Rolled Moon Garou Carpet 01"
+        ]
       }
     ],
     "skills": [
@@ -61448,7 +61456,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Moon Garou Sunshade 01"
+        ]
       }
     ],
     "skills": [
@@ -61492,7 +61502,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Moon Garou Sunshade 02"
+        ]
       }
     ],
     "skills": [
@@ -61509,16 +61521,21 @@
     "image": "Large Desert Vase.png",
     "variants": [
       {
-        "id": "4f6bb1cf3a4f",
+        "id": "eb427374d343",
         "name": "Large Desert Vase",
         "image": "Large Desert Vase.png",
         "variantName": null,
         "recipe": {
-          "id": "e34d801141ce",
+          "id": "e4ad2a175df0",
           "facilities": [
             "Build Menu"
           ],
-          "materials": [],
+          "materials": [
+            {
+              "itemId": "clay-vessel",
+              "quantity": 3
+            }
+          ],
           "quantity": 1,
           "skills": [
             {
@@ -61527,7 +61544,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Large Desert Vase"
+        ]
       }
     ],
     "skills": [
@@ -61544,19 +61563,19 @@
     "image": "Desert Vase Collection 04.png",
     "variants": [
       {
-        "id": "2ff98b753d8f",
+        "id": "74eb60c78e2e",
         "name": "Desert Vase Collection 04",
         "image": "Desert Vase Collection 04.png",
         "variantName": null,
         "recipe": {
-          "id": "5f186b4ad0e3",
+          "id": "022acd7de661",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
               "itemId": "clay-vessel",
-              "quantity": 1
+              "quantity": 38
             }
           ],
           "quantity": 1,
@@ -61567,7 +61586,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Desert Vase Collection 04"
+        ]
       }
     ],
     "skills": [
@@ -61584,19 +61605,19 @@
     "image": "Desert Vase Collection 03.png",
     "variants": [
       {
-        "id": "f51ab978a990",
+        "id": "f2d5d92f0cfa",
         "name": "Desert Vase Collection 03",
         "image": "Desert Vase Collection 03.png",
         "variantName": null,
         "recipe": {
-          "id": "c6adfff8be84",
+          "id": "e17cb824128d",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
               "itemId": "clay-vessel",
-              "quantity": 1
+              "quantity": 6
             }
           ],
           "quantity": 1,
@@ -61607,7 +61628,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Desert Vase Collection 03"
+        ]
       }
     ],
     "skills": [
@@ -61624,19 +61647,19 @@
     "image": "Desert Vase Collection 01.png",
     "variants": [
       {
-        "id": "a895307cb202",
+        "id": "cb95d2100498",
         "name": "Desert Vase Collection 01",
         "image": "Desert Vase Collection 01.png",
         "variantName": null,
         "recipe": {
-          "id": "c37263a51124",
+          "id": "d1eceb2fa867",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
               "itemId": "clay-vessel",
-              "quantity": 1
+              "quantity": 6
             }
           ],
           "quantity": 1,
@@ -61647,7 +61670,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Desert Vase Collection 01"
+        ]
       }
     ],
     "skills": [
@@ -62075,7 +62100,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Moon Garou Armchair"
+        ]
       }
     ],
     "skills": [
@@ -62131,7 +62158,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Moon Garou Table 02"
+        ]
       }
     ],
     "skills": [
@@ -64015,7 +64044,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Moon Garou Carpet 01"
+        ]
       }
     ],
     "skills": [
@@ -64055,7 +64086,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Moon Garou Carpet 02"
+        ]
       }
     ],
     "skills": [
@@ -64095,7 +64128,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Rolled Moon Garou Carpet 02"
+        ]
       }
     ],
     "skills": [
@@ -64135,7 +64170,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Standing Moon Garou Carpet 01"
+        ]
       }
     ],
     "skills": [
@@ -64175,7 +64212,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Standing Moon Garou Carpet 02"
+        ]
       }
     ],
     "skills": [
@@ -64215,7 +64254,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Coiled Desert Rope"
+        ]
       }
     ],
     "skills": [
@@ -64255,11 +64296,13 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 40
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "PLAN: Moon Garou Table 01"
+        ]
       }
     ],
     "skills": [
@@ -68225,58 +68268,6 @@
     "wikiLink": "Umbral_Vulture_Perch"
   },
   {
-    "id": "muchers-basket",
-    "name": "Mucher's Basket",
-    "image": "Mucher's Basket.png",
-    "variants": [
-      {
-        "id": "2204a8248f77",
-        "name": "Mucher's Basket",
-        "image": "Mucher's Basket.png",
-        "variantName": null,
-        "recipe": {
-          "id": "5f947f2794df",
-          "facilities": [
-            "Build Menu"
-          ],
-          "materials": [
-            {
-              "itemId": "ectoplasm",
-              "quantity": 2
-            },
-            {
-              "itemId": "fine-cloth",
-              "quantity": 2
-            },
-            {
-              "itemId": "undead-bone",
-              "quantity": 2
-            },
-            {
-              "itemId": "willow-logs",
-              "quantity": 2
-            }
-          ],
-          "quantity": 1,
-          "skills": [
-            {
-              "name": "Construction",
-              "experience": 0
-            }
-          ]
-        },
-        "usesRecipe": null
-      }
-    ],
-    "skills": [
-      "Construction"
-    ],
-    "facilities": [
-      "Build Menu"
-    ],
-    "wikiLink": "Mucher's_Basket"
-  },
-  {
     "id": "imaru-tapestry",
     "name": "Imaru Tapestry",
     "image": "Imaru Tapestry.png",
@@ -70744,7 +70735,7 @@
     "wikiLink": "Glorious_Cake",
     "weight": 0,
     "itemType": "Quest Item",
-    "stackLimit": 0
+    "stackLimit": 99
   },
   {
     "id": "decorative-penguin-coin",
@@ -71937,6 +71928,140 @@
       "Build Menu"
     ],
     "wikiLink": "Silver_Penguin_Miniature"
+  },
+  {
+    "id": "polar-bear-tapestry",
+    "name": "Polar Bear Tapestry",
+    "image": "Polar Bear Tapestry.png",
+    "variants": [
+      {
+        "id": "2b524f129fec",
+        "name": "Polar Bear Tapestry",
+        "image": "Polar Bear Tapestry.png",
+        "variantName": null,
+        "recipe": {
+          "id": "174aa11a5bb4",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 2
+            },
+            {
+              "itemId": "coarse-thread",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": [
+          "PLAN: Polar Bear Decorative Tapestry"
+        ]
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Polar_Bear_Tapestry"
+  },
+  {
+    "id": "penguin-statue-01",
+    "name": "Penguin Statue 01",
+    "image": "Penguin Statue 01.png",
+    "variants": [
+      {
+        "id": "364335bd58bc",
+        "name": "Penguin Statue 01",
+        "image": "Penguin Statue 01.png",
+        "variantName": null,
+        "recipe": {
+          "id": "9b3f7e58141b",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "coarse-thread",
+              "quantity": 24
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": [
+          "PLAN: Penguin Statue 01"
+        ]
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Penguin_Statue_01"
+  },
+  {
+    "id": "penguin-tapestry",
+    "name": "Penguin Tapestry",
+    "image": "Penguin Tapestry.png",
+    "variants": [
+      {
+        "id": "e952b5731b32",
+        "name": "Penguin Tapestry",
+        "image": "Penguin Tapestry.png",
+        "variantName": null,
+        "recipe": {
+          "id": "9c0174b2cd14",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 2
+            },
+            {
+              "itemId": "coarse-thread",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": [
+          "PLAN: Penguin Decorative Tapestry"
+        ]
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Penguin_Tapestry"
   },
   {
     "id": "goblin-pack",
@@ -82019,7 +82144,8 @@
     "facilities": [],
     "wikiLink": "Bundle_of_Undead_Twigs",
     "weight": 0,
-    "itemType": "Quest Item"
+    "itemType": "Quest Item",
+    "stackLimit": 99
   },
   {
     "id": "magnet",
@@ -86217,6 +86343,27 @@
     "stackLimit": 99
   },
   {
+    "id": "plan-moon-garou-sunshade-02",
+    "name": "PLAN: Moon Garou Sunshade 02",
+    "image": "PLAN- Moon Garou Sunshade 02.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-sunshade-02",
+        "name": "PLAN: Moon Garou Sunshade 02",
+        "image": "PLAN- Moon Garou Sunshade 02.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Sunshade_02",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
     "id": "penguin-coin",
     "name": "Penguin Coin",
     "image": "Penguin Coin.png",
@@ -86262,11 +86409,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 15
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 15
       }
     ]
   },
@@ -86293,11 +86435,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 15
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 15
       }
@@ -86517,11 +86654,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 1
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 1
       }
     ]
   },
@@ -86548,11 +86680,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 3
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 3
       }
@@ -86583,11 +86710,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 5
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 5
       }
     ]
   },
@@ -86614,11 +86736,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 7
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 7
       }
@@ -86649,11 +86766,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 8
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 8
       }
     ]
   },
@@ -86680,11 +86792,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 10
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 10
       }
@@ -86715,11 +86822,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 15
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 15
       }
     ]
   },
@@ -86746,11 +86848,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 10
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 10
       }
@@ -86781,11 +86878,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 10
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 10
       }
     ]
   },
@@ -86812,11 +86904,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 10
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 10
       }
@@ -86847,11 +86934,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 10
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 10
       }
     ]
   },
@@ -86878,11 +86960,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 5
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 5
       }
@@ -86913,11 +86990,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 5
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 5
       }
     ]
   },
@@ -86944,11 +87016,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 50
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 50
       }
@@ -86979,11 +87046,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 15
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 15
       }
     ]
   },
@@ -87010,11 +87072,6 @@
     "sold_by": [
       {
         "name": "Fishy Facade",
-        "currency": "Penguin Coin",
-        "cost": 30
-      },
-      {
-        "name": "Penguin Coin",
         "currency": "Penguin Coin",
         "cost": 30
       }
@@ -87045,11 +87102,6 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 15
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 15
       }
     ]
   },
@@ -87078,12 +87130,469 @@
         "name": "Fishy Facade",
         "currency": "Penguin Coin",
         "cost": 30
-      },
-      {
-        "name": "Penguin Coin",
-        "currency": "Penguin Coin",
-        "cost": 30
       }
     ]
+  },
+  {
+    "id": "plan-moon-garou-sunshade-01",
+    "name": "PLAN: Moon Garou Sunshade 01",
+    "image": "PLAN- Moon Garou Sunshade 01.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-sunshade-01",
+        "name": "PLAN: Moon Garou Sunshade 01",
+        "image": "PLAN- Moon Garou Sunshade 01.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Sunshade_01",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-moon-garou-carpet-01",
+    "name": "PLAN: Moon Garou Carpet 01",
+    "image": "PLAN- Moon Garou Carpet 01.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-carpet-01",
+        "name": "PLAN: Moon Garou Carpet 01",
+        "image": "PLAN- Moon Garou Carpet 01.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Carpet_01",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-moon-garou-carpet-02",
+    "name": "PLAN: Moon Garou Carpet 02",
+    "image": "PLAN- Moon Garou Carpet 02.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-carpet-02",
+        "name": "PLAN: Moon Garou Carpet 02",
+        "image": "PLAN- Moon Garou Carpet 02.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Carpet_02",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-rolled-moon-garou-carpet-01",
+    "name": "PLAN: Rolled Moon Garou Carpet 01",
+    "image": "PLAN- Rolled Moon Garou Carpet 01.png",
+    "variants": [
+      {
+        "id": "plan-rolled-moon-garou-carpet-01",
+        "name": "PLAN: Rolled Moon Garou Carpet 01",
+        "image": "PLAN- Rolled Moon Garou Carpet 01.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Rolled_Moon_Garou_Carpet_01",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-rolled-moon-garou-carpet-02",
+    "name": "PLAN: Rolled Moon Garou Carpet 02",
+    "image": "PLAN- Rolled Moon Garou Carpet 02.png",
+    "variants": [
+      {
+        "id": "plan-rolled-moon-garou-carpet-02",
+        "name": "PLAN: Rolled Moon Garou Carpet 02",
+        "image": "PLAN- Rolled Moon Garou Carpet 02.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Rolled_Moon_Garou_Carpet_02",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-standing-moon-garou-carpet-01",
+    "name": "PLAN: Standing Moon Garou Carpet 01",
+    "image": "PLAN- Standing Moon Garou Carpet 01.png",
+    "variants": [
+      {
+        "id": "plan-standing-moon-garou-carpet-01",
+        "name": "PLAN: Standing Moon Garou Carpet 01",
+        "image": "PLAN- Standing Moon Garou Carpet 01.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Standing_Moon_Garou_Carpet_01",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-standing-moon-garou-carpet-02",
+    "name": "PLAN: Standing Moon Garou Carpet 02",
+    "image": "PLAN- Standing Moon Garou Carpet 02.png",
+    "variants": [
+      {
+        "id": "plan-standing-moon-garou-carpet-02",
+        "name": "PLAN: Standing Moon Garou Carpet 02",
+        "image": "PLAN- Standing Moon Garou Carpet 02.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Standing_Moon_Garou_Carpet_02",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-coiled-desert-rope",
+    "name": "PLAN: Coiled Desert Rope",
+    "image": "PLAN- Coiled Desert Rope.png",
+    "variants": [
+      {
+        "id": "plan-coiled-desert-rope",
+        "name": "PLAN: Coiled Desert Rope",
+        "image": "PLAN- Coiled Desert Rope.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Coiled_Desert_Rope",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-small-desert-vase",
+    "name": "PLAN: Small Desert Vase",
+    "image": "PLAN- Small Desert Vase.png",
+    "variants": [
+      {
+        "id": "plan-small-desert-vase",
+        "name": "PLAN: Small Desert Vase",
+        "image": "PLAN- Small Desert Vase.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Small_Desert_Vase",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-large-desert-vase",
+    "name": "PLAN: Large Desert Vase",
+    "image": "PLAN- Large Desert Vase.png",
+    "variants": [
+      {
+        "id": "plan-large-desert-vase",
+        "name": "PLAN: Large Desert Vase",
+        "image": "PLAN- Large Desert Vase.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Large_Desert_Vase",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-medium-desert-vase",
+    "name": "PLAN: Medium Desert Vase",
+    "image": "PLAN- Medium Desert Vase.png",
+    "variants": [
+      {
+        "id": "plan-medium-desert-vase",
+        "name": "PLAN: Medium Desert Vase",
+        "image": "PLAN- Medium Desert Vase.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Medium_Desert_Vase",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-desert-vase-collection-01",
+    "name": "PLAN: Desert Vase Collection 01",
+    "image": "PLAN- Desert Vase Collection 01.png",
+    "variants": [
+      {
+        "id": "plan-desert-vase-collection-01",
+        "name": "PLAN: Desert Vase Collection 01",
+        "image": "PLAN- Desert Vase Collection 01.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Desert_Vase_Collection_01",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-desert-vase-collection-02",
+    "name": "PLAN: Desert Vase Collection 02",
+    "image": "PLAN- Desert Vase Collection 02.png",
+    "variants": [
+      {
+        "id": "plan-desert-vase-collection-02",
+        "name": "PLAN: Desert Vase Collection 02",
+        "image": "PLAN- Desert Vase Collection 02.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Desert_Vase_Collection_02",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-desert-vase-collection-03",
+    "name": "PLAN: Desert Vase Collection 03",
+    "image": "PLAN- Desert Vase Collection 03.png",
+    "variants": [
+      {
+        "id": "plan-desert-vase-collection-03",
+        "name": "PLAN: Desert Vase Collection 03",
+        "image": "PLAN- Desert Vase Collection 03.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Desert_Vase_Collection_03",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-desert-vase-collection-04",
+    "name": "PLAN: Desert Vase Collection 04",
+    "image": "PLAN- Desert Vase Collection 04.png",
+    "variants": [
+      {
+        "id": "plan-desert-vase-collection-04",
+        "name": "PLAN: Desert Vase Collection 04",
+        "image": "PLAN- Desert Vase Collection 04.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Desert_Vase_Collection_04",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-moon-garou-table-02",
+    "name": "PLAN: Moon Garou Table 02",
+    "image": "PLAN- Moon Garou Table 02.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-table-02",
+        "name": "PLAN: Moon Garou Table 02",
+        "image": "PLAN- Moon Garou Table 02.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Table_02",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-moon-garou-table-01",
+    "name": "PLAN: Moon Garou Table 01",
+    "image": "PLAN- Moon Garou Table 01.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-table-01",
+        "name": "PLAN: Moon Garou Table 01",
+        "image": "PLAN- Moon Garou Table 01.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Table_01",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-moon-garou-chair-02",
+    "name": "PLAN: Moon Garou Chair 02",
+    "image": "PLAN- Moon Garou Chair 02.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-chair-02",
+        "name": "PLAN: Moon Garou Chair 02",
+        "image": "PLAN- Moon Garou Chair 02.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Chair_02",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-moon-garou-chair-01",
+    "name": "PLAN: Moon Garou Chair 01",
+    "image": "PLAN- Moon Garou Chair 01.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-chair-01",
+        "name": "PLAN: Moon Garou Chair 01",
+        "image": "PLAN- Moon Garou Chair 01.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Chair_01",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-moon-garou-armchair",
+    "name": "PLAN: Moon Garou Armchair",
+    "image": "PLAN- Moon Garou Armchair.png",
+    "variants": [
+      {
+        "id": "plan-moon-garou-armchair",
+        "name": "PLAN: Moon Garou Armchair",
+        "image": "PLAN- Moon Garou Armchair.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Moon_Garou_Armchair",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-umbral-postbox",
+    "name": "PLAN: Umbral Postbox",
+    "image": "PLAN- Umbral Postbox.png",
+    "variants": [
+      {
+        "id": "plan-umbral-postbox",
+        "name": "PLAN: Umbral Postbox",
+        "image": "PLAN- Umbral Postbox.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Umbral_Postbox",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-dowdun-postbox",
+    "name": "PLAN: Dowdun Postbox",
+    "image": "PLAN- Dowdun Postbox.png",
+    "variants": [
+      {
+        "id": "plan-dowdun-postbox",
+        "name": "PLAN: Dowdun Postbox",
+        "image": "PLAN- Dowdun Postbox.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Dowdun_Postbox",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
   }
 ]

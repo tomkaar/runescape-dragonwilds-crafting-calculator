@@ -12302,12 +12302,12 @@
   {
     "page_name": "Ava's Accumulator",
     "item_stacklimit": 1,
-    "item_description": "A bagged chicken ready to serve you, magnet in claw. \n\nIncreases Arrow Recovery Chance and automatically picks up recovered arrows.",
+    "item_description": "A bagged chicken ready to serve you, magnet in claw. <br><br> Increases Arrow Recovery Chance and automatically picks up recovered arrows.",
     "item_type": "Basic Item",
     "item_name": "Ava's Accumulator",
     "json": {
-      "description": "A bagged chicken ready to serve you, magnet in claw. \n\nIncreases Arrow Recovery Chance and automatically picks up recovered arrows.",
-      "weight": "0",
+      "description": "A bagged chicken ready to serve you, magnet in claw. <br><br> Increases Arrow Recovery Chance and automatically picks up recovered arrows.",
+      "weight": "0.0",
       "image": "[[File:Ava's Accumulator.png|32px]]",
       "name": "Ava's Accumulator",
       "item_type": "Basic Item",
@@ -16205,15 +16205,17 @@
   },
   {
     "page_name": "Bundle of Undead Twigs",
-    "item_description": "[[Manktongue]] needs these undead twigs to make [[Ava's accumulator]]",
+    "item_stacklimit": 99,
+    "item_description": "Manktongue needs these undead twigs to make Ava's Accumulator.",
     "item_type": "Quest Item",
     "item_name": "Bundle of Undead Twigs",
     "json": {
-      "description": "[[Manktongue]] needs these undead twigs to make [[Ava's accumulator]]",
+      "description": "Manktongue needs these undead twigs to make Ava's Accumulator.",
       "weight": "0.0",
       "image": "[[File:Bundle of Undead Twigs.png|32px]]",
       "name": "Bundle of Undead Twigs",
       "item_type": "Quest Item",
+      "stacklimit": "99",
       "image_raw": "Bundle of Undead Twigs.png"
     },
     "item_weight": 0,
@@ -24262,17 +24264,17 @@
   },
   {
     "page_name": "Glorious Cake",
-    "item_stacklimit": 0,
+    "item_stacklimit": 99,
     "item_description": "A cake requested by Slopfinger, made by you, and intended for Manktongue.",
     "item_type": "Quest Item",
     "item_name": "Glorious Cake",
     "json": {
       "description": "A cake requested by Slopfinger, made by you, and intended for Manktongue.",
-      "weight": "",
+      "weight": "0.0",
       "image": "[[File:Victoria Sponge Cake.png|32px]]",
       "name": "Glorious Cake",
       "item_type": "Quest Item",
-      "stacklimit": "",
+      "stacklimit": "99",
       "image_raw": "Victoria Sponge Cake.png"
     },
     "item_weight": 0,
@@ -24331,6 +24333,24 @@
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Moon Garou Cushion 01"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Sunshade 02",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Sunshade 02",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Sunshade 02.png|32px]]",
+      "name": "PLAN: Moon Garou Sunshade 02",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Sunshade 02.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Sunshade 02"
   },
   {
     "page_name": "Penguin Coin",
@@ -25017,5 +25037,401 @@
     },
     "item_weight": 1,
     "page_name_sub": "Pescaling Amulet"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Sunshade 01",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Sunshade 01",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Sunshade 01.png|32px]]",
+      "name": "PLAN: Moon Garou Sunshade 01",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Sunshade 01.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Sunshade 01"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Carpet 01",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Carpet 01",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Carpet 01.png|32px]]",
+      "name": "PLAN: Moon Garou Carpet 01",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Carpet 01.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Carpet 01"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Carpet 02",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Carpet 02",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Carpet 02.png|32px]]",
+      "name": "PLAN: Moon Garou Carpet 02",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Carpet 02.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Carpet 02"
+  },
+  {
+    "page_name": "PLAN: Rolled Moon Garou Carpet 01",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Rolled Moon Garou Carpet 01",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Rolled Moon Garou Carpet 01.png|32px]]",
+      "name": "PLAN: Rolled Moon Garou Carpet 01",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Rolled Moon Garou Carpet 01.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Rolled Moon Garou Carpet 01"
+  },
+  {
+    "page_name": "PLAN: Rolled Moon Garou Carpet 02",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Rolled Moon Garou Carpet 02",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Rolled Moon Garou Carpet 02.png|32px]]",
+      "name": "PLAN: Rolled Moon Garou Carpet 02",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Rolled Moon Garou Carpet 02.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Rolled Moon Garou Carpet 02"
+  },
+  {
+    "page_name": "PLAN: Standing Moon Garou Carpet 01",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Standing Moon Garou Carpet 01",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Standing Moon Garou Carpet 01.png|32px]]",
+      "name": "PLAN: Standing Moon Garou Carpet 01",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Standing Moon Garou Carpet 01.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Standing Moon Garou Carpet 01"
+  },
+  {
+    "page_name": "PLAN: Standing Moon Garou Carpet 02",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Standing Moon Garou Carpet 02",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Standing Moon Garou Carpet 02.png|32px]]",
+      "name": "PLAN: Standing Moon Garou Carpet 02",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Standing Moon Garou Carpet 02.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Standing Moon Garou Carpet 02"
+  },
+  {
+    "page_name": "PLAN: Coiled Desert Rope",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Coiled Desert Rope",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Coiled Desert Rope.png|32px]]",
+      "name": "PLAN: Coiled Desert Rope",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Coiled Desert Rope.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Coiled Desert Rope"
+  },
+  {
+    "page_name": "PLAN: Small Desert Vase",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Small Desert Vase",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Small Desert Vase.png|32px]]",
+      "name": "PLAN: Small Desert Vase",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Small Desert Vase.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Small Desert Vase"
+  },
+  {
+    "page_name": "PLAN: Large Desert Vase",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Large Desert Vase",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Large Desert Vase.png|32px]]",
+      "name": "PLAN: Large Desert Vase",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Large Desert Vase.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Large Desert Vase"
+  },
+  {
+    "page_name": "PLAN: Medium Desert Vase",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Medium Desert Vase",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Medium Desert Vase.png|32px]]",
+      "name": "PLAN: Medium Desert Vase",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Medium Desert Vase.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Medium Desert Vase"
+  },
+  {
+    "page_name": "PLAN: Desert Vase Collection 01",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Desert Vase Collection 01",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Desert Vase Collection 01.png|32px]]",
+      "name": "PLAN: Desert Vase Collection 01",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Desert Vase Collection 01.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Desert Vase Collection 01"
+  },
+  {
+    "page_name": "PLAN: Desert Vase Collection 02",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Desert Vase Collection 02",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Desert Vase Collection 02.png|32px]]",
+      "name": "PLAN: Desert Vase Collection 02",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Desert Vase Collection 02.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Desert Vase Collection 02"
+  },
+  {
+    "page_name": "PLAN: Desert Vase Collection 03",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Desert Vase Collection 03",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Desert Vase Collection 03.png|32px]]",
+      "name": "PLAN: Desert Vase Collection 03",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Desert Vase Collection 03.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Desert Vase Collection 03"
+  },
+  {
+    "page_name": "PLAN: Desert Vase Collection 04",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Desert Vase Collection 04",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Desert Vase Collection 04.png|32px]]",
+      "name": "PLAN: Desert Vase Collection 04",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Desert Vase Collection 04.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Desert Vase Collection 04"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Table 02",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Table 02",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Table 02.png|32px]]",
+      "name": "PLAN: Moon Garou Table 02",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Table 02.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Table 02"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Table 01",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Table 01",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Table 01.png|32px]]",
+      "name": "PLAN: Moon Garou Table 01",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Table 01.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Table 01"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Chair 02",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Chair 02",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Chair 02.png|32px]]",
+      "name": "PLAN: Moon Garou Chair 02",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Chair 02.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Chair 02"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Chair 01",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Chair 01",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Chair 01.png|32px]]",
+      "name": "PLAN: Moon Garou Chair 01",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Chair 01.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Chair 01"
+  },
+  {
+    "page_name": "PLAN: Moon Garou Armchair",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Moon Garou Armchair",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Moon Garou Armchair.png|32px]]",
+      "name": "PLAN: Moon Garou Armchair",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Moon Garou Armchair.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Moon Garou Armchair"
+  },
+  {
+    "page_name": "PLAN: Umbral Postbox",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Umbral Postbox",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Umbral Postbox.png|32px]]",
+      "name": "PLAN: Umbral Postbox",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Umbral Postbox.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Umbral Postbox"
+  },
+  {
+    "page_name": "PLAN: Dowdun Postbox",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Consumable",
+    "item_name": "PLAN: Dowdun Postbox",
+    "json": {
+      "description": "",
+      "weight": "0",
+      "image": "[[File:PLAN- Dowdun Postbox.png|32px]]",
+      "name": "PLAN: Dowdun Postbox",
+      "item_type": "Consumable",
+      "stacklimit": "99",
+      "image_raw": "PLAN- Dowdun Postbox.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "PLAN: Dowdun Postbox"
   }
 ]
