@@ -1132,11 +1132,11 @@
   {
     "page_name": "Nature Rune",
     "item_stacklimit": 9999,
-    "item_description": "Nature runes are used for casting transumation spells. Runes are retained if you happen to die.",
+    "item_description": "Nature runes are used for casting transmutation spells.<br><br>Runes are retained if you happen to die.",
     "item_type": "Rune",
     "item_name": "Nature Rune",
     "json": {
-      "description": "Nature runes are used for casting transumation spells. Runes are retained if you happen to die.",
+      "description": "Nature runes are used for casting transmutation spells.<br><br>Runes are retained if you happen to die.",
       "weight": "0.0",
       "image": "[[File:Nature Rune.png|32px]]",
       "name": "Nature Rune",
@@ -1341,14 +1341,14 @@
     "page_name": "Bronze Bar",
     "item_stacklimit": 99,
     "item_description": "A versatile crafting material, smelted from bars of copper and tin.",
-    "item_type": "Basic Item",
+    "item_type": "Processed Material",
     "item_name": "Bronze Bar",
     "json": {
       "description": "A versatile crafting material, smelted from bars of copper and tin.",
       "weight": "4.5",
       "image": "[[File:Bronze Bar.png|32px]]",
       "name": "Bronze Bar",
-      "item_type": "Basic Item",
+      "item_type": "Processed Material",
       "stacklimit": "99",
       "image_raw": "Bronze Bar.png"
     },
@@ -1929,14 +1929,14 @@
     "page_name": "Gold Bar",
     "item_stacklimit": 99,
     "item_description": "A precious metal found in the deepest parts of Ghornfell; used for crafting valuable items.",
-    "item_type": "Basic Item",
+    "item_type": "Processed Material",
     "item_name": "Gold Bar",
     "json": {
       "description": "A precious metal found in the deepest parts of Ghornfell; used for crafting valuable items.",
       "weight": "5.0",
       "image": "[[File:Gold Bar.png|32px]]",
       "name": "Gold Bar",
-      "item_type": "Basic Item",
+      "item_type": "Processed Material",
       "stacklimit": "99",
       "image_raw": "Gold Bar.png"
     },
@@ -3056,14 +3056,14 @@
     "page_name": "Silver Bar",
     "item_stacklimit": 99,
     "item_description": "A precious and rare metal used to craft enchanting jewellery.",
-    "item_type": "Basic Item",
+    "item_type": "Processed Material",
     "item_name": "Silver Bar",
     "json": {
       "description": "A precious and rare metal used to craft enchanting jewellery.",
       "weight": "4.8",
       "image": "[[File:Silver Bar.png|32px]]",
       "name": "Silver Bar",
-      "item_type": "Basic Item",
+      "item_type": "Processed Material",
       "stacklimit": "99",
       "image_raw": "Silver Bar.png"
     },
@@ -6561,14 +6561,14 @@
     "page_name": "Blurite Bar",
     "item_stacklimit": 50,
     "item_description": "A rare bar of refined blurite, thought to be a myth.",
-    "item_type": "Basic Item",
+    "item_type": "Processed Material",
     "item_name": "Blurite Bar",
     "json": {
       "description": "A rare bar of refined blurite, thought to be a myth.",
       "weight": "4.5",
       "image": "[[File:Blurite Bar.png|32px]]",
       "name": "Blurite Bar",
-      "item_type": "Basic Item",
+      "item_type": "Processed Material",
       "stacklimit": "50",
       "image_raw": "Blurite Bar.png"
     },
@@ -9989,14 +9989,14 @@
   {
     "page_name": "Undead Draconic Visage",
     "item_description": "Dragon Visage",
-    "item_type": "Quest Item",
+    "item_type": "Component",
     "item_name": "Undead Draconic Visage",
     "json": {
       "description": "Dragon Visage",
       "weight": "0.5",
       "image": "[[File:Undead Draconic Visage.png|32px]]",
       "name": "Undead Draconic Visage",
-      "item_type": "Quest Item",
+      "item_type": "Component",
       "image_raw": "Undead Draconic Visage.png"
     },
     "item_weight": 0.5,
