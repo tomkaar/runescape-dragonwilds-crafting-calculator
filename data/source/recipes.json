@@ -87499,7 +87499,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": ""
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -91796,7 +91796,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -91849,7 +91849,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -91902,7 +91902,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -91955,7 +91955,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -92220,7 +92220,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -92273,7 +92273,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -92293,59 +92293,6 @@
     ],
     "output": [
       "Dowdun Reach Approach Tapestry"
-    ]
-  },
-  {
-    "uses_material": [
-      "Coarse Thread",
-      "Ash Logs"
-    ],
-    "uses_skill": [
-      "Construction"
-    ],
-    "json": {
-      "facility": "Build Menu",
-      "materials": [
-        {
-          "quantity": "4",
-          "name": "Coarse Thread",
-          "link": "Coarse Thread",
-          "qty": "4",
-          "item": "Coarse Thread",
-          "image": "[[File:Coarse Thread.png|30px|link=Coarse Thread]]"
-        },
-        {
-          "quantity": "2",
-          "name": "Ash Logs",
-          "link": "Ash Logs",
-          "qty": "2",
-          "item": "Ash Logs",
-          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
-        }
-      ],
-      "skills": [
-        {
-          "name": "Construction",
-          "experience": ""
-        }
-      ],
-      "outputs": [
-        "Brynmoor Lake Flora Tapestry"
-      ],
-      "output": {
-        "quantity": 1,
-        "name": "Brynmoor Lake Flora Tapestry",
-        "link": "Brynmoor Lake Flora Tapestry",
-        "qty": 1,
-        "item": "Brynmoor Lake Flora Tapestry",
-        "image": "[[File:Brynmoor Lake Flora Tapestry.png|30px|link=Brynmoor Lake Flora Tapestry]]"
-      }
-    },
-    "uses_facility": [
-      "Build Menu"
-    ],
-    "output": [
-      "Brynmoor Lake Flora Tapestry"
     ]
   },
   {

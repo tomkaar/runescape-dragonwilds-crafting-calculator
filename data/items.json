@@ -4744,7 +4744,7 @@
     ],
     "wikiLink": "Bronze_Bar",
     "weight": 4.5,
-    "itemType": "Basic Item",
+    "itemType": "Processed Material",
     "stackLimit": 99,
     "bought_by": [
       {
@@ -6306,7 +6306,7 @@
     ],
     "wikiLink": "Gold_Bar",
     "weight": 5,
-    "itemType": "Basic Item",
+    "itemType": "Processed Material",
     "stackLimit": 99,
     "bought_by": [
       {
@@ -9135,7 +9135,7 @@
     ],
     "wikiLink": "Silver_Bar",
     "weight": 4.8,
-    "itemType": "Basic Item",
+    "itemType": "Processed Material",
     "stackLimit": 99,
     "bought_by": [
       {
@@ -28857,7 +28857,7 @@
     ],
     "wikiLink": "Blurite_Bar",
     "weight": 4.5,
-    "itemType": "Basic Item",
+    "itemType": "Processed Material",
     "stackLimit": 50
   },
   {
@@ -65560,7 +65560,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -68912,7 +68912,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -68956,7 +68956,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -69000,7 +69000,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -69044,7 +69044,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -69264,7 +69264,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -69308,7 +69308,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -69322,50 +69322,6 @@
       "Build Menu"
     ],
     "wikiLink": "Dowdun_Reach_Approach_Tapestry"
-  },
-  {
-    "id": "brynmoor-lake-flora-tapestry",
-    "name": "Brynmoor Lake Flora Tapestry",
-    "image": "Brynmoor Lake Flora Tapestry.png",
-    "variants": [
-      {
-        "id": "5a668e826a27",
-        "name": "Brynmoor Lake Flora Tapestry",
-        "image": "Brynmoor Lake Flora Tapestry.png",
-        "variantName": null,
-        "recipe": {
-          "id": "fda35ef04647",
-          "facilities": [
-            "Build Menu"
-          ],
-          "materials": [
-            {
-              "itemId": "ash-logs",
-              "quantity": 2
-            },
-            {
-              "itemId": "coarse-thread",
-              "quantity": 4
-            }
-          ],
-          "quantity": 1,
-          "skills": [
-            {
-              "name": "Construction",
-              "experience": 0
-            }
-          ]
-        },
-        "usesRecipe": null
-      }
-    ],
-    "skills": [
-      "Construction"
-    ],
-    "facilities": [
-      "Build Menu"
-    ],
-    "wikiLink": "Brynmoor_Lake_Flora_Tapestry"
   },
   {
     "id": "skill-tome-standing-agility",
@@ -77909,7 +77865,7 @@
     "facilities": [],
     "wikiLink": "Undead_Draconic_Visage",
     "weight": 0.5,
-    "itemType": "Quest Item"
+    "itemType": "Component"
   },
   {
     "id": "salve-crystal",
