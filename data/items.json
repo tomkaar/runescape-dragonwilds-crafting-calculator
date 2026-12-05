@@ -85560,12 +85560,12 @@
   {
     "id": "tome-of-agility-vol-2",
     "name": "Tome of Agility - Vol 2",
-    "image": "Tome of Agility - Vol 1.png",
+    "image": "Tome of Agility - Vol 2.png",
     "variants": [
       {
         "id": "tome-of-agility-vol-2",
         "name": "Tome of Agility - Vol 2",
-        "image": "Tome of Agility - Vol 1.png",
+        "image": "Tome of Agility - Vol 2.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -85575,7 +85575,7 @@
     "facilities": [],
     "wikiLink": "Tome_of_Agility_-_Vol_2",
     "weight": 2,
-    "itemType": "Resource",
+    "itemType": "Tome",
     "stackLimit": 99
   },
   {
