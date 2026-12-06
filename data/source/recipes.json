@@ -4736,7 +4736,6 @@
       "Artisan"
     ],
     "json": {
-      "recipe": "Abyssal Whip#Recipe location",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -4800,9 +4799,6 @@
     },
     "uses_facility": [
       "Blacksmith's Bench"
-    ],
-    "uses_recipe": [
-      "Abyssal Whip#Recipe location"
     ],
     "output": [
       "Abyssal Whip"
@@ -37536,7 +37532,7 @@
       "Clay Vessel"
     ],
     "uses_skill": [
-      "Artisan"
+      "Magic"
     ],
     "json": {
       "facility": "Brewing Cauldron",
@@ -37568,8 +37564,8 @@
       ],
       "skills": [
         {
-          "name": "Artisan",
-          "experience": "0"
+          "name": "Magic",
+          "experience": "34"
         }
       ],
       "outputs": [
