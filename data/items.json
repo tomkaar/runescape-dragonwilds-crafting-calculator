@@ -4875,9 +4875,7 @@
             }
           ]
         },
-        "usesRecipe": [
-          "Abyssal Whip#Recipe location"
-        ]
+        "usesRecipe": null
       }
     ],
     "skills": [
@@ -28438,8 +28436,8 @@
           "quantity": 1,
           "skills": [
             {
-              "name": "Artisan",
-              "experience": 0
+              "name": "Magic",
+              "experience": 34
             }
           ]
         },
@@ -28447,7 +28445,7 @@
       }
     ],
     "skills": [
-      "Artisan"
+      "Magic"
     ],
     "facilities": [
       "Brewing Cauldron"
@@ -84308,7 +84306,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Scorchsummer_Ashbeak",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {
@@ -84357,7 +84355,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Infernal_Blightbeak",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50,
     "sold_by": [
       {
@@ -84641,7 +84639,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Eclipseborn_Sharpbeak",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {
@@ -84662,7 +84660,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Sunkissed_Clawfoot",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {
@@ -84683,7 +84681,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Summerbellied_Wagtail",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {

@@ -21038,11 +21038,11 @@
   {
     "page_name": "MOUNT: Grassfoot Screecher",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
     "item_type": "Vestige",
     "item_name": "MOUNT: Grassfoot Screecher",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Grassfoot Screecher.png|32px]]",
       "name": "MOUNT: Grassfoot Screecher",
@@ -21092,15 +21092,15 @@
   {
     "page_name": "MOUNT: Scorchsummer Ashbeak",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Scorchsummer Ashbeak",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Scorchsummer Ashbeak.png|32px]]",
       "name": "MOUNT: Scorchsummer Ashbeak",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Scorchsummer Ashbeak.png"
     },
@@ -21128,15 +21128,15 @@
   {
     "page_name": "MOUNT: Infernal Blightbeak",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Infernal Blightbeak",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Infernal Blightbeak.png|32px]]",
       "name": "MOUNT: Infernal Blightbeak",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Infernal Blightbeak.png"
     },
@@ -21338,15 +21338,15 @@
   {
     "page_name": "MOUNT: Eclipseborn Sharpbeak",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"No full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Eclipseborn Sharpbeak",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"No full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Eclipseborn Sharpbeak.png|32px]]",
       "name": "MOUNT: Eclipseborn Sharpbeak",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Eclipseborn Sharpbeak.png"
     },
@@ -21356,15 +21356,15 @@
   {
     "page_name": "MOUNT: Sunkissed Clawfoot",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Sunkissed Clawfoot",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Sunkissed Clawfoot.png|32px]]",
       "name": "MOUNT: Sunkissed Clawfoot",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Sunkissed Clawfoot.png"
     },
@@ -21374,15 +21374,15 @@
   {
     "page_name": "MOUNT: Summerbellied Wagtail",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Summerbellied Wagtail",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Summerbellied Wagtail.png|32px]]",
       "name": "MOUNT: Summerbellied Wagtail",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Summerbellied Wagtail.png"
     },
