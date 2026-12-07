@@ -21056,15 +21056,15 @@
   {
     "page_name": "MOUNT: Crimson Crybaby",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Crimson Crybaby",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Crimson Crybaby.png|32px]]",
       "name": "MOUNT: Crimson Crybaby",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Crimson Crybaby.png"
     },
@@ -21074,15 +21074,15 @@
   {
     "page_name": "MOUNT: Applefeather Mosstail",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Applefeather Mosstail",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Applefeather Mosstail.png|32px]]",
       "name": "MOUNT: Applefeather Mosstail",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Applefeather Mosstail.png"
     },
@@ -21110,15 +21110,15 @@
   {
     "page_name": "MOUNT: Zamorakian Pledgesaddle",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Zamorakian Pledgesaddle",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Zamorakian Pledgesaddle.png|32px]]",
       "name": "MOUNT: Zamorakian Pledgesaddle",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Zamorakian Pledgesaddle.png"
     },
@@ -21146,15 +21146,15 @@
   {
     "page_name": "MOUNT: Coastal Sunbeak",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Coastal Sunbeak",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Coastal Sunbeak.png|32px]]",
       "name": "MOUNT: Coastal Sunbeak",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Coastal Sunbeak.png"
     },
@@ -21164,15 +21164,15 @@
   {
     "page_name": "MOUNT: Astralbeak Warbler",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Astralbeak Warbler",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Astralbeak Warbler.png|32px]]",
       "name": "MOUNT: Astralbeak Warbler",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Astralbeak Warbler.png"
     },
@@ -21182,15 +21182,15 @@
   {
     "page_name": "MOUNT: Mossbreak Hunter",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Mossbreak Hunter",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Mossbeak Hunter.png|32px]]",
       "name": "MOUNT: Mossbreak Hunter",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Mossbeak Hunter.png"
     },
@@ -21200,15 +21200,15 @@
   {
     "page_name": "MOUNT: Oakfeather Raptor",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Oakfeather Raptor",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Oakfeather Raptor.png|32px]]",
       "name": "MOUNT: Oakfeather Raptor",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Oakfeather Raptor.png"
     },
@@ -21218,15 +21218,15 @@
   {
     "page_name": "MOUNT: Leafwood Strider",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Leafwood Strider",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Leafwood Strider.png|32px]]",
       "name": "MOUNT: Leafwood Strider",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Leafwood Strider.png"
     },
@@ -21302,15 +21302,15 @@
   {
     "page_name": "MOUNT: Springdown Runner",
     "item_stacklimit": 50,
-    "item_description": "Grants access to a visual mount variant",
-    "item_type": "Vestige",
+    "item_description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Basic Item",
     "item_name": "MOUNT: Springdown Runner",
     "json": {
-      "description": "Grants access to a visual mount variant",
+      "description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:MOUNT: Springdown Runner.png|32px]]",
       "name": "MOUNT: Springdown Runner",
-      "item_type": "Vestige",
+      "item_type": "Basic Item",
       "stacklimit": "50",
       "image_raw": "MOUNT: Springdown Runner.png"
     },
@@ -25433,5 +25433,59 @@
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Dowdun Postbox"
+  },
+  {
+    "page_name": "Scarecrow's Treasure Map 1",
+    "item_stacklimit": 1,
+    "item_description": "A sketched map... but to what?",
+    "item_type": "Quest Item",
+    "item_name": "Scarecrow's Treasure Map 1",
+    "json": {
+      "description": "A sketched map... but to what?",
+      "weight": "0.0",
+      "image": "[[File:Scarecrow's Treasure Map 1.png|32px]]",
+      "name": "Scarecrow's Treasure Map 1",
+      "item_type": "Quest Item",
+      "stacklimit": "1",
+      "image_raw": "Scarecrow's Treasure Map 1.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Scarecrow's Treasure Map 1"
+  },
+  {
+    "page_name": "Scarecrow's Treasure Map 2",
+    "item_stacklimit": 1,
+    "item_description": "A sketched map... but to what?",
+    "item_type": "Quest Item",
+    "item_name": "Scarecrow's Treasure Map 2",
+    "json": {
+      "description": "A sketched map... but to what?",
+      "weight": "0.0",
+      "image": "[[File:Scarecrow's Treasure Map 2.png|32px]]",
+      "name": "Scarecrow's Treasure Map 2",
+      "item_type": "Quest Item",
+      "stacklimit": "1",
+      "image_raw": "Scarecrow's Treasure Map 2.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Scarecrow's Treasure Map 2"
+  },
+  {
+    "page_name": "Scarecrow's Treasure Map 3",
+    "item_stacklimit": 1,
+    "item_description": "A sketched map... but to what?",
+    "item_type": "Quest Item",
+    "item_name": "Scarecrow's Treasure Map 3",
+    "json": {
+      "description": "A sketched map... but to what?",
+      "weight": "0.0",
+      "image": "[[File:Scarecrow's Treasure Map 3.png|32px]]",
+      "name": "Scarecrow's Treasure Map 3",
+      "item_type": "Quest Item",
+      "stacklimit": "1",
+      "image_raw": "Scarecrow's Treasure Map 3.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Scarecrow's Treasure Map 3"
   }
 ]
