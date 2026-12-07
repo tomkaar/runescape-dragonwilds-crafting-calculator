@@ -84264,7 +84264,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Crimson_Crybaby",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {
@@ -84285,7 +84285,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Applefeather_Mosstail",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {
@@ -84327,7 +84327,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Zamorakian_Pledgesaddle",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50,
     "sold_by": [
       {
@@ -84383,7 +84383,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Coastal_Sunbeak",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50,
     "sold_by": [
       {
@@ -84411,7 +84411,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Astralbeak_Warbler",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50,
     "sold_by": [
       {
@@ -84439,7 +84439,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Mossbreak_Hunter",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50,
     "sold_by": [
       {
@@ -84467,7 +84467,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Oakfeather_Raptor",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50,
     "sold_by": [
       {
@@ -84495,7 +84495,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Leafwood_Strider",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {
@@ -84597,7 +84597,7 @@
     "facilities": [],
     "wikiLink": "MOUNT:_Springdown_Runner",
     "weight": 0,
-    "itemType": "Vestige",
+    "itemType": "Basic Item",
     "stackLimit": 50
   },
   {
@@ -87548,5 +87548,68 @@
     "weight": 0,
     "itemType": "Consumable",
     "stackLimit": 99
+  },
+  {
+    "id": "scarecrows-treasure-map-1",
+    "name": "Scarecrow's Treasure Map 1",
+    "image": "Scarecrow's Treasure Map 1.png",
+    "variants": [
+      {
+        "id": "scarecrows-treasure-map-1",
+        "name": "Scarecrow's Treasure Map 1",
+        "image": "Scarecrow's Treasure Map 1.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Scarecrow's_Treasure_Map_1",
+    "weight": 0,
+    "itemType": "Quest Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "scarecrows-treasure-map-2",
+    "name": "Scarecrow's Treasure Map 2",
+    "image": "Scarecrow's Treasure Map 2.png",
+    "variants": [
+      {
+        "id": "scarecrows-treasure-map-2",
+        "name": "Scarecrow's Treasure Map 2",
+        "image": "Scarecrow's Treasure Map 2.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Scarecrow's_Treasure_Map_2",
+    "weight": 0,
+    "itemType": "Quest Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "scarecrows-treasure-map-3",
+    "name": "Scarecrow's Treasure Map 3",
+    "image": "Scarecrow's Treasure Map 3.png",
+    "variants": [
+      {
+        "id": "scarecrows-treasure-map-3",
+        "name": "Scarecrow's Treasure Map 3",
+        "image": "Scarecrow's Treasure Map 3.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Scarecrow's_Treasure_Map_3",
+    "weight": 0,
+    "itemType": "Quest Item",
+    "stackLimit": 1
   }
 ]
