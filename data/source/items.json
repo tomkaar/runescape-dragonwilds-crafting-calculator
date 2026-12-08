@@ -690,23 +690,23 @@
     "page_name_sub": "Rune Essence"
   },
   {
-    "page_name": "Animal Bone",
+    "page_name": "Bones",
     "item_stacklimit": 99,
     "item_description": "A sturdy bone from a sizable creature.",
     "item_type": "Basic Material",
-    "item_name": "Animal Bone",
+    "item_name": "Bones",
     "json": {
       "compostable": "[[Compost Bin]]",
       "description": "A sturdy bone from a sizable creature.",
       "weight": "1.0",
       "image": "[[File:Animal Bone.png|32px]]",
-      "name": "Animal Bone",
+      "name": "Bones",
       "item_type": "Basic Material",
       "stacklimit": "99",
       "image_raw": "Animal Bone.png"
     },
     "item_weight": 1,
-    "page_name_sub": "Animal Bone"
+    "page_name_sub": "Bones"
   },
   {
     "page_name": "Clay Vessel",
@@ -25487,5 +25487,39 @@
     },
     "item_weight": 0,
     "page_name_sub": "Scarecrow's Treasure Map 3"
+  },
+  {
+    "page_name": "Inspiring Ring of Prayer",
+    "item_stacklimit": 1,
+    "item_type": "Trinket",
+    "item_name": "Inspiring Ring of Prayer",
+    "json": {
+      "weight": "1.0",
+      "image": "[[File:Inspiring Ring of Prayer.png|32px]]",
+      "name": "Inspiring Ring of Prayer",
+      "item_type": "Trinket",
+      "stacklimit": "1",
+      "image_raw": "Inspiring Ring of Prayer.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Inspiring Ring of Prayer"
+  },
+  {
+    "page_name": "Ring of Devotion",
+    "item_stacklimit": 1,
+    "item_description": "A must have ring for any devotee.",
+    "item_type": "Trinket",
+    "item_name": "Ring of Devotion",
+    "json": {
+      "description": "A must have ring for any devotee.",
+      "weight": "1.0",
+      "image": "[[File:Ring of Devotion.png|32px]]",
+      "name": "Ring of Devotion",
+      "item_type": "Trinket",
+      "stacklimit": "1",
+      "image_raw": "Ring of Devotion.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Ring of Devotion"
   }
 ]

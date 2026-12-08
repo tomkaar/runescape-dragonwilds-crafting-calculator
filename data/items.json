@@ -380,18 +380,18 @@
         "usesRecipe": null
       },
       {
-        "id": "ec201eab024d",
+        "id": "ad4448112a2e",
         "name": "Compost",
         "image": "Compost.png",
         "variantName": null,
         "recipe": {
-          "id": "c32753a78a0e",
+          "id": "6cdf96978af9",
           "facilities": [
             "Compost Bin"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 1
             }
           ],
@@ -11210,6 +11210,54 @@
     "weight": 0.2,
     "itemType": "Resource",
     "stackLimit": 99
+  },
+  {
+    "id": "anvil",
+    "name": "Anvil",
+    "image": "Anvil.png",
+    "variants": [
+      {
+        "id": "726b285baa5d",
+        "name": "Anvil",
+        "image": "Anvil.png",
+        "variantName": null,
+        "recipe": {
+          "id": "5e572f6c7218",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 20
+            },
+            {
+              "itemId": "bronze-bar",
+              "quantity": 6
+            },
+            {
+              "itemId": "coarse-thread",
+              "quantity": 8
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Anvil"
   },
   {
     "id": "draconic-staff",
@@ -72018,6 +72066,108 @@
     "wikiLink": "Penguin_Tapestry"
   },
   {
+    "id": "inspiring-ring-of-prayer",
+    "name": "Inspiring Ring of Prayer",
+    "image": "Inspiring Ring of Prayer.png",
+    "variants": [
+      {
+        "id": "5b324bf3ad0a",
+        "name": "Inspiring Ring of Prayer",
+        "image": "Inspiring Ring of Prayer.png",
+        "variantName": null,
+        "recipe": {
+          "id": "6a7439a213e7",
+          "facilities": [
+            "Jeweler's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "clay-mould",
+              "quantity": 1
+            },
+            {
+              "itemId": "opal",
+              "quantity": 2
+            },
+            {
+              "itemId": "silver-bar",
+              "quantity": 2
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Jeweler's Bench"
+    ],
+    "wikiLink": "Inspiring_Ring_of_Prayer",
+    "weight": 1,
+    "itemType": "Trinket",
+    "stackLimit": 1
+  },
+  {
+    "id": "ring-of-devotion",
+    "name": "Ring of Devotion",
+    "image": "Ring of Devotion.png",
+    "variants": [
+      {
+        "id": "066232f7a2ae",
+        "name": "Ring of Devotion",
+        "image": "Ring of Devotion.png",
+        "variantName": null,
+        "recipe": {
+          "id": "afd6491e41c6",
+          "facilities": [
+            "Crafting Table"
+          ],
+          "materials": [
+            {
+              "itemId": "clay-mould",
+              "quantity": 1
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Crafting Table"
+    ],
+    "wikiLink": "Ring_of_Devotion",
+    "weight": 1,
+    "itemType": "Trinket",
+    "stackLimit": 1
+  },
+  {
     "id": "goblin-pack",
     "name": "Goblin Pack",
     "image": "Goblin Pack.png",
@@ -72560,13 +72710,13 @@
     "stackLimit": 99
   },
   {
-    "id": "animal-bone",
-    "name": "Animal Bone",
+    "id": "bones",
+    "name": "Bones",
     "image": "Animal Bone.png",
     "variants": [
       {
-        "id": "animal-bone",
-        "name": "Animal Bone",
+        "id": "bones",
+        "name": "Bones",
         "image": "Animal Bone.png",
         "variantName": null,
         "recipe": null,
@@ -72575,17 +72725,10 @@
     ],
     "skills": [],
     "facilities": [],
-    "wikiLink": "Animal_Bone",
+    "wikiLink": "Bones",
     "weight": 1,
     "itemType": "Basic Material",
-    "stackLimit": 99,
-    "bought_by": [
-      {
-        "name": "Iasadair - The Merchant",
-        "currency": "Garou Chit",
-        "cost": 3
-      }
-    ]
+    "stackLimit": 99
   },
   {
     "id": "garou-pack",

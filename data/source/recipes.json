@@ -1991,11 +1991,11 @@
       "materials": [
         {
           "quantity": "1",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "1",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]",
-          "item": "Animal Bone"
+          "image": "[[File:Bones.png|30px|link=Bones]]",
+          "item": "Bones"
         }
       ],
       "skills": [],
@@ -2015,7 +2015,7 @@
       "Compost Bin"
     ],
     "uses_material": [
-      "Animal Bone"
+      "Bones"
     ],
     "output": [
       "Compost"
@@ -13545,6 +13545,68 @@
     ],
     "output": [
       "Compost"
+    ]
+  },
+  {
+    "uses_material": [
+      "Bronze Bar",
+      "Ash Logs",
+      "Coarse Thread"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "6",
+          "name": "Bronze Bar",
+          "link": "Bronze Bar",
+          "qty": "6",
+          "item": "Bronze Bar",
+          "image": "[[File:Bronze Bar.png|30px|link=Bronze Bar]]"
+        },
+        {
+          "quantity": "20",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "20",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        },
+        {
+          "quantity": "8",
+          "name": "Coarse Thread",
+          "link": "Coarse Thread",
+          "qty": "8",
+          "item": "Coarse Thread",
+          "image": "[[File:Coarse Thread.png|30px|link=Coarse Thread]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Anvil"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Anvil",
+        "link": "Anvil",
+        "qty": "1",
+        "item": "Anvil",
+        "image": "[[File:Anvil.png|30px|link=Anvil]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Anvil"
     ]
   },
   {
@@ -95931,6 +95993,130 @@
     ],
     "output": [
       "Penguin Tapestry"
+    ]
+  },
+  {
+    "uses_material": [
+      "Clay Mould",
+      "Silver Bar",
+      "Opal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Jeweler's Bench",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Clay Mould",
+          "link": "Clay Mould",
+          "qty": "1",
+          "item": "Clay Mould",
+          "image": "[[File:Clay Mould.png|30px|link=Clay Mould]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Silver Bar",
+          "link": "Silver Bar",
+          "qty": "2",
+          "item": "Silver Bar",
+          "image": "[[File:Silver Bar.png|30px|link=Silver Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Opal",
+          "link": "Opal",
+          "qty": "2",
+          "item": "Opal",
+          "image": "[[File:Opal.png|30px|link=Opal]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "3",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Inspiring Ring of Prayer"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Inspiring Ring of Prayer",
+        "link": "Inspiring Ring of Prayer",
+        "qty": "1",
+        "item": "Inspiring Ring of Prayer",
+        "image": "[[File:Inspiring Ring of Prayer.png|30px|link=Inspiring Ring of Prayer]]"
+      }
+    },
+    "uses_facility": [
+      "Jeweler's Bench"
+    ],
+    "output": [
+      "Inspiring Ring of Prayer"
+    ]
+  },
+  {
+    "uses_material": [
+      "Clay Mould",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Crafting Table",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Clay Mould",
+          "link": "Clay Mould",
+          "qty": "1",
+          "item": "Clay Mould",
+          "image": "[[File:Clay Mould.png|30px|link=Clay Mould]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "3",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Ring of Devotion"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Ring of Devotion",
+        "link": "Ring of Devotion",
+        "qty": "1",
+        "item": "Ring of Devotion",
+        "image": "[[File:Ring of Devotion.png|30px|link=Ring of Devotion]]"
+      }
+    },
+    "uses_facility": [
+      "Crafting Table"
+    ],
+    "output": [
+      "Ring of Devotion"
     ]
   }
 ]
