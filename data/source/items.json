@@ -679,7 +679,7 @@
     "item_name": "Rune Essence",
     "json": {
       "description": "A mysterious porous rock used as a base for powerful runes.",
-      "weight": "0.2'\"`UNIQ--ref-0000002C-QINU`\"'",
+      "weight": "0.2'\"`UNIQ--ref-00000002-QINU`\"'",
       "image": "[[File:Rune Essence.png|32px]]",
       "name": "Rune Essence",
       "item_type": "Basic Item",
@@ -699,11 +699,11 @@
       "compostable": "[[Compost Bin]]",
       "description": "A sturdy bone from a sizable creature.",
       "weight": "1.0",
-      "image": "[[File:Animal Bone.png|32px]]",
+      "image": "[[File:Bones.png|32px]]",
       "name": "Bones",
       "item_type": "Basic Material",
       "stacklimit": "99",
-      "image_raw": "Animal Bone.png"
+      "image_raw": "Bones.png"
     },
     "item_weight": 1,
     "page_name_sub": "Bones"
@@ -5925,11 +5925,11 @@
     "json": {
       "description": "A rare gemstone used to craft enchanted jewellery.",
       "weight": "3.0",
-      "image": "[[File:Ruby (Journal).png|32px]]",
+      "image": "[[File:Ruby.png|32px]]",
       "name": "Ruby",
       "item_type": "Basic Material",
       "stacklimit": "99",
-      "image_raw": "Ruby (Journal).png"
+      "image_raw": "Ruby.png"
     },
     "item_weight": 3,
     "page_name_sub": "Ruby"
@@ -7808,11 +7808,11 @@
   {
     "page_name": "Sacred Oil",
     "item_stacklimit": 50,
-    "item_description": "Made from combining necrotic bonemeal and ectoplasm. Used as a crafting component.",
+    "item_description": "A sanctified oil used in Offering Rituals to moderately boost Prayer Experience.",
     "item_type": "Processed Material",
     "item_name": "Sacred Oil",
     "json": {
-      "description": "Made from combining necrotic bonemeal and ectoplasm. Used as a crafting component.",
+      "description": "A sanctified oil used in Offering Rituals to moderately boost Prayer Experience.",
       "weight": "0.5",
       "image": "[[File:Sacred Oil.png|32px]]",
       "name": "Sacred Oil",
@@ -25521,5 +25521,472 @@
     },
     "item_weight": 1,
     "page_name_sub": "Ring of Devotion"
+  },
+  {
+    "page_name": "Harmonised Crystal",
+    "item_stacklimit": 99,
+    "item_description": "The currency of the elves of Disgleiried. Can be used to barter for goods.",
+    "item_type": "Basic Item",
+    "item_name": "Harmonised Crystal",
+    "json": {
+      "description": "The currency of the elves of Disgleiried. Can be used to barter for goods.",
+      "weight": "0.0",
+      "image": "[[File:Harmonised Crystal.png|32px]]",
+      "name": "Harmonised Crystal",
+      "item_type": "Basic Item",
+      "stacklimit": "99",
+      "image_raw": "Harmonised Crystal.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Harmonised Crystal"
+  },
+  {
+    "page_name": "Undead Oil",
+    "item_stacklimit": 50,
+    "item_description": "Made from combining necrotic bonemeal and ectoplasm. Take to a Sanctifier to remove the undead-ness.",
+    "item_type": "Processed Material",
+    "item_name": "Undead Oil",
+    "json": {
+      "description": "Made from combining necrotic bonemeal and ectoplasm. Take to a Sanctifier to remove the undead-ness.",
+      "weight": "1.0",
+      "image": "[[File:Undead Oil.png|32px]]",
+      "name": "Undead Oil",
+      "item_type": "Processed Material",
+      "stacklimit": "50",
+      "image_raw": "Undead Oil.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Undead Oil"
+  },
+  {
+    "page_name": "Lesser Focused Prayer Potion",
+    "item_stacklimit": 50,
+    "item_description": "PERK: Focused Prayer<br><br>Grants a 15% XP BOOST for the Prayer Skill",
+    "item_type": "Potion",
+    "item_name": "Lesser Focused Prayer Potion",
+    "json": {
+      "description": "PERK: Focused Prayer<br><br>Grants a 15% XP BOOST for the Prayer Skill",
+      "duration": "600 seconds",
+      "stacklimit": "50",
+      "weight": "1.0",
+      "image": "[[File:Lesser Focused Prayer Potion.png|32px]]",
+      "name": "Lesser Focused Prayer Potion",
+      "item_type": "Potion",
+      "perk": {
+        "name": "Focused Prayer",
+        "effect": "Grants a 15% XP BOOST for the Prayer Skill"
+      },
+      "image_raw": "Lesser Focused Prayer Potion.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Lesser Focused Prayer Potion"
+  },
+  {
+    "page_name": "Holy Water",
+    "item_stacklimit": 99,
+    "item_description": "Blessed water from a Sanctifier, use during Offering to slightly improve experience gained.",
+    "item_type": "Processed Material",
+    "item_name": "Holy Water",
+    "json": {
+      "description": "Blessed water from a Sanctifier, use during Offering to slightly improve experience gained.",
+      "weight": "1.0",
+      "image": "[[File:Holy Water.png|32px]]",
+      "name": "Holy Water",
+      "item_type": "Processed Material",
+      "stacklimit": "99",
+      "image_raw": "Holy Water.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Holy Water"
+  },
+  {
+    "page_name": "Snape Grass",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Basic Material",
+    "item_name": "Snape Grass",
+    "json": {
+      "description": "",
+      "weight": "0.1",
+      "image": "[[File:Snape Grass.png|32px]]",
+      "name": "Snape Grass",
+      "item_type": "Basic Material",
+      "stacklimit": "99",
+      "image_raw": "Snape Grass.png"
+    },
+    "item_weight": 0.1,
+    "page_name_sub": "Snape Grass"
+  },
+  {
+    "page_name": "Ranarr Weed",
+    "item_stacklimit": 0,
+    "item_description": "",
+    "item_type": "Basic Material",
+    "item_name": "Ranarr Weed",
+    "json": {
+      "description": "",
+      "weight": "",
+      "image": "[[File:Ranarr Weed.png|32px]]",
+      "name": "Ranarr Weed",
+      "item_type": "Basic Material",
+      "stacklimit": "",
+      "image_raw": "Ranarr Weed.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Ranarr Weed"
+  },
+  {
+    "page_name": "Focused Prayer Potion",
+    "item_stacklimit": 50,
+    "item_description": "PERK: Focused Prayer II<br><br>Grants a 30% XP BOOST for the Prayer Skill",
+    "item_type": "Potion",
+    "item_name": "Focused Prayer Potion",
+    "json": {
+      "description": "PERK: Focused Prayer II<br><br>Grants a 30% XP BOOST for the Prayer Skill",
+      "duration": "300 seconds",
+      "stacklimit": "50",
+      "weight": "1.0",
+      "image": "[[File:Focused Prayer Potion.png|32px]]",
+      "name": "Focused Prayer Potion",
+      "item_type": "Potion",
+      "perk": {
+        "name": "Focused Prayer II",
+        "effect": "Grants a 30% XP BOOST for the Prayer Skill"
+      },
+      "image_raw": "Focused Prayer Potion.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Focused Prayer Potion"
+  },
+  {
+    "page_name": "Dragon Bones",
+    "item_stacklimit": 0,
+    "item_description": "",
+    "item_type": "Basic Material",
+    "item_name": "Dragon Bones",
+    "json": {
+      "description": "",
+      "weight": "",
+      "image": "[[File:Dragon Bones.png|32px]]",
+      "name": "Dragon Bones",
+      "item_type": "Basic Material",
+      "stacklimit": "",
+      "image_raw": "Dragon Bones.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Dragon Bones"
+  },
+  {
+    "page_name": "Evergeen Logs",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Resource",
+    "item_name": "Evergeen Logs",
+    "json": {
+      "compostable": "[[Ultra Compost Bin]]",
+      "description": "",
+      "weight": "",
+      "image": "[[File:Evergeen Logs.png|32px]]",
+      "name": "Evergeen Logs",
+      "item_type": "Resource",
+      "stacklimit": "99",
+      "image_raw": "Evergeen Logs.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Evergeen Logs"
+  },
+  {
+    "page_name": "Snape Grass Seeds",
+    "item_stacklimit": 99,
+    "item_description": "Equip and use these seeds to scatter them in a farming plot and start growing!<br><br>Best planted in Fellhollow plots.",
+    "item_type": "Seed",
+    "item_name": "Snape Grass Seeds",
+    "json": {
+      "description": "Equip and use these seeds to scatter them in a farming plot and start growing!<br><br>Best planted in Fellhollow plots.",
+      "weight": "0.2",
+      "image": "[[File:Snape Grass Seeds.png|32px]]",
+      "name": "Snape Grass Seeds",
+      "item_type": "Seed",
+      "stacklimit": "99",
+      "image_raw": "Snape Grass Seeds.png"
+    },
+    "item_weight": 0.2,
+    "page_name_sub": "Snape Grass Seeds"
+  },
+  {
+    "page_name": "Ranarr Seeds",
+    "item_stacklimit": 99,
+    "item_description": "Equip and use these seeds to scatter them in a farming plot and start growing!<br><br>Best planted in Umbral plots.",
+    "item_type": "Seed",
+    "item_name": "Ranarr Seeds",
+    "json": {
+      "description": "Equip and use these seeds to scatter them in a farming plot and start growing!<br><br>Best planted in Umbral plots.",
+      "weight": "0.0",
+      "image": "[[File:Ranarr Seeds.png|32px]]",
+      "name": "Ranarr Seeds",
+      "item_type": "Seed",
+      "stacklimit": "99",
+      "image_raw": "Ranarr Seeds.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Ranarr Seeds"
+  },
+  {
+    "page_name": "Big Bones",
+    "item_stacklimit": 99,
+    "item_description": "Large and sturdy bones from a sizeable creature.",
+    "item_type": "Basic Material",
+    "item_name": "Big Bones",
+    "json": {
+      "description": "Large and sturdy bones from a sizeable creature.",
+      "weight": "1.5",
+      "image": "[[File:Big Bones.png|32px]]",
+      "name": "Big Bones",
+      "item_type": "Basic Material",
+      "stacklimit": "99",
+      "image_raw": "Big Bones.png"
+    },
+    "item_weight": 1.5,
+    "page_name_sub": "Big Bones"
+  },
+  {
+    "page_name": "Holy Symbol",
+    "item_stacklimit": 1,
+    "item_description": "A necklace that proudly displays the Saradomin symbol.",
+    "item_type": "Basic Item",
+    "item_name": "Holy Symbol",
+    "json": {
+      "description": "A necklace that proudly displays the Saradomin symbol.",
+      "weight": "1.0",
+      "image": "[[File:Holy Symbol.png|32px]]",
+      "name": "Holy Symbol",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Holy Symbol.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Holy Symbol"
+  },
+  {
+    "page_name": "Symbol of Balance",
+    "item_stacklimit": 1,
+    "item_description": "A necklace that proudly displays the Guthix symbol",
+    "item_type": "Basic Item",
+    "item_name": "Symbol of Balance",
+    "json": {
+      "description": "A necklace that proudly displays the Guthix symbol",
+      "weight": "1.0",
+      "image": "[[File:Symbol of Balance.png|32px]]",
+      "name": "Symbol of Balance",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Symbol of Balance.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Symbol of Balance"
+  },
+  {
+    "page_name": "Red Partyhat",
+    "item_stacklimit": 1,
+    "item_description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+    "item_type": "Basic Item",
+    "item_name": "Red Partyhat",
+    "json": {
+      "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+      "weight": "1.0",
+      "image": "[[File:Red Partyhat.png|32px]]",
+      "name": "Red Partyhat",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Red Partyhat.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Red Partyhat"
+  },
+  {
+    "page_name": "Yellow Partyhat",
+    "item_stacklimit": 1,
+    "item_description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+    "item_type": "Basic Item",
+    "item_name": "Yellow Partyhat",
+    "json": {
+      "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+      "weight": "1.0",
+      "image": "[[File:Yellow Partyhat.png|32px]]",
+      "name": "Yellow Partyhat",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Yellow Partyhat.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Yellow Partyhat"
+  },
+  {
+    "page_name": "White Partyhat",
+    "item_stacklimit": 1,
+    "item_description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+    "item_type": "Basic Item",
+    "item_name": "White Partyhat",
+    "json": {
+      "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+      "weight": "1.0",
+      "image": "[[File:White Partyhat.png|32px]]",
+      "name": "White Partyhat",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "White Partyhat.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "White Partyhat"
+  },
+  {
+    "page_name": "Green Partyhat",
+    "item_stacklimit": 1,
+    "item_description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+    "item_type": "Basic Item",
+    "item_name": "Green Partyhat",
+    "json": {
+      "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+      "weight": "1.0",
+      "image": "[[File:Green Partyhat.png|32px]]",
+      "name": "Green Partyhat",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Green Partyhat.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Green Partyhat"
+  },
+  {
+    "page_name": "Blue Partyhat",
+    "item_stacklimit": 1,
+    "item_description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+    "item_type": "Basic Item",
+    "item_name": "Blue Partyhat",
+    "json": {
+      "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+      "weight": "1.0",
+      "image": "[[File:Blue Partyhat.png|32px]]",
+      "name": "Blue Partyhat",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Blue Partyhat.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Blue Partyhat"
+  },
+  {
+    "page_name": "Purple Partyhat",
+    "item_stacklimit": 1,
+    "item_description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+    "item_type": "Basic Item",
+    "item_name": "Purple Partyhat",
+    "json": {
+      "description": "A nice hat from a cracker. Although you didn't get it from a cracker, but we REALLY wanted to keep the old description.",
+      "weight": "1.0",
+      "image": "[[File:Purple Partyhat.png|32px]]",
+      "name": "Purple Partyhat",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Purple Partyhat.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Purple Partyhat"
+  },
+  {
+    "page_name": "Ancient Ceremonial Mask",
+    "item_description": "A mask that seems to stare into your souls. It's in the Zarosian style.",
+    "item_type": "Magic Armour",
+    "item_name": "Ancient Ceremonial Mask",
+    "json": {
+      "description": "A mask that seems to stare into your souls. It's in the Zarosian style.",
+      "weight": "6.0",
+      "image": "[[File:Ancient Ceremonial Mask.png|32px]]",
+      "name": "Ancient Ceremonial Mask",
+      "item_type": "Magic Armour",
+      "image_raw": "Ancient Ceremonial Mask.png"
+    },
+    "item_weight": 6,
+    "page_name_sub": "Ancient Ceremonial Mask"
+  },
+  {
+    "page_name": "Ancient Ceremonial Top",
+    "item_description": "It seems to cast more shadow than is natural. It's in the Zarosian style.",
+    "item_type": "Magic Armour",
+    "item_name": "Ancient Ceremonial Top",
+    "json": {
+      "description": "It seems to cast more shadow than is natural. It's in the Zarosian style.",
+      "weight": "6.0",
+      "image": "[[File:Ancient Ceremonial Top.png|32px]]",
+      "name": "Ancient Ceremonial Top",
+      "item_type": "Magic Armour",
+      "image_raw": "Ancient Ceremonial Top.png"
+    },
+    "item_weight": 6,
+    "page_name_sub": "Ancient Ceremonial Top"
+  },
+  {
+    "page_name": "Ancient Ceremonial Legs",
+    "item_description": "You feel more out of control while wearing them. It's in the Zarosian style.",
+    "item_type": "Magic Armour",
+    "item_name": "Ancient Ceremonial Legs",
+    "json": {
+      "description": "You feel more out of control while wearing them. It's in the Zarosian style.",
+      "weight": "6.0",
+      "image": "[[File:Ancient Ceremonial Legs.png|32px]]",
+      "name": "Ancient Ceremonial Legs",
+      "item_type": "Magic Armour",
+      "image_raw": "Ancient Ceremonial Legs.png"
+    },
+    "item_weight": 6,
+    "page_name_sub": "Ancient Ceremonial Legs"
+  },
+  {
+    "page_name": "Royal Dragonhide Coif",
+    "item_description": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it.",
+    "item_type": "Ranged Armour",
+    "item_name": "Royal Dragonhide Coif",
+    "json": {
+      "description": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it.",
+      "weight": "6.0",
+      "image": "[[File:Royal Dragonhide Coif.png|32px]]",
+      "name": "Royal Dragonhide Coif",
+      "item_type": "Ranged Armour",
+      "image_raw": "Royal Dragonhide Coif.png"
+    },
+    "item_weight": 6,
+    "page_name_sub": "Royal Dragonhide Coif"
+  },
+  {
+    "page_name": "Royal Dragonhide Body",
+    "item_description": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it.",
+    "item_type": "Ranged Armour",
+    "item_name": "Royal Dragonhide Body",
+    "json": {
+      "description": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it.",
+      "weight": "12.0",
+      "image": "[[File:Royal Dragonhide Body.png|32px]]",
+      "name": "Royal Dragonhide Body",
+      "item_type": "Ranged Armour",
+      "image_raw": "Royal Dragonhide Body.png"
+    },
+    "item_weight": 12,
+    "page_name_sub": "Royal Dragonhide Body"
+  },
+  {
+    "page_name": "Royal Dragonhide Legs",
+    "item_description": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it.",
+    "item_type": "Ranged Armour",
+    "item_name": "Royal Dragonhide Legs",
+    "json": {
+      "description": "Formed from the shedded scaled of Kuldra. You feel powerful wearing it.",
+      "weight": "9.0",
+      "image": "[[File:Royal Dragonhide Legs.png|32px]]",
+      "name": "Royal Dragonhide Legs",
+      "item_type": "Ranged Armour",
+      "image_raw": "Royal Dragonhide Legs.png"
+    },
+    "item_weight": 9,
+    "page_name_sub": "Royal Dragonhide Legs"
   }
 ]

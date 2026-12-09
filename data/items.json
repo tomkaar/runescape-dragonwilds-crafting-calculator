@@ -5512,18 +5512,18 @@
     "image": "Bone Dagger.png",
     "variants": [
       {
-        "id": "ba086955d21f",
+        "id": "3ff20710cb30",
         "name": "Bone Dagger",
         "image": "Bone Dagger.png",
         "variantName": null,
         "recipe": {
-          "id": "8144024f62e0",
+          "id": "14bfcc46dab2",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 4
             },
             {
@@ -5970,23 +5970,23 @@
     "image": "Bone Pickaxe.png",
     "variants": [
       {
-        "id": "661d5044559e",
+        "id": "51639b677945",
         "name": "Bone Pickaxe",
         "image": "Bone Pickaxe.png",
         "variantName": null,
         "recipe": {
-          "id": "cdb3e0e727b4",
+          "id": "d86af86d2da1",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
-              "quantity": 8
-            },
-            {
               "itemId": "ash-logs",
               "quantity": 6
+            },
+            {
+              "itemId": "bones",
+              "quantity": 8
             },
             {
               "itemId": "leather",
@@ -6422,23 +6422,23 @@
     "image": "Bone Club.png",
     "variants": [
       {
-        "id": "0a7b53769006",
+        "id": "d65bc923c1e7",
         "name": "Bone Club",
         "image": "Bone Club.png",
         "variantName": null,
         "recipe": {
-          "id": "a18db397481e",
+          "id": "545e28a6481a",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
-              "quantity": 8
-            },
-            {
               "itemId": "ash-logs",
               "quantity": 6
+            },
+            {
+              "itemId": "bones",
+              "quantity": 8
             },
             {
               "itemId": "leather",
@@ -12138,22 +12138,22 @@
     "image": "Chieftain's Blade.png",
     "variants": [
       {
-        "id": "386aa50ebfd2",
+        "id": "9e02cfc73fdc",
         "name": "Chieftain's Blade",
         "image": "Chieftain's Blade.png",
         "variantName": null,
         "recipe": {
-          "id": "80bc5f2588e7",
+          "id": "035ada52d6a3",
           "facilities": [
             "Blacksmith's Bench"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "antler",
               "quantity": 2
             },
             {
-              "itemId": "antler",
+              "itemId": "bones",
               "quantity": 2
             },
             {
@@ -33120,27 +33120,19 @@
     "image": "Sacred Oil.png",
     "variants": [
       {
-        "id": "1f279b47de4d",
+        "id": "3ffae9ccf6eb",
         "name": "Sacred Oil",
         "image": "Sacred Oil.png",
         "variantName": null,
         "recipe": {
-          "id": "39d8b852526f",
+          "id": "0f905985fbac",
           "facilities": [
-            "Brewing Cauldron"
+            "Sanctifier"
           ],
           "materials": [
             {
-              "itemId": "clay-vessel",
+              "itemId": "undead-oil",
               "quantity": 1
-            },
-            {
-              "itemId": "ectoplasm",
-              "quantity": 3
-            },
-            {
-              "itemId": "necrotic-bonemeal",
-              "quantity": 3
             }
           ],
           "quantity": 1,
@@ -33158,7 +33150,7 @@
       "Artisan"
     ],
     "facilities": [
-      "Brewing Cauldron"
+      "Sanctifier"
     ],
     "wikiLink": "Sacred_Oil",
     "weight": 0.5,
@@ -56217,6 +56209,27 @@
           "skills": []
         },
         "usesRecipe": null
+      },
+      {
+        "id": "adb82cefc738",
+        "name": "Ultra Compost",
+        "image": "Ultra Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "ecce4dfe88e8",
+          "facilities": [
+            "Ultra Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "evergeen-logs",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
       }
     ],
     "skills": [],
@@ -72168,6 +72181,530 @@
     "stackLimit": 1
   },
   {
+    "id": "undead-oil",
+    "name": "Undead Oil",
+    "image": "Undead Oil.png",
+    "variants": [
+      {
+        "id": "10a242ba28fa",
+        "name": "Undead Oil",
+        "image": "Undead Oil.png",
+        "variantName": null,
+        "recipe": {
+          "id": "0f099b80d227",
+          "facilities": [
+            "Brewing Cauldron"
+          ],
+          "materials": [
+            {
+              "itemId": "clay-vessel",
+              "quantity": 1
+            },
+            {
+              "itemId": "ectoplasm",
+              "quantity": 3
+            },
+            {
+              "itemId": "necrotic-bonemeal",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Brewing Cauldron"
+    ],
+    "wikiLink": "Undead_Oil",
+    "weight": 1,
+    "itemType": "Processed Material",
+    "stackLimit": 50
+  },
+  {
+    "id": "lesser-focused-prayer-potion",
+    "name": "Lesser Focused Prayer Potion",
+    "image": "Lesser Focused Prayer Potion.png",
+    "variants": [
+      {
+        "id": "9dcae0176f20",
+        "name": "Lesser Focused Prayer Potion",
+        "image": "Lesser Focused Prayer Potion.png",
+        "variantName": null,
+        "recipe": {
+          "id": "1049e90b32ea",
+          "facilities": [
+            "Brewing Cauldron"
+          ],
+          "materials": [
+            {
+              "itemId": "bones",
+              "quantity": 1
+            },
+            {
+              "itemId": "holy-water",
+              "quantity": 1
+            },
+            {
+              "itemId": "snapdragon",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Brewing Cauldron"
+    ],
+    "wikiLink": "Lesser_Focused_Prayer_Potion",
+    "weight": 1,
+    "itemType": "Potion",
+    "stackLimit": 50
+  },
+  {
+    "id": "holy-water",
+    "name": "Holy Water",
+    "image": "Holy Water.png",
+    "variants": [
+      {
+        "id": "50b55149975f",
+        "name": "Holy Water",
+        "image": "Holy Water.png",
+        "variantName": null,
+        "recipe": {
+          "id": "01cbdf112327",
+          "facilities": [
+            "Sanctifier"
+          ],
+          "materials": [
+            {
+              "itemId": "clean-water",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Sanctifier"
+    ],
+    "wikiLink": "Holy_Water",
+    "weight": 1,
+    "itemType": "Processed Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "incense-burner",
+    "name": "Incense Burner",
+    "image": "Incense Burner.png",
+    "variants": [
+      {
+        "id": "9af705936fd0",
+        "name": "Incense Burner",
+        "image": "Incense Burner.png",
+        "variantName": null,
+        "recipe": {
+          "id": "cacb353157b7",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 3
+            },
+            {
+              "itemId": "bronze-leaf",
+              "quantity": 1
+            },
+            {
+              "itemId": "stone",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Prayer",
+              "experience": 26
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Prayer"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Incense_Burner"
+  },
+  {
+    "id": "focused-prayer-potion",
+    "name": "Focused Prayer Potion",
+    "image": "Focused Prayer Potion.png",
+    "variants": [
+      {
+        "id": "7d1a23797319",
+        "name": "Focused Prayer Potion",
+        "image": "Focused Prayer Potion.png",
+        "variantName": null,
+        "recipe": {
+          "id": "f689b00b6eb5",
+          "facilities": [
+            "Brewing Cauldron"
+          ],
+          "materials": [
+            {
+              "itemId": "sacred-oil",
+              "quantity": 1
+            },
+            {
+              "itemId": "snape-grass",
+              "quantity": 1
+            },
+            {
+              "itemId": "undead-bones",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Brewing Cauldron"
+    ],
+    "wikiLink": "Focused_Prayer_Potion",
+    "weight": 1,
+    "itemType": "Potion",
+    "stackLimit": 50
+  },
+  {
+    "id": "elven-wall-mounted-torch-2",
+    "name": "Elven Wall-Mounted Torch 2",
+    "image": "Elven Wall-Mounted Torch 2.png",
+    "variants": [
+      {
+        "id": "65f2ebbe2ce1",
+        "name": "Elven Wall-Mounted Torch 2",
+        "image": "Elven Wall-Mounted Torch 2.png",
+        "variantName": null,
+        "recipe": {
+          "id": "3e2ae58c817b",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "evergeen-logs",
+              "quantity": 1
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 4
+            },
+            {
+              "itemId": "rune-bar",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": [
+          ""
+        ]
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Elven_Wall-Mounted_Torch_2"
+  },
+  {
+    "id": "elven-wall-mounted-torch-1",
+    "name": "Elven Wall-Mounted Torch 1",
+    "image": "Elven Wall-Mounted Torch 1.png",
+    "variants": [
+      {
+        "id": "423d2cb6b3b6",
+        "name": "Elven Wall-Mounted Torch 1",
+        "image": "Elven Wall-Mounted Torch 1.png",
+        "variantName": null,
+        "recipe": {
+          "id": "425128f9cfc2",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 4
+            },
+            {
+              "itemId": "rune-bar",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": [
+          ""
+        ]
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Elven_Wall-Mounted_Torch_1"
+  },
+  {
+    "id": "textile-storage",
+    "name": "Textile Storage",
+    "image": "Textile Storage.png",
+    "variants": [
+      {
+        "id": "1ff910073f16",
+        "name": "Textile Storage",
+        "image": "Textile Storage.png",
+        "variantName": null,
+        "recipe": {
+          "id": "83d2a37532e4",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "oak-logs",
+              "quantity": 20
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Textile_Storage"
+  },
+  {
+    "id": "sanctifier",
+    "name": "Sanctifier",
+    "image": "Sanctifier.png",
+    "variants": [
+      {
+        "id": "1a1031129cc1",
+        "name": "Sanctifier",
+        "image": "Sanctifier.png",
+        "variantName": null,
+        "recipe": {
+          "id": "47808e97b405",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "bronze-leaf",
+              "quantity": 2
+            },
+            {
+              "itemId": "stone",
+              "quantity": 10
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Sanctifier"
+  },
+  {
+    "id": "holy-symbol",
+    "name": "Holy Symbol",
+    "image": "Holy Symbol.png",
+    "variants": [
+      {
+        "id": "4f2cbf7d2aa5",
+        "name": "Holy Symbol",
+        "image": "Holy Symbol.png",
+        "variantName": null,
+        "recipe": {
+          "id": "ed938b7884b1",
+          "facilities": [
+            "Jeweler's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "clay-mould",
+              "quantity": 2
+            },
+            {
+              "itemId": "gold-bar",
+              "quantity": 2
+            },
+            {
+              "itemId": "silver-bar",
+              "quantity": 2
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": []
+        },
+        "usesRecipe": [
+          ""
+        ]
+      }
+    ],
+    "skills": [],
+    "facilities": [
+      "Jeweler's Bench"
+    ],
+    "wikiLink": "Holy_Symbol",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "symbol-of-balance",
+    "name": "Symbol of Balance",
+    "image": "Symbol of Balance.png",
+    "variants": [
+      {
+        "id": "e9bfffeb8129",
+        "name": "Symbol of Balance",
+        "image": "Symbol of Balance.png",
+        "variantName": null,
+        "recipe": {
+          "id": "1be0346da813",
+          "facilities": [
+            "Jeweler's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "clay-mould",
+              "quantity": 2
+            },
+            {
+              "itemId": "gold-bar",
+              "quantity": 2
+            },
+            {
+              "itemId": "silver-bar",
+              "quantity": 2
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": []
+        },
+        "usesRecipe": [
+          ""
+        ]
+      }
+    ],
+    "skills": [],
+    "facilities": [
+      "Jeweler's Bench"
+    ],
+    "wikiLink": "Symbol_of_Balance",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
     "id": "goblin-pack",
     "name": "Goblin Pack",
     "image": "Goblin Pack.png",
@@ -72712,12 +73249,12 @@
   {
     "id": "bones",
     "name": "Bones",
-    "image": "Animal Bone.png",
+    "image": "Bones.png",
     "variants": [
       {
         "id": "bones",
         "name": "Bones",
-        "image": "Animal Bone.png",
+        "image": "Bones.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -75821,12 +76358,12 @@
   {
     "id": "ruby",
     "name": "Ruby",
-    "image": "Ruby (Journal).png",
+    "image": "Ruby.png",
     "variants": [
       {
         "id": "ruby",
         "name": "Ruby",
-        "image": "Ruby (Journal).png",
+        "image": "Ruby.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -77466,7 +78003,7 @@
       {
         "name": "Iasadair - The Merchant",
         "currency": "Garou Chit",
-        "cost": 45
+        "cost": 80
       }
     ],
     "bought_by": [
@@ -87754,5 +88291,419 @@
     "weight": 0,
     "itemType": "Quest Item",
     "stackLimit": 1
+  },
+  {
+    "id": "harmonised-crystal",
+    "name": "Harmonised Crystal",
+    "image": "Harmonised Crystal.png",
+    "variants": [
+      {
+        "id": "harmonised-crystal",
+        "name": "Harmonised Crystal",
+        "image": "Harmonised Crystal.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Harmonised_Crystal",
+    "weight": 0,
+    "itemType": "Basic Item",
+    "stackLimit": 99
+  },
+  {
+    "id": "snape-grass",
+    "name": "Snape Grass",
+    "image": "Snape Grass.png",
+    "variants": [
+      {
+        "id": "snape-grass",
+        "name": "Snape Grass",
+        "image": "Snape Grass.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Snape_Grass",
+    "weight": 0.1,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ranarr-weed",
+    "name": "Ranarr Weed",
+    "image": "Ranarr Weed.png",
+    "variants": [
+      {
+        "id": "ranarr-weed",
+        "name": "Ranarr Weed",
+        "image": "Ranarr Weed.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ranarr_Weed",
+    "weight": 0,
+    "itemType": "Basic Material",
+    "stackLimit": 0
+  },
+  {
+    "id": "dragon-bones",
+    "name": "Dragon Bones",
+    "image": "Dragon Bones.png",
+    "variants": [
+      {
+        "id": "dragon-bones",
+        "name": "Dragon Bones",
+        "image": "Dragon Bones.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Dragon_Bones",
+    "weight": 0,
+    "itemType": "Basic Material",
+    "stackLimit": 0
+  },
+  {
+    "id": "evergeen-logs",
+    "name": "Evergeen Logs",
+    "image": "Evergeen Logs.png",
+    "variants": [
+      {
+        "id": "evergeen-logs",
+        "name": "Evergeen Logs",
+        "image": "Evergeen Logs.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Evergeen_Logs",
+    "weight": 0,
+    "itemType": "Resource",
+    "stackLimit": 99
+  },
+  {
+    "id": "snape-grass-seeds",
+    "name": "Snape Grass Seeds",
+    "image": "Snape Grass Seeds.png",
+    "variants": [
+      {
+        "id": "snape-grass-seeds",
+        "name": "Snape Grass Seeds",
+        "image": "Snape Grass Seeds.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Snape_Grass_Seeds",
+    "weight": 0.2,
+    "itemType": "Seed",
+    "stackLimit": 99
+  },
+  {
+    "id": "ranarr-seeds",
+    "name": "Ranarr Seeds",
+    "image": "Ranarr Seeds.png",
+    "variants": [
+      {
+        "id": "ranarr-seeds",
+        "name": "Ranarr Seeds",
+        "image": "Ranarr Seeds.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ranarr_Seeds",
+    "weight": 0,
+    "itemType": "Seed",
+    "stackLimit": 99
+  },
+  {
+    "id": "big-bones",
+    "name": "Big Bones",
+    "image": "Big Bones.png",
+    "variants": [
+      {
+        "id": "big-bones",
+        "name": "Big Bones",
+        "image": "Big Bones.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Big_Bones",
+    "weight": 1.5,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "red-partyhat",
+    "name": "Red Partyhat",
+    "image": "Red Partyhat.png",
+    "variants": [
+      {
+        "id": "red-partyhat",
+        "name": "Red Partyhat",
+        "image": "Red Partyhat.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Red_Partyhat",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "yellow-partyhat",
+    "name": "Yellow Partyhat",
+    "image": "Yellow Partyhat.png",
+    "variants": [
+      {
+        "id": "yellow-partyhat",
+        "name": "Yellow Partyhat",
+        "image": "Yellow Partyhat.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Yellow_Partyhat",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "white-partyhat",
+    "name": "White Partyhat",
+    "image": "White Partyhat.png",
+    "variants": [
+      {
+        "id": "white-partyhat",
+        "name": "White Partyhat",
+        "image": "White Partyhat.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "White_Partyhat",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "green-partyhat",
+    "name": "Green Partyhat",
+    "image": "Green Partyhat.png",
+    "variants": [
+      {
+        "id": "green-partyhat",
+        "name": "Green Partyhat",
+        "image": "Green Partyhat.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Green_Partyhat",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "blue-partyhat",
+    "name": "Blue Partyhat",
+    "image": "Blue Partyhat.png",
+    "variants": [
+      {
+        "id": "blue-partyhat",
+        "name": "Blue Partyhat",
+        "image": "Blue Partyhat.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Blue_Partyhat",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "purple-partyhat",
+    "name": "Purple Partyhat",
+    "image": "Purple Partyhat.png",
+    "variants": [
+      {
+        "id": "purple-partyhat",
+        "name": "Purple Partyhat",
+        "image": "Purple Partyhat.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Purple_Partyhat",
+    "weight": 1,
+    "itemType": "Basic Item",
+    "stackLimit": 1
+  },
+  {
+    "id": "ancient-ceremonial-mask",
+    "name": "Ancient Ceremonial Mask",
+    "image": "Ancient Ceremonial Mask.png",
+    "variants": [
+      {
+        "id": "ancient-ceremonial-mask",
+        "name": "Ancient Ceremonial Mask",
+        "image": "Ancient Ceremonial Mask.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ancient_Ceremonial_Mask",
+    "weight": 6,
+    "itemType": "Magic Armour"
+  },
+  {
+    "id": "ancient-ceremonial-top",
+    "name": "Ancient Ceremonial Top",
+    "image": "Ancient Ceremonial Top.png",
+    "variants": [
+      {
+        "id": "ancient-ceremonial-top",
+        "name": "Ancient Ceremonial Top",
+        "image": "Ancient Ceremonial Top.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ancient_Ceremonial_Top",
+    "weight": 6,
+    "itemType": "Magic Armour"
+  },
+  {
+    "id": "ancient-ceremonial-legs",
+    "name": "Ancient Ceremonial Legs",
+    "image": "Ancient Ceremonial Legs.png",
+    "variants": [
+      {
+        "id": "ancient-ceremonial-legs",
+        "name": "Ancient Ceremonial Legs",
+        "image": "Ancient Ceremonial Legs.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ancient_Ceremonial_Legs",
+    "weight": 6,
+    "itemType": "Magic Armour"
+  },
+  {
+    "id": "royal-dragonhide-coif",
+    "name": "Royal Dragonhide Coif",
+    "image": "Royal Dragonhide Coif.png",
+    "variants": [
+      {
+        "id": "royal-dragonhide-coif",
+        "name": "Royal Dragonhide Coif",
+        "image": "Royal Dragonhide Coif.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Royal_Dragonhide_Coif",
+    "weight": 6,
+    "itemType": "Ranged Armour"
+  },
+  {
+    "id": "royal-dragonhide-body",
+    "name": "Royal Dragonhide Body",
+    "image": "Royal Dragonhide Body.png",
+    "variants": [
+      {
+        "id": "royal-dragonhide-body",
+        "name": "Royal Dragonhide Body",
+        "image": "Royal Dragonhide Body.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Royal_Dragonhide_Body",
+    "weight": 12,
+    "itemType": "Ranged Armour"
+  },
+  {
+    "id": "royal-dragonhide-legs",
+    "name": "Royal Dragonhide Legs",
+    "image": "Royal Dragonhide Legs.png",
+    "variants": [
+      {
+        "id": "royal-dragonhide-legs",
+        "name": "Royal Dragonhide Legs",
+        "image": "Royal Dragonhide Legs.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Royal_Dragonhide_Legs",
+    "weight": 9,
+    "itemType": "Ranged Armour"
   }
 ]

@@ -1189,14 +1189,14 @@
   },
   {
     "page_name_sub": "Iasadair - The Merchant",
-    "sold_item_json": "{\"Mode\":\"sell\",\"Sold by\":\"Iasadair - The Merchant\",\"Currency\":\"Garou Chit\",\"Cost\":45}",
+    "sold_item_json": "{\"Mode\":\"sell\",\"Sold by\":\"Iasadair - The Merchant\",\"Currency\":\"Garou Chit\",\"Cost\":80}",
     "sold_item": "Dragonwolf Hide",
     "page_name": "Iasadair - The Merchant",
     "json": {
       "Mode": "sell",
       "Sold by": "Iasadair - The Merchant",
       "Currency": "Garou Chit",
-      "Cost": 45
+      "Cost": 80
     }
   },
   {
