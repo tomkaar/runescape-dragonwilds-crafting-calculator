@@ -5600,7 +5600,7 @@
   {
     "uses_material": [
       "Small Animal Fang",
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -5619,11 +5619,11 @@
         },
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -6148,7 +6148,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "bones",
       "Ash Logs",
       "Leather"
     ],
@@ -6160,11 +6160,11 @@
       "materials": [
         {
           "quantity": "8",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "bones",
+          "link": "bones",
           "qty": "8",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "bones",
+          "image": "[[File:bones.png|30px|link=bones]]"
         },
         {
           "quantity": "6",
@@ -6821,7 +6821,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Ash Logs",
       "Leather"
     ],
@@ -6833,11 +6833,11 @@
       "materials": [
         {
           "quantity": "8",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "8",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "6",
@@ -14722,7 +14722,7 @@
     "uses_material": [
       "Bronze Bar",
       "Antler",
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Artisan"
@@ -14749,11 +14749,11 @@
         },
         {
           "quantity": "2",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "2",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -44485,39 +44485,21 @@
   },
   {
     "uses_material": [
-      "Ectoplasm",
-      "Necrotic Bonemeal",
-      "Clay Vessel"
+      "Undead Oil"
     ],
     "uses_skill": [
       "Artisan"
     ],
     "json": {
-      "facility": "Brewing Cauldron",
+      "facility": "Sanctifier",
       "materials": [
         {
-          "quantity": "3",
-          "name": "Ectoplasm",
-          "link": "Ectoplasm",
-          "qty": "3",
-          "item": "Ectoplasm",
-          "image": "[[File:Ectoplasm.png|30px|link=Ectoplasm]]"
-        },
-        {
-          "quantity": "3",
-          "name": "Necrotic Bonemeal",
-          "link": "Necrotic Bonemeal",
-          "qty": "3",
-          "item": "Necrotic Bonemeal",
-          "image": "[[File:Necrotic Bonemeal.png|30px|link=Necrotic Bonemeal]]"
-        },
-        {
           "quantity": "1",
-          "name": "Clay Vessel",
-          "link": "Clay Vessel",
+          "name": "Undead Oil",
+          "link": "Undead Oil",
           "qty": "1",
-          "item": "Clay Vessel",
-          "image": "[[File:Clay Vessel.png|30px|link=Clay Vessel]]"
+          "item": "Undead Oil",
+          "image": "[[File:Undead Oil.png|30px|link=Undead Oil]]"
         }
       ],
       "skills": [
@@ -44539,7 +44521,7 @@
       }
     },
     "uses_facility": [
-      "Brewing Cauldron"
+      "Sanctifier"
     ],
     "output": [
       "Sacred Oil"
@@ -96117,6 +96099,688 @@
     ],
     "output": [
       "Ring of Devotion"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ectoplasm",
+      "Necrotic Bonemeal",
+      "Clay Vessel"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Brewing Cauldron",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Ectoplasm",
+          "link": "Ectoplasm",
+          "qty": "3",
+          "item": "Ectoplasm",
+          "image": "[[File:Ectoplasm.png|30px|link=Ectoplasm]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Necrotic Bonemeal",
+          "link": "Necrotic Bonemeal",
+          "qty": "3",
+          "item": "Necrotic Bonemeal",
+          "image": "[[File:Necrotic Bonemeal.png|30px|link=Necrotic Bonemeal]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Clay Vessel",
+          "link": "Clay Vessel",
+          "qty": "1",
+          "item": "Clay Vessel",
+          "image": "[[File:Clay Vessel.png|30px|link=Clay Vessel]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Undead Oil"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Undead Oil",
+        "link": "Undead Oil",
+        "qty": "1",
+        "item": "Undead Oil",
+        "image": "[[File:Undead Oil.png|30px|link=Undead Oil]]"
+      }
+    },
+    "uses_facility": [
+      "Brewing Cauldron"
+    ],
+    "output": [
+      "Undead Oil"
+    ]
+  },
+  {
+    "uses_material": [
+      "Holy Water",
+      "Snapdragon",
+      "Bones"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Brewing Cauldron",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Holy Water",
+          "link": "Holy Water",
+          "qty": "1",
+          "item": "Holy Water",
+          "image": "[[File:Holy Water.png|30px|link=Holy Water]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Snapdragon",
+          "link": "Snapdragon",
+          "qty": "1",
+          "item": "Snapdragon",
+          "image": "[[File:Snapdragon.png|30px|link=Snapdragon]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Bones",
+          "link": "Bones",
+          "qty": "1",
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Lesser Focused Prayer Potion"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Lesser Focused Prayer Potion",
+        "link": "Lesser Focused Prayer Potion",
+        "qty": "1",
+        "item": "Lesser Focused Prayer Potion",
+        "image": "[[File:Lesser Focused Prayer Potion.png|30px|link=Lesser Focused Prayer Potion]]"
+      }
+    },
+    "uses_facility": [
+      "Brewing Cauldron"
+    ],
+    "output": [
+      "Lesser Focused Prayer Potion"
+    ]
+  },
+  {
+    "uses_material": [
+      "Clean Water"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Sanctifier",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Clean Water",
+          "link": "Clean Water",
+          "qty": "4",
+          "item": "Clean Water",
+          "image": "[[File:Clean Water.png|30px|link=Clean Water]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Holy Water"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Holy Water",
+        "link": "Holy Water",
+        "qty": 1,
+        "item": "Holy Water",
+        "image": "[[File:Holy Water.png|30px|link=Holy Water]]"
+      }
+    },
+    "uses_facility": [
+      "Sanctifier"
+    ],
+    "output": [
+      "Holy Water"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ash Logs",
+      "Stone",
+      "Bronze Leaf"
+    ],
+    "uses_skill": [
+      "Prayer"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "3",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Stone",
+          "link": "Stone",
+          "qty": "5",
+          "item": "Stone",
+          "image": "[[File:Stone.png|30px|link=Stone]]"
+        },
+        {
+          "quantity": 1,
+          "name": "Bronze Leaf",
+          "link": "Bronze Leaf",
+          "qty": 1,
+          "item": "Bronze Leaf",
+          "image": "[[File:Bronze Leaf.png|30px|link=Bronze Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Prayer",
+          "experience": "26"
+        }
+      ],
+      "outputs": [
+        "Incense Burner"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Incense Burner",
+        "link": "Incense Burner",
+        "qty": 1,
+        "item": "Incense Burner",
+        "image": "[[File:Incense Burner.png|30px|link=Incense Burner]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Incense Burner"
+    ]
+  },
+  {
+    "uses_material": [
+      "Snape Grass",
+      "Undead Bones",
+      "Sacred Oil"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Brewing Cauldron",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Snape Grass",
+          "link": "Snape Grass",
+          "qty": "1",
+          "item": "Snape Grass",
+          "image": "[[File:Snape Grass.png|30px|link=Snape Grass]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Undead Bones",
+          "link": "Undead Bones",
+          "qty": "1",
+          "item": "Undead Bones",
+          "image": "[[File:Undead Bones.png|30px|link=Undead Bones]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Sacred Oil",
+          "link": "Sacred Oil",
+          "qty": "1",
+          "item": "Sacred Oil",
+          "image": "[[File:Sacred Oil.png|30px|link=Sacred Oil]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Focused Prayer Potion"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Focused Prayer Potion",
+        "link": "Focused Prayer Potion",
+        "qty": "1",
+        "item": "Focused Prayer Potion",
+        "image": "[[File:Focused Prayer Potion.png|30px|link=Focused Prayer Potion]]"
+      }
+    },
+    "uses_facility": [
+      "Brewing Cauldron"
+    ],
+    "output": [
+      "Focused Prayer Potion"
+    ]
+  },
+  {
+    "uses_material": [
+      "Harmonised Crystal",
+      "Rune Bar",
+      "Evergeen Logs"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "recipe": "",
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "4",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Rune Bar",
+          "link": "Rune Bar",
+          "qty": "1",
+          "item": "Rune Bar",
+          "image": "[[File:Rune Bar.png|30px|link=Rune Bar]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Evergeen Logs",
+          "link": "Evergeen Logs",
+          "qty": "1",
+          "item": "Evergeen Logs",
+          "image": "[[File:Evergeen Logs.png|30px|link=Evergeen Logs]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "?"
+        }
+      ],
+      "outputs": [
+        "Elven Wall-Mounted Torch 2"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Elven Wall-Mounted Torch 2",
+        "link": "Elven Wall-Mounted Torch 2",
+        "qty": 1,
+        "item": "Elven Wall-Mounted Torch 2",
+        "image": "[[File:Elven Wall-Mounted Torch 2.png|30px|link=Elven Wall-Mounted Torch 2]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "uses_recipe": [
+      ""
+    ],
+    "output": [
+      "Elven Wall-Mounted Torch 2"
+    ]
+  },
+  {
+    "uses_material": [
+      "Harmonised Crystal",
+      "Rune Bar"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "recipe": "",
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "4",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Rune Bar",
+          "link": "Rune Bar",
+          "qty": "1",
+          "item": "Rune Bar",
+          "image": "[[File:Rune Bar.png|30px|link=Rune Bar]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "?"
+        }
+      ],
+      "outputs": [
+        "Elven Wall-Mounted Torch 1"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Elven Wall-Mounted Torch 1",
+        "link": "Elven Wall-Mounted Torch 1",
+        "qty": 1,
+        "item": "Elven Wall-Mounted Torch 1",
+        "image": "[[File:Elven Wall-Mounted Torch 1.png|30px|link=Elven Wall-Mounted Torch 1]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "uses_recipe": [
+      ""
+    ],
+    "output": [
+      "Elven Wall-Mounted Torch 1"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Ultra Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Evergeen Logs",
+          "link": "Evergeen Logs",
+          "qty": "1",
+          "image": "[[File:Evergeen Logs.png|30px|link=Evergeen Logs]]",
+          "item": "Evergeen Logs"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": 10,
+        "name": "Ultra Compost",
+        "link": "Ultra Compost",
+        "qty": 10,
+        "image": "[[File:Ultra Compost.png|30px|link=Ultra Compost]]",
+        "item": "Ultra Compost"
+      },
+      "outputs": [
+        "Ultra Compost"
+      ]
+    },
+    "uses_facility": [
+      "Ultra Compost Bin"
+    ],
+    "uses_material": [
+      "Evergeen Logs"
+    ],
+    "output": [
+      "Ultra Compost"
+    ]
+  },
+  {
+    "uses_material": [
+      "Oak Logs"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "20",
+          "name": "Oak Logs",
+          "link": "Oak Logs",
+          "qty": "20",
+          "item": "Oak Logs",
+          "image": "[[File:Oak Logs.png|30px|link=Oak Logs]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "?"
+        }
+      ],
+      "outputs": [
+        "Textile Storage"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Textile Storage",
+        "link": "Textile Storage",
+        "qty": 1,
+        "item": "Textile Storage",
+        "image": "[[File:Textile Storage.png|30px|link=Textile Storage]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Textile Storage"
+    ]
+  },
+  {
+    "uses_material": [
+      "Stone",
+      "Bronze Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Stone",
+          "link": "Stone",
+          "qty": "10",
+          "item": "Stone",
+          "image": "[[File:Stone.png|30px|link=Stone]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Bronze Leaf",
+          "link": "Bronze Leaf",
+          "qty": "2",
+          "item": "Bronze Leaf",
+          "image": "[[File:Bronze Leaf.png|30px|link=Bronze Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Sanctifier"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Sanctifier",
+        "link": "Sanctifier",
+        "qty": 1,
+        "item": "Sanctifier",
+        "image": "[[File:Sanctifier.png|30px|link=Sanctifier]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Sanctifier"
+    ]
+  },
+  {
+    "uses_material": [
+      "Clay Mould",
+      "Gold Bar",
+      "Silver Bar",
+      "Vault Shard"
+    ],
+    "uses_recipe": [
+      ""
+    ],
+    "uses_facility": [
+      "Jeweler's Bench"
+    ],
+    "json": {
+      "recipe": "",
+      "facility": "Jeweler's Bench",
+      "materials": [
+        {
+          "quantity": "2",
+          "name": "Clay Mould",
+          "link": "Clay Mould",
+          "qty": "2",
+          "item": "Clay Mould",
+          "image": "[[File:Clay Mould.png|30px|link=Clay Mould]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Gold Bar",
+          "link": "Gold Bar",
+          "qty": "2",
+          "item": "Gold Bar",
+          "image": "[[File:Gold Bar.png|30px|link=Gold Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Silver Bar",
+          "link": "Silver Bar",
+          "qty": "2",
+          "item": "Silver Bar",
+          "image": "[[File:Silver Bar.png|30px|link=Silver Bar]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "3",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [],
+      "outputs": [
+        "Holy Symbol"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Holy Symbol",
+        "link": "Holy Symbol",
+        "qty": "1",
+        "item": "Holy Symbol",
+        "image": "[[File:Holy Symbol.png|30px|link=Holy Symbol]]"
+      }
+    },
+    "output": [
+      "Holy Symbol"
+    ]
+  },
+  {
+    "uses_material": [
+      "Clay Mould",
+      "Gold Bar",
+      "Silver Bar",
+      "Vault Shard"
+    ],
+    "uses_recipe": [
+      ""
+    ],
+    "uses_facility": [
+      "Jeweler's Bench"
+    ],
+    "json": {
+      "recipe": "",
+      "facility": "Jeweler's Bench",
+      "materials": [
+        {
+          "quantity": "2",
+          "name": "Clay Mould",
+          "link": "Clay Mould",
+          "qty": "2",
+          "item": "Clay Mould",
+          "image": "[[File:Clay Mould.png|30px|link=Clay Mould]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Gold Bar",
+          "link": "Gold Bar",
+          "qty": "2",
+          "item": "Gold Bar",
+          "image": "[[File:Gold Bar.png|30px|link=Gold Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Silver Bar",
+          "link": "Silver Bar",
+          "qty": "2",
+          "item": "Silver Bar",
+          "image": "[[File:Silver Bar.png|30px|link=Silver Bar]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "3",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [],
+      "outputs": [
+        "Symbol of Balance"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Symbol of Balance",
+        "link": "Symbol of Balance",
+        "qty": "1",
+        "item": "Symbol of Balance",
+        "image": "[[File:Symbol of Balance.png|30px|link=Symbol of Balance]]"
+      }
+    },
+    "output": [
+      "Symbol of Balance"
     ]
   }
 ]

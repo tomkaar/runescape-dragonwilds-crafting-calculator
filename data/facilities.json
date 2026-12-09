@@ -104,6 +104,10 @@
     "name": "Rune Altar"
   },
   {
+    "id": "sanctifier",
+    "name": "Sanctifier"
+  },
+  {
     "id": "sawmill",
     "name": "Sawmill"
   },
