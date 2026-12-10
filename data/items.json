@@ -422,27 +422,6 @@
         "usesRecipe": null
       },
       {
-        "id": "933c285a8a5e",
-        "name": "Compost",
-        "image": "Compost.png",
-        "variantName": null,
-        "recipe": {
-          "id": "e0b11e038705",
-          "facilities": [
-            "Compost Bin"
-          ],
-          "materials": [
-            {
-              "itemId": "small-animal-fang",
-              "quantity": 1
-            }
-          ],
-          "quantity": 10,
-          "skills": []
-        },
-        "usesRecipe": null
-      },
-      {
         "id": "0f7b1d7398ae",
         "name": "Compost",
         "image": "Compost.png",
@@ -1782,6 +1761,27 @@
             }
           ],
           "quantity": 1,
+          "skills": []
+        },
+        "usesRecipe": null
+      },
+      {
+        "id": "88672342377f",
+        "name": "Compost",
+        "image": "Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "98e0c9abf6f5",
+          "facilities": [
+            "Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "small-bones",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
           "skills": []
         },
         "usesRecipe": null
@@ -5050,12 +5050,12 @@
     "image": "Bronze Dagger.png",
     "variants": [
       {
-        "id": "52e25a02125a",
+        "id": "1a6729ba59a0",
         "name": "Bronze Dagger",
         "image": "Bronze Dagger.png",
         "variantName": null,
         "recipe": {
-          "id": "bc4a10de7ad5",
+          "id": "1ae2424402f6",
           "facilities": [
             "Blacksmith's Bench"
           ],
@@ -5065,7 +5065,7 @@
               "quantity": 6
             },
             {
-              "itemId": "small-animal-fang",
+              "itemId": "small-bones",
               "quantity": 3
             },
             {
@@ -5512,12 +5512,12 @@
     "image": "Bone Dagger.png",
     "variants": [
       {
-        "id": "3ff20710cb30",
+        "id": "1543a90a9be2",
         "name": "Bone Dagger",
         "image": "Bone Dagger.png",
         "variantName": null,
         "recipe": {
-          "id": "14bfcc46dab2",
+          "id": "ce7315ff0b7b",
           "facilities": [
             "Crafting Table"
           ],
@@ -5531,7 +5531,7 @@
               "quantity": 2
             },
             {
-              "itemId": "small-animal-fang",
+              "itemId": "small-bones",
               "quantity": 4
             }
           ],
@@ -5672,12 +5672,12 @@
     "image": "Fang Arrow.png",
     "variants": [
       {
-        "id": "83a9da791a59",
+        "id": "42741204b09c",
         "name": "Fang Arrow",
         "image": "Fang Arrow.png",
         "variantName": null,
         "recipe": {
-          "id": "5033da07e9bb",
+          "id": "0b515f1bc051",
           "facilities": [
             "Crafting Table"
           ],
@@ -5691,7 +5691,7 @@
               "quantity": 1
             },
             {
-              "itemId": "small-animal-fang",
+              "itemId": "small-bones",
               "quantity": 1
             }
           ],
@@ -7111,12 +7111,12 @@
     "image": "Evasive Infusion.png",
     "variants": [
       {
-        "id": "20e72a1b2f53",
+        "id": "dc0e77a97bd4",
         "name": "Evasive Infusion",
         "image": "Evasive Infusion.png",
         "variantName": null,
         "recipe": {
-          "id": "5cb26e349eda",
+          "id": "14f08f68caab",
           "facilities": [
             "Stone Range",
             "Cooking Range"
@@ -7127,7 +7127,7 @@
               "quantity": 1
             },
             {
-              "itemId": "small-animal-fang",
+              "itemId": "small-bones",
               "quantity": 1
             }
           ],
@@ -10185,12 +10185,12 @@
     "image": "Weak Focused Attack Potion.png",
     "variants": [
       {
-        "id": "c8a8ea5913f7",
+        "id": "2d7546e5e4cf",
         "name": "Weak Focused Attack Potion",
         "image": "Weak Focused Attack Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "9944cd09d9f2",
+          "id": "377d19f46515",
           "facilities": [
             "Brewing Cauldron"
           ],
@@ -10204,7 +10204,7 @@
               "quantity": 1
             },
             {
-              "itemId": "small-animal-fang",
+              "itemId": "small-bones",
               "quantity": 1
             }
           ],
@@ -45725,12 +45725,12 @@
     "image": "Focused Attack Potion.png",
     "variants": [
       {
-        "id": "9ade48f1c787",
+        "id": "846368e3cacf",
         "name": "Focused Attack Potion",
         "image": "Focused Attack Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "7a732d98373c",
+          "id": "294e99c30afe",
           "facilities": [
             "Brewing Cauldron"
           ],
@@ -45744,7 +45744,7 @@
               "quantity": 1
             },
             {
-              "itemId": "small-animal-fang",
+              "itemId": "small-bones",
               "quantity": 1
             }
           ],
@@ -56211,18 +56211,18 @@
         "usesRecipe": null
       },
       {
-        "id": "adb82cefc738",
+        "id": "50ead12cb25f",
         "name": "Ultra Compost",
         "image": "Ultra Compost.png",
         "variantName": null,
         "recipe": {
-          "id": "ecce4dfe88e8",
+          "id": "9edc9de24edc",
           "facilities": [
             "Ultra Compost Bin"
           ],
           "materials": [
             {
-              "itemId": "evergeen-logs",
+              "itemId": "evergreen-logs",
               "quantity": 1
             }
           ],
@@ -70480,12 +70480,12 @@
     "image": "Zombie Rat Trophy.png",
     "variants": [
       {
-        "id": "38bb6380e17b",
+        "id": "ae9ca5429808",
         "name": "Zombie Rat Trophy",
         "image": "Zombie Rat Trophy.png",
         "variantName": null,
         "recipe": {
-          "id": "859cd1937c80",
+          "id": "bf375eb6b235",
           "facilities": [
             "Build Menu"
           ],
@@ -70499,7 +70499,7 @@
               "quantity": 2
             },
             {
-              "itemId": "small-animal-fang",
+              "itemId": "small-bones",
               "quantity": 2
             }
           ],
@@ -72379,12 +72379,12 @@
     "image": "Focused Prayer Potion.png",
     "variants": [
       {
-        "id": "7d1a23797319",
+        "id": "fdda35d2926b",
         "name": "Focused Prayer Potion",
         "image": "Focused Prayer Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "f689b00b6eb5",
+          "id": "de2159505b51",
           "facilities": [
             "Brewing Cauldron"
           ],
@@ -72398,7 +72398,7 @@
               "quantity": 1
             },
             {
-              "itemId": "undead-bones",
+              "itemId": "undead-bone",
               "quantity": 1
             }
           ],
@@ -72605,6 +72605,58 @@
     "wikiLink": "Sanctifier"
   },
   {
+    "id": "gilded-altar",
+    "name": "Gilded Altar",
+    "image": "Gilded Altar.png",
+    "variants": [
+      {
+        "id": "1f65daab8c27",
+        "name": "Gilded Altar",
+        "image": "Gilded Altar.png",
+        "variantName": null,
+        "recipe": {
+          "id": "d23534cb9530",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 1
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 10
+            },
+            {
+              "itemId": "infinity-cloth",
+              "quantity": 2
+            },
+            {
+              "itemId": "yew-plank",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Altar"
+  },
+  {
     "id": "holy-symbol",
     "name": "Holy Symbol",
     "image": "Holy Symbol.png",
@@ -72703,6 +72755,475 @@
     "weight": 1,
     "itemType": "Basic Item",
     "stackLimit": 1
+  },
+  {
+    "id": "elegant-oil",
+    "name": "Elegant Oil",
+    "image": "Elegant Oil.png",
+    "variants": [
+      {
+        "id": "89b534ff0dd1",
+        "name": "Elegant Oil",
+        "image": "Elegant Oil.png",
+        "variantName": null,
+        "recipe": {
+          "id": "568eb29f5420",
+          "facilities": [
+            "Brewing Cauldron"
+          ],
+          "materials": [
+            {
+              "itemId": "avantoe",
+              "quantity": 3
+            },
+            {
+              "itemId": "naptha",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Brewing Cauldron"
+    ],
+    "wikiLink": "Elegant_Oil"
+  },
+  {
+    "id": "gilded-holy-sanctifier",
+    "name": "Gilded Holy Sanctifier",
+    "image": "Gilded Holy Sanctifier.png",
+    "variants": [
+      {
+        "id": "4838d678c3b9",
+        "name": "Gilded Holy Sanctifier",
+        "image": "Gilded Holy Sanctifier.png",
+        "variantName": null,
+        "recipe": {
+          "id": "35b85ba9fa18",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 2
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 10
+            },
+            {
+              "itemId": "holy-symbol",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Holy_Sanctifier"
+  },
+  {
+    "id": "gilded-sanctifier-of-balance",
+    "name": "Gilded Sanctifier Of Balance",
+    "image": "Gilded Sanctifier Of Balance.png",
+    "variants": [
+      {
+        "id": "555c2041c375",
+        "name": "Gilded Sanctifier Of Balance",
+        "image": "Gilded Sanctifier Of Balance.png",
+        "variantName": null,
+        "recipe": {
+          "id": "ddc00419ae90",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 2
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 10
+            },
+            {
+              "itemId": "symbol-of-balance",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Sanctifier_Of_Balance"
+  },
+  {
+    "id": "gilded-unholy-sanctifier",
+    "name": "Gilded Unholy Sanctifier",
+    "image": "Gilded Unholy Sanctifier.png",
+    "variants": [
+      {
+        "id": "fc1da3164ad2",
+        "name": "Gilded Unholy Sanctifier",
+        "image": "Gilded Unholy Sanctifier.png",
+        "variantName": null,
+        "recipe": {
+          "id": "c573b833c79e",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 2
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 10
+            },
+            {
+              "itemId": "unholy-symbol",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Unholy_Sanctifier"
+  },
+  {
+    "id": "gilded-blessed-vessel",
+    "name": "Gilded Blessed Vessel",
+    "image": "Gilded Blessed Vessel.png",
+    "variants": [
+      {
+        "id": "703a235e3a79",
+        "name": "Gilded Blessed Vessel",
+        "image": "Gilded Blessed Vessel.png",
+        "variantName": null,
+        "recipe": {
+          "id": "818efc309d5c",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 2
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 15
+            },
+            {
+              "itemId": "yew-logs",
+              "quantity": 15
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Blessed_Vessel"
+  },
+  {
+    "id": "blessed-vessel",
+    "name": "Blessed Vessel",
+    "image": "Blessed Vessel.png",
+    "variants": [
+      {
+        "id": "75e8277006ed",
+        "name": "Blessed Vessel",
+        "image": "Blessed Vessel.png",
+        "variantName": null,
+        "recipe": {
+          "id": "68e935da671c",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 15
+            },
+            {
+              "itemId": "silver-leaf",
+              "quantity": 2
+            },
+            {
+              "itemId": "stone",
+              "quantity": 15
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Blessed_Vessel"
+  },
+  {
+    "id": "elixir",
+    "name": "Elixir",
+    "image": "Elixir.png",
+    "variants": [
+      {
+        "id": "e8303c34257b",
+        "name": "Elixir",
+        "image": "Elixir.png",
+        "variantName": null,
+        "recipe": {
+          "id": "5c30369e2fcb",
+          "facilities": [
+            "Brewing Cauldron"
+          ],
+          "materials": [
+            {
+              "itemId": "glass-vessel",
+              "quantity": 1
+            },
+            {
+              "itemId": "holy-water",
+              "quantity": 2
+            },
+            {
+              "itemId": "ranarr-weed",
+              "quantity": 3
+            },
+            {
+              "itemId": "snape-grass",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Brewing Cauldron"
+    ],
+    "wikiLink": "Elixir"
+  },
+  {
+    "id": "holy-elixir",
+    "name": "Holy Elixir",
+    "image": "Holy Elixir.png",
+    "variants": [
+      {
+        "id": "cbe48d6932c7",
+        "name": "Holy Elixir",
+        "image": "Holy Elixir.png",
+        "variantName": null,
+        "recipe": {
+          "id": "53d78178b79c",
+          "facilities": [
+            "Gilded Sanctifier"
+          ],
+          "materials": [
+            {
+              "itemId": "elixir",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": []
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [
+      "Gilded Sanctifier"
+    ],
+    "wikiLink": "Holy_Elixir"
+  },
+  {
+    "id": "gilded-oil-burner",
+    "name": "Gilded Oil Burner",
+    "image": "Gilded Oil Burner.png",
+    "variants": [
+      {
+        "id": "0fea0afb5682",
+        "name": "Gilded Oil Burner",
+        "image": "Gilded Oil Burner.png",
+        "variantName": null,
+        "recipe": {
+          "id": "fe2563b64888",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 1
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 5
+            },
+            {
+              "itemId": "silver-bar",
+              "quantity": 1
+            },
+            {
+              "itemId": "yew-plank",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Oil_Burner"
+  },
+  {
+    "id": "aromatic-oil",
+    "name": "Aromatic Oil",
+    "image": "Aromatic Oil.png",
+    "variants": [
+      {
+        "id": "d6a034cb7f50",
+        "name": "Aromatic Oil",
+        "image": "Aromatic Oil.png",
+        "variantName": null,
+        "recipe": {
+          "id": "7a042e0921aa",
+          "facilities": [
+            "Brewing Cauldron"
+          ],
+          "materials": [
+            {
+              "itemId": "naptha",
+              "quantity": 1
+            },
+            {
+              "itemId": "ranarr-weed",
+              "quantity": 5
+            },
+            {
+              "itemId": "snape-grass",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Brewing Cauldron"
+    ],
+    "wikiLink": "Aromatic_Oil"
   },
   {
     "id": "goblin-pack",
@@ -73265,7 +73786,14 @@
     "wikiLink": "Bones",
     "weight": 1,
     "itemType": "Basic Material",
-    "stackLimit": 99
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Iasadair - The Merchant",
+        "currency": "Garou Chit",
+        "cost": 3
+      }
+    ]
   },
   {
     "id": "garou-pack",
@@ -73427,34 +73955,6 @@
     "weight": 0,
     "itemType": "Quest Item",
     "stackLimit": 99
-  },
-  {
-    "id": "small-animal-fang",
-    "name": "Small Animal Fang",
-    "image": "Small Animal Fang.png",
-    "variants": [
-      {
-        "id": "small-animal-fang",
-        "name": "Small Animal Fang",
-        "image": "Small Animal Fang.png",
-        "variantName": null,
-        "recipe": null,
-        "usesRecipe": null
-      }
-    ],
-    "skills": [],
-    "facilities": [],
-    "wikiLink": "Small_Animal_Fang",
-    "weight": 0.25,
-    "itemType": "Basic Material",
-    "stackLimit": 99,
-    "bought_by": [
-      {
-        "name": "Iasadair - The Merchant",
-        "currency": "Garou Chit",
-        "cost": 2
-      }
-    ]
   },
   {
     "id": "redberry-glazed-roast-flank",
@@ -88314,6 +88814,34 @@
     "stackLimit": 99
   },
   {
+    "id": "small-bones",
+    "name": "Small Bones",
+    "image": "Small Bones.png",
+    "variants": [
+      {
+        "id": "small-bones",
+        "name": "Small Bones",
+        "image": "Small Bones.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Small_Bones",
+    "weight": 0.25,
+    "itemType": "Basic Material",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Iasadair - The Merchant",
+        "currency": "Garou Chit",
+        "cost": 2
+      }
+    ]
+  },
+  {
     "id": "snape-grass",
     "name": "Snape Grass",
     "image": "Snape Grass.png",
@@ -88377,13 +88905,13 @@
     "stackLimit": 0
   },
   {
-    "id": "evergeen-logs",
-    "name": "Evergeen Logs",
+    "id": "evergreen-logs",
+    "name": "Evergreen Logs",
     "image": "Evergeen Logs.png",
     "variants": [
       {
-        "id": "evergeen-logs",
-        "name": "Evergeen Logs",
+        "id": "evergreen-logs",
+        "name": "Evergreen Logs",
         "image": "Evergeen Logs.png",
         "variantName": null,
         "recipe": null,
@@ -88392,7 +88920,7 @@
     ],
     "skills": [],
     "facilities": [],
-    "wikiLink": "Evergeen_Logs",
+    "wikiLink": "Evergreen_Logs",
     "weight": 0,
     "itemType": "Resource",
     "stackLimit": 99
@@ -88705,5 +89233,26 @@
     "wikiLink": "Royal_Dragonhide_Legs",
     "weight": 9,
     "itemType": "Ranged Armour"
+  },
+  {
+    "id": "burnt-ashes",
+    "name": "Burnt Ashes",
+    "image": "Burnt Ashes.png",
+    "variants": [
+      {
+        "id": "burnt-ashes",
+        "name": "Burnt Ashes",
+        "image": "Burnt Ashes.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Burnt_Ashes",
+    "weight": 0,
+    "itemType": "",
+    "stackLimit": 0
   }
 ]

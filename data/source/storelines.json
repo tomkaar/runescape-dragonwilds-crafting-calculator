@@ -686,7 +686,7 @@
   {
     "page_name_sub": "Iasadair - The Merchant",
     "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Iasadair - The Merchant\",\"Currency\":\"Garou Chit\",\"Cost\":2}",
-    "sold_item": "Small Animal Fang",
+    "sold_item": "Small Bones",
     "page_name": "Iasadair - The Merchant",
     "json": {
       "Mode": "buy",
@@ -698,7 +698,7 @@
   {
     "page_name_sub": "Iasadair - The Merchant",
     "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Iasadair - The Merchant\",\"Currency\":\"Garou Chit\",\"Cost\":3}",
-    "sold_item": "Animal Bone",
+    "sold_item": "Bones",
     "page_name": "Iasadair - The Merchant",
     "json": {
       "Mode": "buy",
