@@ -4929,42 +4929,6 @@
     ]
   },
   {
-    "json": {
-      "facility": "Compost Bin",
-      "materials": [
-        {
-          "quantity": "1",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
-          "qty": "1",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]",
-          "item": "Small Animal Fang"
-        }
-      ],
-      "skills": [],
-      "output": {
-        "quantity": 10,
-        "name": "Compost",
-        "link": "Compost",
-        "qty": 10,
-        "image": "[[File:Compost.png|30px|link=Compost]]",
-        "item": "Compost"
-      },
-      "outputs": [
-        "Compost"
-      ]
-    },
-    "uses_facility": [
-      "Compost Bin"
-    ],
-    "uses_material": [
-      "Small Animal Fang"
-    ],
-    "output": [
-      "Compost"
-    ]
-  },
-  {
     "uses_material": [
       "Iron Bar",
       "Hard Leather",
@@ -5038,7 +5002,7 @@
   {
     "uses_material": [
       "Bronze Bar",
-      "Small Animal Fang",
+      "Small Bones",
       "Wool Thread"
     ],
     "uses_skill": [
@@ -5057,11 +5021,11 @@
         },
         {
           "quantity": "3",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": "3",
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         },
         {
           "quantity": 1,
@@ -5599,7 +5563,7 @@
   },
   {
     "uses_material": [
-      "Small Animal Fang",
+      "Small Bones",
       "Bones",
       "Coarse Thread"
     ],
@@ -5611,11 +5575,11 @@
       "materials": [
         {
           "quantity": "4",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": "4",
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         },
         {
           "quantity": "4",
@@ -5803,7 +5767,7 @@
   },
   {
     "uses_material": [
-      "Small Animal Fang",
+      "Small Bones",
       "Ash Logs",
       "Feathers"
     ],
@@ -5815,11 +5779,11 @@
       "materials": [
         {
           "quantity": "1",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": "1",
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         },
         {
           "quantity": "2",
@@ -7835,7 +7799,7 @@
   {
     "uses_material": [
       "Clean Water",
-      "Small Animal Fang"
+      "Small Bones"
     ],
     "uses_skill": [
       "Cooking"
@@ -7853,11 +7817,11 @@
         },
         {
           "quantity": "1",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": "1",
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         }
       ],
       "skills": [
@@ -7888,7 +7852,7 @@
   {
     "uses_material": [
       "Clean Water",
-      "Small Animal Fang"
+      "Small Bones"
     ],
     "uses_skill": [
       "Cooking"
@@ -7906,11 +7870,11 @@
         },
         {
           "quantity": "1",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": "1",
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         }
       ],
       "skills": [
@@ -11852,7 +11816,7 @@
   {
     "uses_material": [
       "Marrentil",
-      "Small Animal Fang",
+      "Small Bones",
       "Clay Vessel"
     ],
     "uses_skill": [
@@ -11871,11 +11835,11 @@
         },
         {
           "quantity": 1,
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": 1,
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         },
         {
           "quantity": 1,
@@ -60843,7 +60807,7 @@
   {
     "uses_material": [
       "Irit",
-      "Small Animal Fang",
+      "Small Bones",
       "Glass Vessel"
     ],
     "uses_skill": [
@@ -60862,11 +60826,11 @@
         },
         {
           "quantity": "1",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": "1",
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         },
         {
           "quantity": "1",
@@ -93738,7 +93702,7 @@
     "uses_material": [
       "Ash Plank",
       "Hard Leather",
-      "Small Animal Fang"
+      "Small Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -93764,11 +93728,11 @@
         },
         {
           "quantity": "2",
-          "name": "Small Animal Fang",
-          "link": "Small Animal Fang",
+          "name": "Small Bones",
+          "link": "Small Bones",
           "qty": "2",
-          "item": "Small Animal Fang",
-          "image": "[[File:Small Animal Fang.png|30px|link=Small Animal Fang]]"
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
         }
       ],
       "skills": [
@@ -96164,6 +96128,42 @@
     ]
   },
   {
+    "json": {
+      "facility": "Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Small Bones",
+          "link": "Small Bones",
+          "qty": "1",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]",
+          "item": "Small Bones"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": 10,
+        "name": "Compost",
+        "link": "Compost",
+        "qty": 10,
+        "image": "[[File:Compost.png|30px|link=Compost]]",
+        "item": "Compost"
+      },
+      "outputs": [
+        "Compost"
+      ]
+    },
+    "uses_facility": [
+      "Compost Bin"
+    ],
+    "uses_material": [
+      "Small Bones"
+    ],
+    "output": [
+      "Compost"
+    ]
+  },
+  {
     "uses_material": [
       "Holy Water",
       "Snapdragon",
@@ -96334,7 +96334,7 @@
   {
     "uses_material": [
       "Snape Grass",
-      "Undead Bones",
+      "Undead Bone",
       "Sacred Oil"
     ],
     "uses_skill": [
@@ -96353,11 +96353,11 @@
         },
         {
           "quantity": "1",
-          "name": "Undead Bones",
-          "link": "Undead Bones",
+          "name": "Undead Bone",
+          "link": "Undead Bone",
           "qty": "1",
-          "item": "Undead Bones",
-          "image": "[[File:Undead Bones.png|30px|link=Undead Bones]]"
+          "item": "Undead Bone",
+          "image": "[[File:Undead Bone.png|30px|link=Undead Bone]]"
         },
         {
           "quantity": "1",
@@ -96522,11 +96522,11 @@
       "materials": [
         {
           "quantity": "1",
-          "name": "Evergeen Logs",
-          "link": "Evergeen Logs",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
           "qty": "1",
-          "image": "[[File:Evergeen Logs.png|30px|link=Evergeen Logs]]",
-          "item": "Evergeen Logs"
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]",
+          "item": "Evergreen Logs"
         }
       ],
       "skills": [],
@@ -96546,7 +96546,7 @@
       "Ultra Compost Bin"
     ],
     "uses_material": [
-      "Evergeen Logs"
+      "Evergreen Logs"
     ],
     "output": [
       "Ultra Compost"
@@ -96647,6 +96647,77 @@
     ],
     "output": [
       "Sanctifier"
+    ]
+  },
+  {
+    "uses_material": [
+      "Yew Plank",
+      "Gypsum",
+      "Gold Leaf",
+      "Infinity Cloth"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Yew Plank",
+          "link": "Yew Plank",
+          "qty": "5",
+          "item": "Yew Plank",
+          "image": "[[File:Yew Plank.png|30px|link=Yew Plank]]"
+        },
+        {
+          "quantity": "10",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "10",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "1",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Infinity Cloth",
+          "link": "Infinity Cloth",
+          "qty": "2",
+          "item": "Infinity Cloth",
+          "image": "[[File:Infinity Cloth.png|30px|link=Infinity Cloth]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Gilded Altar"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Gilded Altar",
+        "link": "Gilded Altar",
+        "qty": 1,
+        "item": "Gilded Altar",
+        "image": "[[File:Gilded Altar.png|30px|link=Gilded Altar]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Altar"
     ]
   },
   {
@@ -96781,6 +96852,609 @@
     },
     "output": [
       "Symbol of Balance"
+    ]
+  },
+  {
+    "uses_material": [
+      "Avantoe",
+      "Naptha"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Brewing Cauldron",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Avantoe",
+          "link": "Avantoe",
+          "qty": "3",
+          "item": "Avantoe",
+          "image": "[[File:Avantoe.png|30px|link=Avantoe]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Naptha",
+          "link": "Naptha",
+          "qty": "1",
+          "item": "Naptha",
+          "image": "[[File:Naptha.png|30px|link=Naptha]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Elegant Oil"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Elegant Oil",
+        "link": "Elegant Oil",
+        "qty": "1",
+        "item": "Elegant Oil",
+        "image": "[[File:Elegant Oil.png|30px|link=Elegant Oil]]"
+      }
+    },
+    "uses_facility": [
+      "Brewing Cauldron"
+    ],
+    "output": [
+      "Elegant Oil"
+    ]
+  },
+  {
+    "uses_material": [
+      "Gypsum",
+      "Gold Leaf",
+      "Holy Symbol"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "10",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "2",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Holy Symbol",
+          "link": "Holy Symbol",
+          "qty": "1",
+          "item": "Holy Symbol",
+          "image": "[[File:Holy Symbol.png|30px|link=Holy Symbol]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Gilded Holy Sanctifier"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Gilded Holy Sanctifier",
+        "link": "Gilded Holy Sanctifier",
+        "qty": 1,
+        "item": "Gilded Holy Sanctifier",
+        "image": "[[File:Gilded Holy Sanctifier.png|30px|link=Gilded Holy Sanctifier]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Holy Sanctifier"
+    ]
+  },
+  {
+    "uses_material": [
+      "Gypsum",
+      "Gold Leaf",
+      "Symbol of Balance"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "10",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "2",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Symbol of Balance",
+          "link": "Symbol of Balance",
+          "qty": "1",
+          "item": "Symbol of Balance",
+          "image": "[[File:Symbol of Balance.png|30px|link=Symbol of Balance]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Gilded Sanctifier Of Balance"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Gilded Sanctifier Of Balance",
+        "link": "Gilded Sanctifier Of Balance",
+        "qty": 1,
+        "item": "Gilded Sanctifier Of Balance",
+        "image": "[[File:Gilded Sanctifier Of Balance.png|30px|link=Gilded Sanctifier Of Balance]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Sanctifier Of Balance"
+    ]
+  },
+  {
+    "uses_material": [
+      "Gypsum",
+      "Gold Leaf",
+      "Unholy Symbol"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "10",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "2",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Unholy Symbol",
+          "link": "Unholy Symbol",
+          "qty": "1",
+          "item": "Unholy Symbol",
+          "image": "[[File:Unholy Symbol.png|30px|link=Unholy Symbol]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Gilded Unholy Sanctifier"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Gilded Unholy Sanctifier",
+        "link": "Gilded Unholy Sanctifier",
+        "qty": 1,
+        "item": "Gilded Unholy Sanctifier",
+        "image": "[[File:Gilded Unholy Sanctifier.png|30px|link=Gilded Unholy Sanctifier]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Unholy Sanctifier"
+    ]
+  },
+  {
+    "uses_material": [
+      "Yew Logs",
+      "Gypsum",
+      "Gold Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "15",
+          "name": "Yew Logs",
+          "link": "Yew Logs",
+          "qty": "15",
+          "item": "Yew Logs",
+          "image": "[[File:Yew Logs.png|30px|link=Yew Logs]]"
+        },
+        {
+          "quantity": "15",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "15",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "2",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Gilded Blessed Vessel"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Gilded Blessed Vessel",
+        "link": "Gilded Blessed Vessel",
+        "qty": 1,
+        "item": "Gilded Blessed Vessel",
+        "image": "[[File:Gilded Blessed Vessel.png|30px|link=Gilded Blessed Vessel]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Blessed Vessel"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ash Logs",
+      "Stone",
+      "Silver Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "15",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "15",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        },
+        {
+          "quantity": "15",
+          "name": "Stone",
+          "link": "Stone",
+          "qty": "15",
+          "item": "Stone",
+          "image": "[[File:Stone.png|30px|link=Stone]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Silver Leaf",
+          "link": "Silver Leaf",
+          "qty": "2",
+          "item": "Silver Leaf",
+          "image": "[[File:Silver Leaf.png|30px|link=Silver Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Blessed Vessel"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Blessed Vessel",
+        "link": "Blessed Vessel",
+        "qty": 1,
+        "item": "Blessed Vessel",
+        "image": "[[File:Blessed Vessel.png|30px|link=Blessed Vessel]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Blessed Vessel"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ranarr Weed",
+      "Glass Vessel",
+      "Snape Grass",
+      "Holy Water"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Brewing Cauldron",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Ranarr Weed",
+          "link": "Ranarr Weed",
+          "qty": "3",
+          "item": "Ranarr Weed",
+          "image": "[[File:Ranarr Weed.png|30px|link=Ranarr Weed]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Glass Vessel",
+          "link": "Glass Vessel",
+          "qty": "1",
+          "item": "Glass Vessel",
+          "image": "[[File:Glass Vessel.png|30px|link=Glass Vessel]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Snape Grass",
+          "link": "Snape Grass",
+          "qty": "3",
+          "item": "Snape Grass",
+          "image": "[[File:Snape Grass.png|30px|link=Snape Grass]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Holy Water",
+          "link": "Holy Water",
+          "qty": "2",
+          "item": "Holy Water",
+          "image": "[[File:Holy Water.png|30px|link=Holy Water]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Elixir"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Elixir",
+        "link": "Elixir",
+        "qty": "1",
+        "item": "Elixir",
+        "image": "[[File:Elixir.png|30px|link=Elixir]]"
+      }
+    },
+    "uses_facility": [
+      "Brewing Cauldron"
+    ],
+    "output": [
+      "Elixir"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Gilded Sanctifier",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Elixir",
+          "link": "Elixir",
+          "qty": "1",
+          "item": "Elixir",
+          "image": "[[File:Elixir.png|30px|link=Elixir]]"
+        }
+      ],
+      "skills": [],
+      "outputs": [
+        "Holy Elixir"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Holy Elixir",
+        "link": "Holy Elixir",
+        "qty": "1",
+        "item": "Holy Elixir",
+        "image": "[[File:Holy Elixir.png|30px|link=Holy Elixir]]"
+      }
+    },
+    "uses_facility": [
+      "Gilded Sanctifier"
+    ],
+    "uses_material": [
+      "Elixir"
+    ],
+    "output": [
+      "Holy Elixir"
+    ]
+  },
+  {
+    "uses_material": [
+      "Yew Plank",
+      "Gypsum",
+      "Silver Bar",
+      "Gold Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Yew Plank",
+          "link": "Yew Plank",
+          "qty": "3",
+          "item": "Yew Plank",
+          "image": "[[File:Yew Plank.png|30px|link=Yew Plank]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "5",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Silver Bar",
+          "link": "Silver Bar",
+          "qty": "1",
+          "item": "Silver Bar",
+          "image": "[[File:Silver Bar.png|30px|link=Silver Bar]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "1",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Gilded Oil Burner"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Gilded Oil Burner",
+        "link": "Gilded Oil Burner",
+        "qty": "1",
+        "item": "Gilded Oil Burner",
+        "image": "[[File:Gilded Oil Burner.png|30px|link=Gilded Oil Burner]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Oil Burner"
+    ]
+  },
+  {
+    "uses_material": [
+      "Naptha",
+      "Snape Grass",
+      "Ranarr Weed"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Brewing Cauldron",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Naptha",
+          "link": "Naptha",
+          "qty": "1",
+          "item": "Naptha",
+          "image": "[[File:Naptha.png|30px|link=Naptha]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Snape Grass",
+          "link": "Snape Grass",
+          "qty": "2",
+          "item": "Snape Grass",
+          "image": "[[File:Snape Grass.png|30px|link=Snape Grass]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Ranarr Weed",
+          "link": "Ranarr Weed",
+          "qty": "5",
+          "item": "Ranarr Weed",
+          "image": "[[File:Ranarr Weed.png|30px|link=Ranarr Weed]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Aromatic Oil"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Aromatic Oil",
+        "link": "Aromatic Oil",
+        "qty": "1",
+        "item": "Aromatic Oil",
+        "image": "[[File:Aromatic Oil.png|30px|link=Aromatic Oil]]"
+      }
+    },
+    "uses_facility": [
+      "Brewing Cauldron"
+    ],
+    "output": [
+      "Aromatic Oil"
     ]
   }
 ]

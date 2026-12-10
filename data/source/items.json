@@ -1436,25 +1436,6 @@
     "page_name_sub": "Weak Focused Construction Potion"
   },
   {
-    "page_name": "Small Animal Fang",
-    "item_stacklimit": 99,
-    "item_description": "Sharp little teeth used in weaponry.",
-    "item_type": "Basic Material",
-    "item_name": "Small Animal Fang",
-    "json": {
-      "compostable": "[[Compost Bin]]",
-      "description": "Sharp little teeth used in weaponry.",
-      "weight": "0.25",
-      "image": "[[File:Small Animal Fang.png|32px]]",
-      "name": "Small Animal Fang",
-      "item_type": "Basic Material",
-      "stacklimit": "99",
-      "image_raw": "Small Animal Fang.png"
-    },
-    "item_weight": 0.25,
-    "page_name_sub": "Small Animal Fang"
-  },
-  {
     "page_name": "Iron Platebody",
     "item_description": "A heavy iron chestplate, providing superior protection in battle.",
     "item_type": "Melee Armour",
@@ -25559,6 +25540,25 @@
     "page_name_sub": "Undead Oil"
   },
   {
+    "page_name": "Small Bones",
+    "item_stacklimit": 99,
+    "item_description": "",
+    "item_type": "Basic Material",
+    "item_name": "Small Bones",
+    "json": {
+      "compostable": "[[Compost Bin]]",
+      "description": "",
+      "weight": "0.25",
+      "image": "[[File:Small Bones.png|32px]]",
+      "name": "Small Bones",
+      "item_type": "Basic Material",
+      "stacklimit": "99",
+      "image_raw": "Small Bones.png"
+    },
+    "item_weight": 0.25,
+    "page_name_sub": "Small Bones"
+  },
+  {
     "page_name": "Lesser Focused Prayer Potion",
     "item_stacklimit": 50,
     "item_description": "PERK: Focused Prayer<br><br>Grants a 15% XP BOOST for the Prayer Skill",
@@ -25677,23 +25677,23 @@
     "page_name_sub": "Dragon Bones"
   },
   {
-    "page_name": "Evergeen Logs",
+    "page_name": "Evergreen Logs",
     "item_stacklimit": 99,
     "item_description": "",
     "item_type": "Resource",
-    "item_name": "Evergeen Logs",
+    "item_name": "Evergreen Logs",
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "",
       "weight": "",
       "image": "[[File:Evergeen Logs.png|32px]]",
-      "name": "Evergeen Logs",
+      "name": "Evergreen Logs",
       "item_type": "Resource",
       "stacklimit": "99",
       "image_raw": "Evergeen Logs.png"
     },
     "item_weight": 0,
-    "page_name_sub": "Evergeen Logs"
+    "page_name_sub": "Evergreen Logs"
   },
   {
     "page_name": "Snape Grass Seeds",
@@ -25988,5 +25988,27 @@
     },
     "item_weight": 9,
     "page_name_sub": "Royal Dragonhide Legs"
+  },
+  {
+    "page_name": "Burnt Ashes",
+    "item_stacklimit": 0,
+    "item_description": "",
+    "item_type": "",
+    "item_name": "Burnt Ashes",
+    "json": {
+      "compostable": "",
+      "description": "",
+      "weight": "",
+      "health": "",
+      "image": "[[File:Burnt Ashes.png|32px]]",
+      "name": "Burnt Ashes",
+      "item_type": "",
+      "sustenance": "",
+      "hydration": "",
+      "stacklimit": "",
+      "image_raw": "Burnt Ashes.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Burnt Ashes"
   }
 ]
