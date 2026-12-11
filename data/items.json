@@ -1785,6 +1785,111 @@
           "skills": []
         },
         "usesRecipe": null
+      },
+      {
+        "id": "2a94cb336caf",
+        "name": "Compost",
+        "image": "Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "a2389dd6f553",
+          "facilities": [
+            "Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "ensouled-skeleton-bone",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
+      },
+      {
+        "id": "ebb1e592d811",
+        "name": "Compost",
+        "image": "Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "1c6e7c9e0960",
+          "facilities": [
+            "Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "ensouled-red-dragon-bone",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
+      },
+      {
+        "id": "c9b74659c643",
+        "name": "Compost",
+        "image": "Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "8b934bb00d02",
+          "facilities": [
+            "Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "ensouled-blue-dragon-bone",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
+      },
+      {
+        "id": "daa2de9d3566",
+        "name": "Compost",
+        "image": "Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "32eae6ca399b",
+          "facilities": [
+            "Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "ensouled-green-dragon-bone",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
+      },
+      {
+        "id": "09ff90206b7d",
+        "name": "Compost",
+        "image": "Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "5decd8e0b361",
+          "facilities": [
+            "Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "ensouled-black-dragon-bone",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
       }
     ],
     "skills": [],
@@ -72605,43 +72710,33 @@
     "wikiLink": "Sanctifier"
   },
   {
-    "id": "gilded-altar",
-    "name": "Gilded Altar",
-    "image": "Gilded Altar.png",
+    "id": "wooden-altar",
+    "name": "Wooden Altar",
+    "image": "Wooden Altar.png",
     "variants": [
       {
-        "id": "1f65daab8c27",
-        "name": "Gilded Altar",
-        "image": "Gilded Altar.png",
+        "id": "c73747c83899",
+        "name": "Wooden Altar",
+        "image": "Wooden Altar.png",
         "variantName": null,
         "recipe": {
-          "id": "d23534cb9530",
-          "facilities": [
-            "Build Menu"
-          ],
+          "id": "216858703203",
+          "facilities": [],
           "materials": [
             {
-              "itemId": "gold-leaf",
-              "quantity": 1
+              "itemId": "ash-logs",
+              "quantity": 15
             },
             {
-              "itemId": "gypsum",
-              "quantity": 10
-            },
-            {
-              "itemId": "infinity-cloth",
-              "quantity": 2
-            },
-            {
-              "itemId": "yew-plank",
-              "quantity": 5
+              "itemId": "stone",
+              "quantity": 15
             }
           ],
           "quantity": 1,
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 12
             }
           ]
         },
@@ -72651,10 +72746,96 @@
     "skills": [
       "Construction"
     ],
-    "facilities": [
-      "Build Menu"
+    "facilities": [],
+    "wikiLink": "Wooden_Altar"
+  },
+  {
+    "id": "granite-altar",
+    "name": "Granite Altar",
+    "image": "Granite Altar.png",
+    "variants": [
+      {
+        "id": "08bbcaad4296",
+        "name": "Granite Altar",
+        "image": "Granite Altar.png",
+        "variantName": null,
+        "recipe": {
+          "id": "d0500cb041e8",
+          "facilities": [],
+          "materials": [
+            {
+              "itemId": "ash-plank",
+              "quantity": 5
+            },
+            {
+              "itemId": "granite",
+              "quantity": 15
+            },
+            {
+              "itemId": "wool-cloth",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
     ],
-    "wikiLink": "Gilded_Altar"
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [],
+    "wikiLink": "Granite_Altar"
+  },
+  {
+    "id": "limestone-altar",
+    "name": "Limestone Altar",
+    "image": "Limestone Altar.png",
+    "variants": [
+      {
+        "id": "65f4004b32d1",
+        "name": "Limestone Altar",
+        "image": "Limestone Altar.png",
+        "variantName": null,
+        "recipe": {
+          "id": "2c4765e30194",
+          "facilities": [],
+          "materials": [
+            {
+              "itemId": "limestone",
+              "quantity": 15
+            },
+            {
+              "itemId": "mystic-cloth",
+              "quantity": 5
+            },
+            {
+              "itemId": "oak-plank",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [],
+    "wikiLink": "Limestone_Altar"
   },
   {
     "id": "holy-symbol",
@@ -72798,7 +72979,10 @@
     "facilities": [
       "Brewing Cauldron"
     ],
-    "wikiLink": "Elegant_Oil"
+    "wikiLink": "Elegant_Oil",
+    "weight": 1,
+    "itemType": "Processed Material",
+    "stackLimit": 50
   },
   {
     "id": "gilded-holy-sanctifier",
@@ -72850,13 +73034,13 @@
   },
   {
     "id": "gilded-sanctifier-of-balance",
-    "name": "Gilded Sanctifier Of Balance",
-    "image": "Gilded Sanctifier Of Balance.png",
+    "name": "Gilded Sanctifier of Balance",
+    "image": "Gilded Sanctifier of Balance.png",
     "variants": [
       {
         "id": "555c2041c375",
-        "name": "Gilded Sanctifier Of Balance",
-        "image": "Gilded Sanctifier Of Balance.png",
+        "name": "Gilded Sanctifier of Balance",
+        "image": "Gilded Sanctifier of Balance.png",
         "variantName": null,
         "recipe": {
           "id": "ddc00419ae90",
@@ -72894,7 +73078,7 @@
     "facilities": [
       "Build Menu"
     ],
-    "wikiLink": "Gilded_Sanctifier_Of_Balance"
+    "wikiLink": "Gilded_Sanctifier_of_Balance"
   },
   {
     "id": "gilded-unholy-sanctifier",
@@ -73090,7 +73274,10 @@
     "facilities": [
       "Brewing Cauldron"
     ],
-    "wikiLink": "Elixir"
+    "wikiLink": "Elixir",
+    "weight": 1,
+    "itemType": "Processed Material",
+    "stackLimit": 50
   },
   {
     "id": "holy-elixir",
@@ -73123,7 +73310,10 @@
     "facilities": [
       "Gilded Sanctifier"
     ],
-    "wikiLink": "Holy_Elixir"
+    "wikiLink": "Holy_Elixir",
+    "weight": 1,
+    "itemType": "Processed Material",
+    "stackLimit": 50
   },
   {
     "id": "gilded-oil-burner",
@@ -73223,7 +73413,547 @@
     "facilities": [
       "Brewing Cauldron"
     ],
-    "wikiLink": "Aromatic_Oil"
+    "wikiLink": "Aromatic_Oil",
+    "weight": 1,
+    "itemType": "Processed Material",
+    "stackLimit": 50
+  },
+  {
+    "id": "gilded-saradomin-altar",
+    "name": "Gilded Saradomin Altar",
+    "image": "Gilded Saradomin Altar.png",
+    "variants": [
+      {
+        "id": "b2bf4ef1b4bb",
+        "name": "Gilded Saradomin Altar",
+        "image": "Gilded Saradomin Altar.png",
+        "variantName": null,
+        "recipe": {
+          "id": "2d465019db70",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 1
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 10
+            },
+            {
+              "itemId": "infinity-cloth",
+              "quantity": 2
+            },
+            {
+              "itemId": "yew-plank",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Saradomin_Altar"
+  },
+  {
+    "id": "gilded-guthix-altar",
+    "name": "Gilded Guthix Altar",
+    "image": "Gilded Guthix Altar.png",
+    "variants": [
+      {
+        "id": "0583d06fe34b",
+        "name": "Gilded Guthix Altar",
+        "image": "Gilded Guthix Altar.png",
+        "variantName": null,
+        "recipe": {
+          "id": "25fd9ef5c9fc",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 1
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 10
+            },
+            {
+              "itemId": "infinity-cloth",
+              "quantity": 2
+            },
+            {
+              "itemId": "yew-plank",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Guthix_Altar"
+  },
+  {
+    "id": "gilded-zamorak-altar",
+    "name": "Gilded Zamorak Altar",
+    "image": "Gilded Zamorak Altar.png",
+    "variants": [
+      {
+        "id": "e0ae27b5b0dc",
+        "name": "Gilded Zamorak Altar",
+        "image": "Gilded Zamorak Altar.png",
+        "variantName": null,
+        "recipe": {
+          "id": "9f024ef854f9",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 1
+            },
+            {
+              "itemId": "gypsum",
+              "quantity": 10
+            },
+            {
+              "itemId": "infinity-cloth",
+              "quantity": 2
+            },
+            {
+              "itemId": "yew-plank",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 12
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Gilded_Zamorak_Altar"
+  },
+  {
+    "id": "incense-sticks",
+    "name": "Incense Sticks",
+    "image": "Incense Sticks.png",
+    "variants": [
+      {
+        "id": "67f57cb070e5",
+        "name": "Incense Sticks",
+        "image": "Incense Sticks.png",
+        "variantName": null,
+        "recipe": {
+          "id": "ca48ea102a1c",
+          "facilities": [
+            "Crafting Table"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 3
+            },
+            {
+              "itemId": "marrentil",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Crafting Table"
+    ],
+    "wikiLink": "Incense_Sticks",
+    "weight": 0.2,
+    "itemType": "Processed Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "elegant-incense-sticks",
+    "name": "Elegant Incense Sticks",
+    "image": "Elegant Incense Sticks.png",
+    "variants": [
+      {
+        "id": "e6c2f12c2b50",
+        "name": "Elegant Incense Sticks",
+        "image": "Elegant Incense Sticks.png",
+        "variantName": null,
+        "recipe": {
+          "id": "cf42cee74f3a",
+          "facilities": [
+            "Crafting Table"
+          ],
+          "materials": [
+            {
+              "itemId": "oak-logs",
+              "quantity": 3
+            },
+            {
+              "itemId": "toadflax",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Crafting Table"
+    ],
+    "wikiLink": "Elegant_Incense_Sticks",
+    "weight": 0.2,
+    "itemType": "Processed Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "aromatic-incense-sticks",
+    "name": "Aromatic Incense Sticks",
+    "image": "Aromatic Incense Sticks.png",
+    "variants": [
+      {
+        "id": "e958394a5933",
+        "name": "Aromatic Incense Sticks",
+        "image": "Aromatic Incense Sticks.png",
+        "variantName": null,
+        "recipe": {
+          "id": "e7cad68dd7ef",
+          "facilities": [
+            "Crafting Table"
+          ],
+          "materials": [
+            {
+              "itemId": "irit",
+              "quantity": 3
+            },
+            {
+              "itemId": "willow-logs",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Crafting Table"
+    ],
+    "wikiLink": "Aromatic_Incense_Sticks",
+    "weight": 0.2,
+    "itemType": "Processed Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "super-focused-prayer-potion",
+    "name": "Super Focused Prayer Potion",
+    "image": "Super Focused Prayer Potion.png",
+    "variants": [
+      {
+        "id": "77d2ff38c295",
+        "name": "Super Focused Prayer Potion",
+        "image": "Super Focused Prayer Potion.png",
+        "variantName": null,
+        "recipe": {
+          "id": "3a1fbc5389b0",
+          "facilities": [
+            "Imbuing Barrel"
+          ],
+          "materials": [
+            {
+              "itemId": "focused-prayer-potion",
+              "quantity": 1
+            },
+            {
+              "itemId": "wild-anima",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 40
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Imbuing Barrel"
+    ],
+    "wikiLink": "Super_Focused_Prayer_Potion",
+    "weight": 1,
+    "itemType": "Potion",
+    "stackLimit": 99
+  },
+  {
+    "id": "weak-focused-prayer-potion",
+    "name": "Weak Focused Prayer Potion",
+    "image": "Weak Focused Prayer Potion.png",
+    "variants": [
+      {
+        "id": "fcf2e3750c0d",
+        "name": "Weak Focused Prayer Potion",
+        "image": "Weak Focused Prayer Potion.png",
+        "variantName": null,
+        "recipe": {
+          "id": "8bc8b7c7a1f4",
+          "facilities": [
+            "Brewing Cauldron"
+          ],
+          "materials": [
+            {
+              "itemId": "holy-water",
+              "quantity": 1
+            },
+            {
+              "itemId": "marrentil",
+              "quantity": 1
+            },
+            {
+              "itemId": "small-bones",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Brewing Cauldron"
+    ],
+    "wikiLink": "Weak_Focused_Prayer_Potion",
+    "weight": 1,
+    "itemType": "Potion",
+    "stackLimit": 50
+  },
+  {
+    "id": "skill-tome-standing-prayer",
+    "name": "Skill Tome (Standing) - Prayer",
+    "image": "Skill Tome (Standing) - Prayer.png",
+    "variants": [
+      {
+        "id": "b17d821cf36a",
+        "name": "Skill Tome (Standing) - Prayer",
+        "image": "Skill Tome (Standing) - Prayer.png",
+        "variantName": "Standing",
+        "recipe": {
+          "id": "4990dffc786b",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 1
+            },
+            {
+              "itemId": "leather",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Skill_Tome_(Standing)_-_Prayer"
+  },
+  {
+    "id": "skill-tome-prayer",
+    "name": "Skill Tome - Prayer",
+    "image": "Skill Tome - Prayer.png",
+    "variants": [
+      {
+        "id": "e7c2c4ef4fc8",
+        "name": "Skill Tome - Prayer",
+        "image": "Skill Tome - Prayer.png",
+        "variantName": null,
+        "recipe": {
+          "id": "342ef22cd60e",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 1
+            },
+            {
+              "itemId": "leather",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Skill_Tome_-_Prayer"
+  },
+  {
+    "id": "disgleiried-staff",
+    "name": "Disgleiried Staff",
+    "image": "Disgleiried Staff.png",
+    "variants": [
+      {
+        "id": "6ae4f2465266",
+        "name": "Disgleiried Staff",
+        "image": "Disgleiried Staff.png",
+        "variantName": null,
+        "recipe": {
+          "id": "636df4c1f231",
+          "facilities": [
+            "Mystic Forge"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 14
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 30
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            },
+            {
+              "itemId": "wild-anima",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Mystic Forge"
+    ],
+    "wikiLink": "Disgleiried_Staff",
+    "weight": 15,
+    "itemType": "Magic Weapon"
   },
   {
     "id": "goblin-pack",
@@ -77100,6 +77830,27 @@
     "weight": 0.1,
     "itemType": "Resource",
     "stackLimit": 20
+  },
+  {
+    "id": "ashes",
+    "name": "Ashes",
+    "image": "Ashes.png",
+    "variants": [
+      {
+        "id": "ashes",
+        "name": "Ashes",
+        "image": "Ashes.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ashes",
+    "weight": 0,
+    "itemType": "Basic Material",
+    "stackLimit": 99
   },
   {
     "id": "dragon-slayer-reward-pack",
@@ -88900,19 +89651,19 @@
     "skills": [],
     "facilities": [],
     "wikiLink": "Dragon_Bones",
-    "weight": 0,
+    "weight": 2,
     "itemType": "Basic Material",
-    "stackLimit": 0
+    "stackLimit": 99
   },
   {
     "id": "evergreen-logs",
     "name": "Evergreen Logs",
-    "image": "Evergeen Logs.png",
+    "image": "Evergreen Logs.png",
     "variants": [
       {
         "id": "evergreen-logs",
         "name": "Evergreen Logs",
-        "image": "Evergeen Logs.png",
+        "image": "Evergreen Logs.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -89252,7 +90003,931 @@
     "facilities": [],
     "wikiLink": "Burnt_Ashes",
     "weight": 0,
-    "itemType": "",
-    "stackLimit": 0
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "titan-bones",
+    "name": "Titan Bones",
+    "image": "Titan Bones.png",
+    "variants": [
+      {
+        "id": "titan-bones",
+        "name": "Titan Bones",
+        "image": "Titan Bones.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Titan_Bones",
+    "weight": 2,
+    "itemType": "Basic Item",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-garou-bone",
+    "name": "Ensouled Garou Bone",
+    "image": "Ensouled Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-garou-bone",
+        "name": "Ensouled Garou Bone",
+        "image": "Ensouled Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Garou_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "superior-dragon-bones",
+    "name": "Superior Dragon Bones",
+    "image": "Superior Dragon Bones.png",
+    "variants": [
+      {
+        "id": "superior-dragon-bones",
+        "name": "Superior Dragon Bones",
+        "image": "Superior Dragon Bones.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Superior_Dragon_Bones",
+    "weight": 0,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-cow-bone",
+    "name": "Ensouled Cow Bone",
+    "image": "Ensouled Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-cow-bone",
+        "name": "Ensouled Cow Bone",
+        "image": "Ensouled Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Cow_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-goblin-bone",
+    "name": "Ensouled Goblin Bone",
+    "image": "Ensouled Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-goblin-bone",
+        "name": "Ensouled Goblin Bone",
+        "image": "Ensouled Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Goblin_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-rat-king-bone",
+    "name": "Ensouled Rat King Bone",
+    "image": "Ensouled Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-rat-king-bone",
+        "name": "Ensouled Rat King Bone",
+        "image": "Ensouled Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Rat_King_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-zombie-bone",
+    "name": "Ensouled Zombie Bone",
+    "image": "Ensouled Undead Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-zombie-bone",
+        "name": "Ensouled Zombie Bone",
+        "image": "Ensouled Undead Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Zombie_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-demon-ashes",
+    "name": "Ensouled Demon Ashes",
+    "image": "Ensouled Demon Ashes.png",
+    "variants": [
+      {
+        "id": "ensouled-demon-ashes",
+        "name": "Ensouled Demon Ashes",
+        "image": "Ensouled Demon Ashes.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Demon_Ashes",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-zamorakian-bone",
+    "name": "Ensouled Zamorakian Bone",
+    "image": "Ensouled Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-zamorakian-bone",
+        "name": "Ensouled Zamorakian Bone",
+        "image": "Ensouled Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Zamorakian_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "infernal-ashes",
+    "name": "Infernal Ashes",
+    "image": "Infernal Ashes.png",
+    "variants": [
+      {
+        "id": "infernal-ashes",
+        "name": "Infernal Ashes",
+        "image": "Infernal Ashes.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Infernal_Ashes",
+    "weight": 0,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-god-statue-saradomin",
+    "name": "PLAN: God Statue - Saradomin",
+    "image": "PLAN- God Statue - Saradomin.png",
+    "variants": [
+      {
+        "id": "plan-god-statue-saradomin",
+        "name": "PLAN: God Statue - Saradomin",
+        "image": "PLAN- God Statue - Saradomin.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_God_Statue_-_Saradomin",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-god-statue-guthix",
+    "name": "PLAN: God Statue - Guthix",
+    "image": "PLAN- God Statue - Guthix.png",
+    "variants": [
+      {
+        "id": "plan-god-statue-guthix",
+        "name": "PLAN: God Statue - Guthix",
+        "image": "PLAN- God Statue - Guthix.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_God_Statue_-_Guthix",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-god-statue-zamorak",
+    "name": "PLAN: God Statue - Zamorak",
+    "image": "PLAN- God Statue - Zamorak.png",
+    "variants": [
+      {
+        "id": "plan-god-statue-zamorak",
+        "name": "PLAN: God Statue - Zamorak",
+        "image": "PLAN- God Statue - Zamorak.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_God_Statue_-_Zamorak",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-wall-symbol-saradomin",
+    "name": "PLAN: Religious Wall Symbol - Saradomin",
+    "image": "PLAN- Religious Wall Symbol - Saradomin.png",
+    "variants": [
+      {
+        "id": "plan-religious-wall-symbol-saradomin",
+        "name": "PLAN: Religious Wall Symbol - Saradomin",
+        "image": "PLAN- Religious Wall Symbol - Saradomin.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Wall_Symbol_-_Saradomin",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-wall-symbol-zamorak",
+    "name": "PLAN: Religious Wall Symbol - Zamorak",
+    "image": "PLAN- Religious Wall Symbol - Zamorak.png",
+    "variants": [
+      {
+        "id": "plan-religious-wall-symbol-zamorak",
+        "name": "PLAN: Religious Wall Symbol - Zamorak",
+        "image": "PLAN- Religious Wall Symbol - Zamorak.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Wall_Symbol_-_Zamorak",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-wall-symbol-guthix",
+    "name": "PLAN: Religious Wall Symbol - Guthix",
+    "image": "PLAN- Religious Wall Symbol - Guthix.png",
+    "variants": [
+      {
+        "id": "plan-religious-wall-symbol-guthix",
+        "name": "PLAN: Religious Wall Symbol - Guthix",
+        "image": "PLAN- Religious Wall Symbol - Guthix.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Wall_Symbol_-_Guthix",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-rug-zamorak",
+    "name": "PLAN: Religious Rug - Zamorak",
+    "image": "PLAN- Religious Rug - Zamorak.png",
+    "variants": [
+      {
+        "id": "plan-religious-rug-zamorak",
+        "name": "PLAN: Religious Rug - Zamorak",
+        "image": "PLAN- Religious Rug - Zamorak.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Rug_-_Zamorak",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-rug-guthix",
+    "name": "PLAN: Religious Rug - Guthix",
+    "image": "PLAN- Religious Rug - Guthix.png",
+    "variants": [
+      {
+        "id": "plan-religious-rug-guthix",
+        "name": "PLAN: Religious Rug - Guthix",
+        "image": "PLAN- Religious Rug - Guthix.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Rug_-_Guthix",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-rug-saradomin",
+    "name": "PLAN: Religious Rug - Saradomin",
+    "image": "PLAN- Religious Rug - Saradomin.png",
+    "variants": [
+      {
+        "id": "plan-religious-rug-saradomin",
+        "name": "PLAN: Religious Rug - Saradomin",
+        "image": "PLAN- Religious Rug - Saradomin.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Rug_-_Saradomin",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-church-pew",
+    "name": "PLAN: Church Pew",
+    "image": "PLAN- Church Pew.png",
+    "variants": [
+      {
+        "id": "plan-church-pew",
+        "name": "PLAN: Church Pew",
+        "image": "PLAN- Church Pew.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Church_Pew",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-church-stained-glass-window",
+    "name": "PLAN: Church Stained Glass Window",
+    "image": "PLAN- Church Stained Glass Window.png",
+    "variants": [
+      {
+        "id": "plan-church-stained-glass-window",
+        "name": "PLAN: Church Stained Glass Window",
+        "image": "PLAN- Church Stained Glass Window.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Church_Stained_Glass_Window",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-stained-glass-window-saradomin",
+    "name": "PLAN: Stained Glass Window - Saradomin",
+    "image": "PLAN- Stained Glass Window - Saradomin.png",
+    "variants": [
+      {
+        "id": "plan-stained-glass-window-saradomin",
+        "name": "PLAN: Stained Glass Window - Saradomin",
+        "image": "PLAN- Stained Glass Window - Saradomin.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Stained_Glass_Window_-_Saradomin",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-stained-glass-window-zamorak",
+    "name": "PLAN: Stained Glass Window - Zamorak",
+    "image": "PLAN- Stained Glass Window - Guthix.png",
+    "variants": [
+      {
+        "id": "plan-stained-glass-window-guthix",
+        "name": "PLAN: Stained Glass Window - Guthix",
+        "image": "PLAN- Stained Glass Window - Guthix.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Stained_Glass_Window_-_Zamorak",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-stained-glass-window-guthix",
+    "name": "PLAN: Stained Glass Window - Guthix",
+    "image": "PLAN- Stained Glass Window - Guthix.png",
+    "variants": [
+      {
+        "id": "plan-stained-glass-window-guthix",
+        "name": "PLAN: Stained Glass Window - Guthix",
+        "image": "PLAN- Stained Glass Window - Guthix.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Stained_Glass_Window_-_Guthix",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-kothaar-ashes",
+    "name": "Ensouled KotHaar Ashes",
+    "image": "Ensouled KotHaar Ashes.png",
+    "variants": [
+      {
+        "id": "ensouled-kothaar-ashes",
+        "name": "Ensouled KotHaar Ashes",
+        "image": "Ensouled KotHaar Ashes.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_KotHaar_Ashes",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-wind-chime",
+    "name": "PLAN: Wind Chime",
+    "image": "PLAN- Wind Chime.png",
+    "variants": [
+      {
+        "id": "plan-wind-chime",
+        "name": "PLAN: Wind Chime",
+        "image": "PLAN- Wind Chime.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Wind_Chime",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-narrow-church-stained-glass-window",
+    "name": "PLAN: Narrow Church Stained Glass Window",
+    "image": "PLAN- Narrow Church Stained Glass Window.png",
+    "variants": [
+      {
+        "id": "plan-narrow-church-stained-glass-window",
+        "name": "PLAN: Narrow Church Stained Glass Window",
+        "image": "PLAN- Narrow Church Stained Glass Window.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Narrow_Church_Stained_Glass_Window",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-narrow-stained-glass-window-saradomin",
+    "name": "PLAN: Narrow Stained Glass Window - Saradomin",
+    "image": "PLAN- Narrow Stained Glass Window - Saradomin.png",
+    "variants": [
+      {
+        "id": "plan-narrow-stained-glass-window-saradomin",
+        "name": "PLAN: Narrow Stained Glass Window - Saradomin",
+        "image": "PLAN- Narrow Stained Glass Window - Saradomin.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Narrow_Stained_Glass_Window_-_Saradomin",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-narrow-stained-glass-window-guthix",
+    "name": "PLAN: Narrow Stained Glass Window - Guthix",
+    "image": "PLAN- Narrow Stained Glass Window - Guthix.png",
+    "variants": [
+      {
+        "id": "plan-narrow-stained-glass-window-guthix",
+        "name": "PLAN: Narrow Stained Glass Window - Guthix",
+        "image": "PLAN- Narrow Stained Glass Window - Guthix.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Narrow_Stained_Glass_Window_-_Guthix",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-narrow-stained-glass-window-zamorak",
+    "name": "PLAN: Narrow Stained Glass Window - Zamorak",
+    "image": "PLAN- Narrow Stained Glass Window - Zamorak.png",
+    "variants": [
+      {
+        "id": "plan-narrow-stained-glass-window-zamorak",
+        "name": "PLAN: Narrow Stained Glass Window - Zamorak",
+        "image": "PLAN- Narrow Stained Glass Window - Zamorak.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Narrow_Stained_Glass_Window_-_Zamorak",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-god-statue-guthix-small",
+    "name": "PLAN: God Statue - Guthix (Small)",
+    "image": "PLAN- God Statue - Guthix (Small).png",
+    "variants": [
+      {
+        "id": "plan-god-statue-guthix-small",
+        "name": "PLAN: God Statue - Guthix (Small)",
+        "image": "PLAN- God Statue - Guthix (Small).png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_God_Statue_-_Guthix_(Small)",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-god-statue-saradomin-small",
+    "name": "PLAN: God Statue - Saradomin (Small)",
+    "image": "PLAN- God Statue - Saradomin (Small).png",
+    "variants": [
+      {
+        "id": "plan-god-statue-saradomin-small",
+        "name": "PLAN: God Statue - Saradomin (Small)",
+        "image": "PLAN- God Statue - Saradomin (Small).png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_God_Statue_-_Saradomin_(Small)",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-god-statue-zamorak-small",
+    "name": "PLAN: God Statue - Zamorak (Small)",
+    "image": "PLAN- God Statue - Zamorak (Small).png",
+    "variants": [
+      {
+        "id": "plan-god-statue-zamorak-small",
+        "name": "PLAN: God Statue - Zamorak (Small)",
+        "image": "PLAN- God Statue - Zamorak (Small).png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_God_Statue_-_Zamorak_(Small)",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-wall-symbol-zamorak-wooden",
+    "name": "PLAN: Religious Wall Symbol - Zamorak (Wooden)",
+    "image": "PLAN- Religious Wall Symbol - Zamorak (Wooden).png",
+    "variants": [
+      {
+        "id": "plan-religious-wall-symbol-zamorak-wooden",
+        "name": "PLAN: Religious Wall Symbol - Zamorak (Wooden)",
+        "image": "PLAN- Religious Wall Symbol - Zamorak (Wooden).png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Wall_Symbol_-_Zamorak_(Wooden)",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-wall-symbol-saradomin-wooden",
+    "name": "PLAN: Religious Wall Symbol - Saradomin (Wooden)",
+    "image": "PLAN- Religious Wall Symbol - Saradomin (Wooden).png",
+    "variants": [
+      {
+        "id": "plan-religious-wall-symbol-saradomin-wooden",
+        "name": "PLAN: Religious Wall Symbol - Saradomin (Wooden)",
+        "image": "PLAN- Religious Wall Symbol - Saradomin (Wooden).png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Wall_Symbol_-_Saradomin_(Wooden)",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "plan-religious-wall-symbol-guthix-wooden",
+    "name": "PLAN: Religious Wall Symbol - Guthix (Wooden)",
+    "image": "PLAN- Religious Wall Symbol - Guthix (Wooden).png",
+    "variants": [
+      {
+        "id": "plan-religious-wall-symbol-guthix-wooden",
+        "name": "PLAN: Religious Wall Symbol - Guthix (Wooden)",
+        "image": "PLAN- Religious Wall Symbol - Guthix (Wooden).png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "PLAN:_Religious_Wall_Symbol_-_Guthix_(Wooden)",
+    "weight": 0,
+    "itemType": "Consumable",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-skeleton-bone",
+    "name": "Ensouled Skeleton Bone",
+    "image": "Ensouled Skeleton Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-skeleton-bone",
+        "name": "Ensouled Skeleton Bone",
+        "image": "Ensouled Skeleton Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Skeleton_Bone",
+    "weight": 0.1,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-red-dragon-bone",
+    "name": "Ensouled Red Dragon Bone",
+    "image": "Ensouled Dragon Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-red-dragon-bone",
+        "name": "Ensouled Red Dragon Bone",
+        "image": "Ensouled Dragon Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Red_Dragon_Bone",
+    "weight": 0.1,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-blue-dragon-bone",
+    "name": "Ensouled Blue Dragon Bone",
+    "image": "Ensouled Dragon Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-blue-dragon-bone",
+        "name": "Ensouled Blue Dragon Bone",
+        "image": "Ensouled Dragon Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Blue_Dragon_Bone",
+    "weight": 0.1,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-green-dragon-bone",
+    "name": "Ensouled Green Dragon Bone",
+    "image": "Ensouled Dragon Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-green-dragon-bone",
+        "name": "Ensouled Green Dragon Bone",
+        "image": "Ensouled Dragon Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Green_Dragon_Bone",
+    "weight": 0.1,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-black-dragon-bone",
+    "name": "Ensouled Black Dragon Bone",
+    "image": "Ensouled Dragon Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-black-dragon-bone",
+        "name": "Ensouled Black Dragon Bone",
+        "image": "Ensouled Dragon Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Black_Dragon_Bone",
+    "weight": 0.1,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-kalphite-ashes",
+    "name": "Ensouled Kalphite Ashes",
+    "image": "Ensouled Kalphite Ashes.png",
+    "variants": [
+      {
+        "id": "ensouled-kalphite-ashes",
+        "name": "Ensouled Kalphite Ashes",
+        "image": "Ensouled Kalphite Ashes.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Kalphite_Ashes",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-thane-bone",
+    "name": "Ensouled Thane Bone",
+    "image": "Ensouled Big Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-thane-bone",
+        "name": "Ensouled Thane Bone",
+        "image": "Ensouled Big Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Thane_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ensouled-zogre-bone",
+    "name": "Ensouled Zogre Bone",
+    "image": "Ensouled Big Bone.png",
+    "variants": [
+      {
+        "id": "ensouled-zogre-bone",
+        "name": "Ensouled Zogre Bone",
+        "image": "Ensouled Big Bone.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ensouled_Zogre_Bone",
+    "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
   }
 ]
