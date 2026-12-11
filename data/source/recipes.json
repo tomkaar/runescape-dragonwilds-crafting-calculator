@@ -96651,73 +96651,176 @@
   },
   {
     "uses_material": [
-      "Yew Plank",
-      "Gypsum",
-      "Gold Leaf",
-      "Infinity Cloth"
+      "Ash Logs",
+      "Stone"
     ],
     "uses_skill": [
       "Construction"
     ],
     "json": {
-      "facility": "Build Menu",
       "materials": [
         {
-          "quantity": "5",
-          "name": "Yew Plank",
-          "link": "Yew Plank",
-          "qty": "5",
-          "item": "Yew Plank",
-          "image": "[[File:Yew Plank.png|30px|link=Yew Plank]]"
+          "quantity": "15",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "15",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
         },
         {
-          "quantity": "10",
-          "name": "Gypsum",
-          "link": "Gypsum",
-          "qty": "10",
-          "item": "Gypsum",
-          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
-        },
-        {
-          "quantity": "1",
-          "name": "Gold Leaf",
-          "link": "Gold Leaf",
-          "qty": "1",
-          "item": "Gold Leaf",
-          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
-        },
-        {
-          "quantity": "2",
-          "name": "Infinity Cloth",
-          "link": "Infinity Cloth",
-          "qty": "2",
-          "item": "Infinity Cloth",
-          "image": "[[File:Infinity Cloth.png|30px|link=Infinity Cloth]]"
+          "quantity": "15",
+          "name": "Stone",
+          "link": "Stone",
+          "qty": "15",
+          "item": "Stone",
+          "image": "[[File:Stone.png|30px|link=Stone]]"
         }
       ],
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "12"
         }
       ],
       "outputs": [
-        "Gilded Altar"
+        "Wooden Altar"
       ],
       "output": {
-        "quantity": 1,
-        "name": "Gilded Altar",
-        "link": "Gilded Altar",
-        "qty": 1,
-        "item": "Gilded Altar",
-        "image": "[[File:Gilded Altar.png|30px|link=Gilded Altar]]"
+        "quantity": "1",
+        "name": "Wooden Altar",
+        "link": "Wooden Altar",
+        "qty": "1",
+        "item": "Wooden Altar",
+        "image": "[[File:Wooden Altar.png|30px|link=Wooden Altar]]"
       }
     },
     "uses_facility": [
-      "Build Menu"
+      ""
     ],
     "output": [
-      "Gilded Altar"
+      "Wooden Altar"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ash Plank",
+      "Granite",
+      "Wool Cloth"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Ash Plank",
+          "link": "Ash Plank",
+          "qty": "5",
+          "item": "Ash Plank",
+          "image": "[[File:Ash Plank.png|30px|link=Ash Plank]]"
+        },
+        {
+          "quantity": "15",
+          "name": "Granite",
+          "link": "Granite",
+          "qty": "15",
+          "item": "Granite",
+          "image": "[[File:Granite.png|30px|link=Granite]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Wool Cloth",
+          "link": "Wool Cloth",
+          "qty": "5",
+          "item": "Wool Cloth",
+          "image": "[[File:Wool Cloth.png|30px|link=Wool Cloth]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Granite Altar"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Granite Altar",
+        "link": "Granite Altar",
+        "qty": "1",
+        "item": "Granite Altar",
+        "image": "[[File:Granite Altar.png|30px|link=Granite Altar]]"
+      }
+    },
+    "uses_facility": [
+      ""
+    ],
+    "output": [
+      "Granite Altar"
+    ]
+  },
+  {
+    "uses_material": [
+      "Oak Plank",
+      "Limestone",
+      "Mystic Cloth"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Oak Plank",
+          "link": "Oak Plank",
+          "qty": "5",
+          "item": "Oak Plank",
+          "image": "[[File:Oak Plank.png|30px|link=Oak Plank]]"
+        },
+        {
+          "quantity": "15",
+          "name": "Limestone",
+          "link": "Limestone",
+          "qty": "15",
+          "item": "Limestone",
+          "image": "[[File:Limestone.png|30px|link=Limestone]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Mystic Cloth",
+          "link": "Mystic Cloth",
+          "qty": "5",
+          "item": "Mystic Cloth",
+          "image": "[[File:Mystic Cloth.png|30px|link=Mystic Cloth]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Limestone Altar"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Limestone Altar",
+        "link": "Limestone Altar",
+        "qty": "1",
+        "item": "Limestone Altar",
+        "image": "[[File:Limestone Altar.png|30px|link=Limestone Altar]]"
+      }
+    },
+    "uses_facility": [
+      ""
+    ],
+    "output": [
+      "Limestone Altar"
     ]
   },
   {
@@ -97013,22 +97116,22 @@
         }
       ],
       "outputs": [
-        "Gilded Sanctifier Of Balance"
+        "Gilded Sanctifier of Balance"
       ],
       "output": {
         "quantity": 1,
-        "name": "Gilded Sanctifier Of Balance",
-        "link": "Gilded Sanctifier Of Balance",
+        "name": "Gilded Sanctifier of Balance",
+        "link": "Gilded Sanctifier of Balance",
         "qty": 1,
-        "item": "Gilded Sanctifier Of Balance",
-        "image": "[[File:Gilded Sanctifier Of Balance.png|30px|link=Gilded Sanctifier Of Balance]]"
+        "item": "Gilded Sanctifier of Balance",
+        "image": "[[File:Gilded Sanctifier of Balance.png|30px|link=Gilded Sanctifier of Balance]]"
       }
     },
     "uses_facility": [
       "Build Menu"
     ],
     "output": [
-      "Gilded Sanctifier Of Balance"
+      "Gilded Sanctifier of Balance"
     ]
   },
   {
@@ -97455,6 +97558,850 @@
     ],
     "output": [
       "Aromatic Oil"
+    ]
+  },
+  {
+    "uses_material": [
+      "Yew Plank",
+      "Gypsum",
+      "Gold Leaf",
+      "Infinity Cloth"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Yew Plank",
+          "link": "Yew Plank",
+          "qty": "5",
+          "item": "Yew Plank",
+          "image": "[[File:Yew Plank.png|30px|link=Yew Plank]]"
+        },
+        {
+          "quantity": "10",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "10",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "1",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Infinity Cloth",
+          "link": "Infinity Cloth",
+          "qty": "2",
+          "item": "Infinity Cloth",
+          "image": "[[File:Infinity Cloth.png|30px|link=Infinity Cloth]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Gilded Saradomin Altar"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Gilded Saradomin Altar",
+        "link": "Gilded Saradomin Altar",
+        "qty": "1",
+        "item": "Gilded Saradomin Altar",
+        "image": "[[File:Gilded Saradomin Altar.png|30px|link=Gilded Saradomin Altar]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Saradomin Altar"
+    ]
+  },
+  {
+    "uses_material": [
+      "Yew Plank",
+      "Gypsum",
+      "Gold Leaf",
+      "Infinity Cloth"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Yew Plank",
+          "link": "Yew Plank",
+          "qty": "5",
+          "item": "Yew Plank",
+          "image": "[[File:Yew Plank.png|30px|link=Yew Plank]]"
+        },
+        {
+          "quantity": "10",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "10",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "1",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Infinity Cloth",
+          "link": "Infinity Cloth",
+          "qty": "2",
+          "item": "Infinity Cloth",
+          "image": "[[File:Infinity Cloth.png|30px|link=Infinity Cloth]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Gilded Guthix Altar"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Gilded Guthix Altar",
+        "link": "Gilded Guthix Altar",
+        "qty": "1",
+        "item": "Gilded Guthix Altar",
+        "image": "[[File:Gilded Guthix Altar.png|30px|link=Gilded Guthix Altar]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Guthix Altar"
+    ]
+  },
+  {
+    "uses_material": [
+      "Yew Plank",
+      "Gypsum",
+      "Gold Leaf",
+      "Infinity Cloth"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Yew Plank",
+          "link": "Yew Plank",
+          "qty": "5",
+          "item": "Yew Plank",
+          "image": "[[File:Yew Plank.png|30px|link=Yew Plank]]"
+        },
+        {
+          "quantity": "10",
+          "name": "Gypsum",
+          "link": "Gypsum",
+          "qty": "10",
+          "item": "Gypsum",
+          "image": "[[File:Gypsum.png|30px|link=Gypsum]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "1",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Infinity Cloth",
+          "link": "Infinity Cloth",
+          "qty": "2",
+          "item": "Infinity Cloth",
+          "image": "[[File:Infinity Cloth.png|30px|link=Infinity Cloth]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "12"
+        }
+      ],
+      "outputs": [
+        "Gilded Zamorak Altar"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Gilded Zamorak Altar",
+        "link": "Gilded Zamorak Altar",
+        "qty": "1",
+        "item": "Gilded Zamorak Altar",
+        "image": "[[File:Gilded Zamorak Altar.png|30px|link=Gilded Zamorak Altar]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Gilded Zamorak Altar"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ash Logs",
+      "Marrentil"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Crafting Table",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "3",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Marrentil",
+          "link": "Marrentil",
+          "qty": "1",
+          "item": "Marrentil",
+          "image": "[[File:Marrentil.png|30px|link=Marrentil]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Incense Sticks"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Incense Sticks",
+        "link": "Incense Sticks",
+        "qty": "1",
+        "item": "Incense Sticks",
+        "image": "[[File:Incense Sticks.png|30px|link=Incense Sticks]]"
+      }
+    },
+    "uses_facility": [
+      "Crafting Table"
+    ],
+    "output": [
+      "Incense Sticks"
+    ]
+  },
+  {
+    "uses_material": [
+      "Oak Logs",
+      "Toadflax"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Crafting Table",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Oak Logs",
+          "link": "Oak Logs",
+          "qty": "3",
+          "item": "Oak Logs",
+          "image": "[[File:Oak Logs.png|30px|link=Oak Logs]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Toadflax",
+          "link": "Toadflax",
+          "qty": "2",
+          "item": "Toadflax",
+          "image": "[[File:Toadflax.png|30px|link=Toadflax]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Elegant Incense Sticks"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Elegant Incense Sticks",
+        "link": "Elegant Incense Sticks",
+        "qty": "1",
+        "item": "Elegant Incense Sticks",
+        "image": "[[File:Elegant Incense Sticks.png|30px|link=Elegant Incense Sticks]]"
+      }
+    },
+    "uses_facility": [
+      "Crafting Table"
+    ],
+    "output": [
+      "Elegant Incense Sticks"
+    ]
+  },
+  {
+    "uses_material": [
+      "Willow Logs",
+      "Irit"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Crafting Table",
+      "materials": [
+        {
+          "quantity": "3",
+          "name": "Willow Logs",
+          "link": "Willow Logs",
+          "qty": "3",
+          "item": "Willow Logs",
+          "image": "[[File:Willow Logs.png|30px|link=Willow Logs]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Irit",
+          "link": "Irit",
+          "qty": "3",
+          "item": "Irit",
+          "image": "[[File:Irit.png|30px|link=Irit]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Aromatic Incense Sticks"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Aromatic Incense Sticks",
+        "link": "Aromatic Incense Sticks",
+        "qty": "1",
+        "item": "Aromatic Incense Sticks",
+        "image": "[[File:Aromatic Incense Sticks.png|30px|link=Aromatic Incense Sticks]]"
+      }
+    },
+    "uses_facility": [
+      "Crafting Table"
+    ],
+    "output": [
+      "Aromatic Incense Sticks"
+    ]
+  },
+  {
+    "uses_material": [
+      "Focused Prayer Potion",
+      "Wild Anima"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Imbuing Barrel",
+      "materials": [
+        {
+          "quantity": 1,
+          "name": "Focused Prayer Potion",
+          "link": "Focused Prayer Potion",
+          "qty": 1,
+          "item": "Focused Prayer Potion",
+          "image": "[[File:Focused Prayer Potion.png|30px|link=Focused Prayer Potion]]"
+        },
+        {
+          "quantity": 1,
+          "name": "Wild Anima",
+          "link": "Wild Anima",
+          "qty": 1,
+          "item": "Wild Anima",
+          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "40"
+        }
+      ],
+      "outputs": [
+        "Super Focused Prayer Potion"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Super Focused Prayer Potion",
+        "link": "Super Focused Prayer Potion",
+        "qty": 1,
+        "item": "Super Focused Prayer Potion",
+        "image": "[[File:Super Focused Prayer Potion.png|30px|link=Super Focused Prayer Potion]]"
+      }
+    },
+    "uses_facility": [
+      "Imbuing Barrel"
+    ],
+    "output": [
+      "Super Focused Prayer Potion"
+    ]
+  },
+  {
+    "uses_material": [
+      "Marrentil",
+      "Small Bones",
+      "Holy Water"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Brewing Cauldron",
+      "materials": [
+        {
+          "quantity": 1,
+          "name": "Marrentil",
+          "link": "Marrentil",
+          "qty": 1,
+          "item": "Marrentil",
+          "image": "[[File:Marrentil.png|30px|link=Marrentil]]"
+        },
+        {
+          "quantity": 1,
+          "name": "Small Bones",
+          "link": "Small Bones",
+          "qty": 1,
+          "item": "Small Bones",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]"
+        },
+        {
+          "quantity": 1,
+          "name": "Holy Water",
+          "link": "Holy Water",
+          "qty": 1,
+          "item": "Holy Water",
+          "image": "[[File:Holy Water.png|30px|link=Holy Water]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Weak Focused Prayer Potion"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Weak Focused Prayer Potion",
+        "link": "Weak Focused Prayer Potion",
+        "qty": "1",
+        "item": "Weak Focused Prayer Potion",
+        "image": "[[File:Weak Focused Prayer Potion.png|30px|link=Weak Focused Prayer Potion]]"
+      }
+    },
+    "uses_facility": [
+      "Brewing Cauldron"
+    ],
+    "output": [
+      "Weak Focused Prayer Potion"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ash Logs",
+      "Leather"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "1",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Leather",
+          "link": "Leather",
+          "qty": "1",
+          "item": "Leather",
+          "image": "[[File:Leather.png|30px|link=Leather]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Skill Tome (Standing) - Prayer"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Skill Tome (Standing) - Prayer",
+        "link": "Skill Tome (Standing) - Prayer",
+        "qty": 1,
+        "item": "Skill Tome (Standing) - Prayer",
+        "image": "[[File:Skill Tome (Standing) - Prayer.png|30px|link=Skill Tome (Standing) - Prayer]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Skill Tome (Standing) - Prayer"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ash Logs",
+      "Leather"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "1",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Leather",
+          "link": "Leather",
+          "qty": "1",
+          "item": "Leather",
+          "image": "[[File:Leather.png|30px|link=Leather]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Skill Tome - Prayer"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Skill Tome - Prayer",
+        "link": "Skill Tome - Prayer",
+        "qty": 1,
+        "item": "Skill Tome - Prayer",
+        "image": "[[File:Skill Tome - Prayer.png|30px|link=Skill Tome - Prayer]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Skill Tome - Prayer"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ensouled Skeleton Bone",
+          "link": "Ensouled Skeleton Bone",
+          "qty": "1",
+          "image": "[[File:Ensouled Skeleton Bone.png|30px|link=Ensouled Skeleton Bone]]",
+          "item": "Ensouled Skeleton Bone"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": 10,
+        "name": "Compost",
+        "link": "Compost",
+        "qty": 10,
+        "image": "[[File:Compost.png|30px|link=Compost]]",
+        "item": "Compost"
+      },
+      "outputs": [
+        "Compost"
+      ]
+    },
+    "uses_facility": [
+      "Compost Bin"
+    ],
+    "uses_material": [
+      "Ensouled Skeleton Bone"
+    ],
+    "output": [
+      "Compost"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ensouled Red Dragon Bone",
+          "link": "Ensouled Red Dragon Bone",
+          "qty": "1",
+          "image": "[[File:Ensouled Red Dragon Bone.png|30px|link=Ensouled Red Dragon Bone]]",
+          "item": "Ensouled Red Dragon Bone"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": 10,
+        "name": "Compost",
+        "link": "Compost",
+        "qty": 10,
+        "image": "[[File:Compost.png|30px|link=Compost]]",
+        "item": "Compost"
+      },
+      "outputs": [
+        "Compost"
+      ]
+    },
+    "uses_facility": [
+      "Compost Bin"
+    ],
+    "uses_material": [
+      "Ensouled Red Dragon Bone"
+    ],
+    "output": [
+      "Compost"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ensouled Blue Dragon Bone",
+          "link": "Ensouled Blue Dragon Bone",
+          "qty": "1",
+          "image": "[[File:Ensouled Blue Dragon Bone.png|30px|link=Ensouled Blue Dragon Bone]]",
+          "item": "Ensouled Blue Dragon Bone"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": 10,
+        "name": "Compost",
+        "link": "Compost",
+        "qty": 10,
+        "image": "[[File:Compost.png|30px|link=Compost]]",
+        "item": "Compost"
+      },
+      "outputs": [
+        "Compost"
+      ]
+    },
+    "uses_facility": [
+      "Compost Bin"
+    ],
+    "uses_material": [
+      "Ensouled Blue Dragon Bone"
+    ],
+    "output": [
+      "Compost"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ensouled Green Dragon Bone",
+          "link": "Ensouled Green Dragon Bone",
+          "qty": "1",
+          "image": "[[File:Ensouled Green Dragon Bone.png|30px|link=Ensouled Green Dragon Bone]]",
+          "item": "Ensouled Green Dragon Bone"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": 10,
+        "name": "Compost",
+        "link": "Compost",
+        "qty": 10,
+        "image": "[[File:Compost.png|30px|link=Compost]]",
+        "item": "Compost"
+      },
+      "outputs": [
+        "Compost"
+      ]
+    },
+    "uses_facility": [
+      "Compost Bin"
+    ],
+    "uses_material": [
+      "Ensouled Green Dragon Bone"
+    ],
+    "output": [
+      "Compost"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ensouled Black Dragon Bone",
+          "link": "Ensouled Black Dragon Bone",
+          "qty": "1",
+          "image": "[[File:Ensouled Black Dragon Bone.png|30px|link=Ensouled Black Dragon Bone]]",
+          "item": "Ensouled Black Dragon Bone"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": 10,
+        "name": "Compost",
+        "link": "Compost",
+        "qty": 10,
+        "image": "[[File:Compost.png|30px|link=Compost]]",
+        "item": "Compost"
+      },
+      "outputs": [
+        "Compost"
+      ]
+    },
+    "uses_facility": [
+      "Compost Bin"
+    ],
+    "uses_material": [
+      "Ensouled Black Dragon Bone"
+    ],
+    "output": [
+      "Compost"
+    ]
+  },
+  {
+    "uses_material": [
+      "Evergreen Logs",
+      "Harmonised Crystal",
+      "Wild Anima",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Mystic Forge",
+      "materials": [
+        {
+          "quantity": "14",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "14",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "30",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "30",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Wild Anima",
+          "link": "Wild Anima",
+          "qty": "2",
+          "item": "Wild Anima",
+          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Staff"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Disgleiried Staff",
+        "link": "Disgleiried Staff",
+        "qty": 1,
+        "item": "Disgleiried Staff",
+        "image": "[[File:Disgleiried Staff.png|30px|link=Disgleiried Staff]]"
+      }
+    },
+    "uses_facility": [
+      "Mystic Forge"
+    ],
+    "output": [
+      "Disgleiried Staff"
     ]
   }
 ]
