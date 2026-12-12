@@ -4740,10 +4740,10 @@
     "json": {
       "description": "With it's<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"The preceding quoted material has been reproduced verbatim from the quoted original and is not a transcription error.\">sic</span>&#93;</sup> aerodynamic antlers, this bow is very popular with garou scouts.",
       "weight": "15.0",
-      "image": "[[File:Hunter Stagbow (Journal).png|32px]]",
+      "image": "[[File:Hunter Stagbow.png|32px]]",
       "name": "Hunter Stagbow",
       "item_type": "Ranged Weapon",
-      "image_raw": "Hunter Stagbow (Journal).png"
+      "image_raw": "Hunter Stagbow.png"
     },
     "item_weight": 15,
     "page_name_sub": "Hunter Stagbow"
@@ -13651,6 +13651,21 @@
     "page_name_sub": "Fishing Cape"
   },
   {
+    "page_name": "Prayer Cape",
+    "item_description": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride.",
+    "item_type": "Basic Item",
+    "item_name": "Prayer Cape",
+    "json": {
+      "description": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride.",
+      "weight": "0.0",
+      "image": "",
+      "name": "Prayer Cape",
+      "item_type": "Basic Item"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Prayer Cape"
+  },
+  {
     "page_name": "Zamorak Robes",
     "item_description": "Zamorak Robes",
     "item_type": "Mage Armour",
@@ -20906,13 +20921,13 @@
   },
   {
     "page_name": "Super Antifire Potion",
-    "item_stacklimit": 50,
+    "item_stacklimit": 99,
     "item_description": "PERK: Antifire<br><br>NEGATES and grants RESISTANCE to FIRE effects",
     "item_type": "Potion",
     "item_name": "Super Antifire Potion",
     "json": {
       "description": "PERK: Antifire<br><br>NEGATES and grants RESISTANCE to FIRE effects",
-      "stacklimit": "50",
+      "stacklimit": "99",
       "weight": "1.0",
       "health": "600 seconds",
       "image": "[[File:Super Antifire Potion.png|32px]]",
@@ -24891,14 +24906,14 @@
   {
     "page_name": "KGP Hat",
     "item_description": "Turns you invisible. Except when it doesn't.",
-    "item_type": "Melee Armour",
+    "item_type": "Basic Item",
     "item_name": "KGP Hat",
     "json": {
       "description": "Turns you invisible. Except when it doesn't.",
       "weight": "4",
       "image": "[[File:KGP Hat.png|32px]]",
       "name": "KGP Hat",
-      "item_type": "Melee Armour",
+      "item_type": "Basic Item",
       "image_raw": "KGP Hat.png"
     },
     "item_weight": 4,
@@ -27013,5 +27028,253 @@
     },
     "item_weight": 15,
     "page_name_sub": "Disgleiried Staff"
+  },
+  {
+    "page_name": "Ranaar weed",
+    "item_stacklimit": 99,
+    "item_description": "A fragrant weed that is essential for training the Prayer skill.",
+    "item_type": "Basic Material",
+    "item_name": "Ranaar weed",
+    "json": {
+      "compostable": "",
+      "description": "A fragrant weed that is essential for training the Prayer skill.",
+      "weight": "0.1",
+      "health": "",
+      "image": "[[File:Ranaar weed.png|32px]]",
+      "name": "Ranaar weed",
+      "item_type": "Basic Material",
+      "sustenance": "",
+      "hydration": "",
+      "stacklimit": "99",
+      "image_raw": "Ranaar weed.png"
+    },
+    "item_weight": 0.1,
+    "page_name_sub": "Ranaar weed"
+  },
+  {
+    "page_name": "Disgleiried Wand",
+    "item_description": "An elegant wand, in the style of Disgleiried elves.",
+    "item_type": "Magic Weapon",
+    "item_name": "Disgleiried Wand",
+    "json": {
+      "description": "An elegant wand, in the style of Disgleiried elves.",
+      "weight": "15.0",
+      "image": "[[File:Disgleiried Wand.png|32px]]",
+      "name": "Disgleiried Wand",
+      "item_type": "Magic Weapon",
+      "image_raw": "Disgleiried Wand.png"
+    },
+    "item_weight": 15,
+    "page_name_sub": "Disgleiried Wand"
+  },
+  {
+    "page_name": "Disgleiried Dagger",
+    "item_description": "A. elegant dagger, in the style of Disgleiried elves",
+    "item_type": "Melee Weapon",
+    "item_name": "Disgleiried Dagger",
+    "json": {
+      "description": "A. elegant dagger, in the style of Disgleiried elves",
+      "weight": "5",
+      "image": "[[File:Disgleiried Dagger.png|32px]]",
+      "name": "Disgleiried Dagger",
+      "item_type": "Melee Weapon",
+      "image_raw": "Disgleiried Dagger.png"
+    },
+    "item_weight": 5,
+    "page_name_sub": "Disgleiried Dagger"
+  },
+  {
+    "page_name": "Disgleiried Mace",
+    "item_description": "An elegant mace, in the style of Disgleiried elves.",
+    "item_type": "Melee Weapon",
+    "item_name": "Disgleiried Mace",
+    "json": {
+      "description": "An elegant mace, in the style of Disgleiried elves.",
+      "weight": "15.0",
+      "image": "[[File:Disgleiried Mace.png|32px]]",
+      "name": "Disgleiried Mace",
+      "item_type": "Melee Weapon",
+      "image_raw": "Disgleiried Mace.png"
+    },
+    "item_weight": 15,
+    "page_name_sub": "Disgleiried Mace"
+  },
+  {
+    "page_name": "Disgleiried Sword",
+    "item_stacklimit": 1,
+    "item_description": "An elegant sword, in the style of Disgleiried elves.",
+    "item_type": "Melee Weapon",
+    "item_name": "Disgleiried Sword",
+    "json": {
+      "description": "An elegant sword, in the style of Disgleiried elves.",
+      "weight": "10.0",
+      "image": "[[File:Disgleiried Sword.png|32px]]",
+      "name": "Disgleiried Sword",
+      "item_type": "Melee Weapon",
+      "stacklimit": "1",
+      "image_raw": "Disgleiried Sword.png"
+    },
+    "item_weight": 10,
+    "page_name_sub": "Disgleiried Sword"
+  },
+  {
+    "page_name": "Disgleiried Scimitar",
+    "item_description": "An elegant scimitar, in the style of Disgleiried elves",
+    "item_type": "Melee Weapon",
+    "item_name": "Disgleiried Scimitar",
+    "json": {
+      "description": "An elegant scimitar, in the style of Disgleiried elves",
+      "weight": "15.0",
+      "image": "[[File:Disgleiried Scimitar.png|32px]]",
+      "name": "Disgleiried Scimitar",
+      "item_type": "Melee Weapon",
+      "image_raw": "Disgleiried Scimitar.png"
+    },
+    "item_weight": 15,
+    "page_name_sub": "Disgleiried Scimitar"
+  },
+  {
+    "page_name": "Disgleiried Shortbow",
+    "item_description": "",
+    "item_type": "Ranged Weapon",
+    "item_name": "Disgleiried Shortbow",
+    "json": {
+      "description": "",
+      "weight": "10.0",
+      "image": "[[File:Disgleiried Shortbow.png|32px]]",
+      "name": "Disgleiried Shortbow",
+      "item_type": "Ranged Weapon",
+      "image_raw": "Disgleiried Shortbow.png"
+    },
+    "item_weight": 10,
+    "page_name_sub": "Disgleiried Shortbow"
+  },
+  {
+    "page_name": "Disgleiried Longbow",
+    "item_description": "An elegant longbow, in the style of Disgleiried elves.",
+    "item_type": "Ranged Weapon",
+    "item_name": "Disgleiried Longbow",
+    "json": {
+      "description": "An elegant longbow, in the style of Disgleiried elves.",
+      "weight": "15.0",
+      "image": "[[File:Disgleiried Longbow.png|32px]]",
+      "name": "Disgleiried Longbow",
+      "item_type": "Ranged Weapon",
+      "image_raw": "Disgleiried Longbow.png"
+    },
+    "item_weight": 15,
+    "page_name_sub": "Disgleiried Longbow"
+  },
+  {
+    "page_name": "Disgleiried Crossbow",
+    "item_description": "An elegant crossbow, in the style of Disgleiried elves.",
+    "item_type": "Ranged Weapon",
+    "item_name": "Disgleiried Crossbow",
+    "json": {
+      "description": "An elegant crossbow, in the style of Disgleiried elves.",
+      "weight": "10.0",
+      "image": "[[File:Disgleiried Crossbow.png|32px]]",
+      "name": "Disgleiried Crossbow",
+      "item_type": "Ranged Weapon",
+      "image_raw": "Disgleiried Crossbow.png"
+    },
+    "item_weight": 10,
+    "page_name_sub": "Disgleiried Crossbow"
+  },
+  {
+    "page_name": "Disgleiried Greataxe",
+    "item_description": "An elegant greataxe, in the style of Disgleiried elves.",
+    "item_type": "Melee Weapon",
+    "item_name": "Disgleiried Greataxe",
+    "json": {
+      "description": "An elegant greataxe, in the style of Disgleiried elves.",
+      "weight": "25.0",
+      "image": "[[File:Disgleiried Greataxe.png|32px]]",
+      "name": "Disgleiried Greataxe",
+      "item_type": "Melee Weapon",
+      "image_raw": "Disgleiried Greataxe.png"
+    },
+    "item_weight": 25,
+    "page_name_sub": "Disgleiried Greataxe"
+  },
+  {
+    "page_name": "Disgleiried Greatsword",
+    "item_description": "An elegant greatsword, in the style of Disgleiried elves.",
+    "item_type": "Melee Weapon",
+    "item_name": "Disgleiried Greatsword",
+    "json": {
+      "description": "An elegant greatsword, in the style of Disgleiried elves.",
+      "weight": "25.0",
+      "image": "[[File:Disgleiried Greatsword.png|32px]]",
+      "name": "Disgleiried Greatsword",
+      "item_type": "Melee Weapon",
+      "image_raw": "Disgleiried Greatsword.png"
+    },
+    "item_weight": 25,
+    "page_name_sub": "Disgleiried Greatsword"
+  },
+  {
+    "page_name": "Disgleiried Warhammer",
+    "item_description": "An elegant warhammer, in the style of Disgleiried elves.",
+    "item_type": "Melee Weapon",
+    "item_name": "Disgleiried Warhammer",
+    "json": {
+      "description": "An elegant warhammer, in the style of Disgleiried elves.",
+      "weight": "25.0",
+      "image": "[[File:Disgleiried Warhammer.png|32px]]",
+      "name": "Disgleiried Warhammer",
+      "item_type": "Melee Weapon",
+      "image_raw": "Disgleiried Warhammer.png"
+    },
+    "item_weight": 25,
+    "page_name_sub": "Disgleiried Warhammer"
+  },
+  {
+    "page_name": "Stoic Sentry Helmet",
+    "item_description": "A robust helmet, styled after the guards of Fynedfa.",
+    "item_type": "Melee Armour",
+    "item_name": "Stoic Sentry Helmet",
+    "json": {
+      "description": "A robust helmet, styled after the guards of Fynedfa.",
+      "weight": "8.0",
+      "image": "[[File:Stoic Sentry Helmet.png|32px]]",
+      "name": "Stoic Sentry Helmet",
+      "item_type": "Melee Armour",
+      "image_raw": "Stoic Sentry Helmet.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Stoic Sentry Helmet"
+  },
+  {
+    "page_name": "Stoic Sentry Platebody",
+    "item_description": "A robust platebody, styled after the guards of Fynedfa.",
+    "item_type": "Melee Armour",
+    "item_name": "Stoic Sentry Platebody",
+    "json": {
+      "description": "A robust platebody, styled after the guards of Fynedfa.",
+      "weight": "16.0",
+      "image": "[[File:Stoic Sentry Platebody.png|32px]]",
+      "name": "Stoic Sentry Platebody",
+      "item_type": "Melee Armour",
+      "image_raw": "Stoic Sentry Platebody.png"
+    },
+    "item_weight": 16,
+    "page_name_sub": "Stoic Sentry Platebody"
+  },
+  {
+    "page_name": "Stoic Sentry Platelegs",
+    "item_description": "A robust platelegs, styled after the guards of Fynedfa.",
+    "item_type": "Melee Armour",
+    "item_name": "Stoic Sentry PlateLegs",
+    "json": {
+      "description": "A robust platelegs, styled after the guards of Fynedfa.",
+      "weight": "12.0",
+      "image": "[[File:Stoic Sentry Platelegs.png|32px]]",
+      "name": "Stoic Sentry PlateLegs",
+      "item_type": "Melee Armour",
+      "image_raw": "Stoic Sentry Platelegs.png"
+    },
+    "item_weight": 12,
+    "page_name_sub": "Stoic Sentry Platelegs"
   }
 ]
