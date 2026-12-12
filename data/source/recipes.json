@@ -3268,7 +3268,7 @@
   {
     "uses_material": [
       "Leather",
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Artisan"
@@ -3286,11 +3286,11 @@
         },
         {
           "quantity": "6",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "6",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -3303,10 +3303,10 @@
         "Leather Shield"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Leather Shield",
         "link": "Leather Shield",
-        "qty": 1,
+        "qty": "1",
         "item": "Leather Shield",
         "image": "[[File:Leather Shield.png|30px|link=Leather Shield]]"
       }
@@ -3321,7 +3321,7 @@
   {
     "uses_material": [
       "Ash Logs",
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -3340,11 +3340,11 @@
         },
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -4206,7 +4206,7 @@
   {
     "uses_material": [
       "Clean Water",
-      "Animal Bone",
+      "Bones",
       "Harralander"
     ],
     "uses_skill": [
@@ -4225,11 +4225,11 @@
         },
         {
           "quantity": "1",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "1",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "1",
@@ -4268,7 +4268,7 @@
   {
     "uses_material": [
       "Clean Water",
-      "Animal Bone",
+      "Bones",
       "Harralander"
     ],
     "uses_skill": [
@@ -4287,11 +4287,11 @@
         },
         {
           "quantity": "1",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "1",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "1",
@@ -5497,7 +5497,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Ash Logs",
       "Leather"
     ],
@@ -5510,11 +5510,11 @@
       "materials": [
         {
           "quantity": "10",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "10",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "6",
@@ -6112,7 +6112,7 @@
   },
   {
     "uses_material": [
-      "bones",
+      "Bones",
       "Ash Logs",
       "Leather"
     ],
@@ -6124,11 +6124,11 @@
       "materials": [
         {
           "quantity": "8",
-          "name": "bones",
-          "link": "bones",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "8",
-          "item": "bones",
-          "image": "[[File:bones.png|30px|link=bones]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "6",
@@ -6847,7 +6847,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Leather"
     ],
     "uses_skill": [
@@ -6858,11 +6858,11 @@
       "materials": [
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -10519,7 +10519,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Leather"
     ],
     "uses_skill": [
@@ -10530,11 +10530,11 @@
       "materials": [
         {
           "quantity": "10",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "10",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "8",
@@ -10572,7 +10572,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Leather"
     ],
     "uses_skill": [
@@ -10583,11 +10583,11 @@
       "materials": [
         {
           "quantity": "8",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "8",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "6",
@@ -11878,7 +11878,7 @@
   {
     "uses_material": [
       "Marrentil",
-      "Animal Bone",
+      "Bones",
       "Clay Vessel"
     ],
     "uses_skill": [
@@ -11897,11 +11897,11 @@
         },
         {
           "quantity": 1,
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": 1,
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": 1,
@@ -29682,7 +29682,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -29694,11 +29694,11 @@
       "materials": [
         {
           "quantity": "6",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "6",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "3",
@@ -29739,7 +29739,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -29750,11 +29750,11 @@
       "materials": [
         {
           "quantity": "3",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "3",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -29844,7 +29844,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -29855,11 +29855,11 @@
       "materials": [
         {
           "quantity": "3",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "3",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -29892,7 +29892,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -29904,11 +29904,11 @@
       "materials": [
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -29949,7 +29949,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -29961,11 +29961,11 @@
       "materials": [
         {
           "quantity": "6",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "6",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "3",
@@ -30102,7 +30102,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -30114,11 +30114,11 @@
       "materials": [
         {
           "quantity": "6",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "6",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "3",
@@ -30159,7 +30159,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -30171,11 +30171,11 @@
       "materials": [
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -30216,7 +30216,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -30227,11 +30227,11 @@
       "materials": [
         {
           "quantity": "24",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "24",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -30264,7 +30264,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -30276,11 +30276,11 @@
       "materials": [
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -30321,7 +30321,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -30333,11 +30333,11 @@
       "materials": [
         {
           "quantity": "6",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "6",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "3",
@@ -30378,7 +30378,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Coarse Thread"
     ],
     "uses_skill": [
@@ -30390,11 +30390,11 @@
       "materials": [
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -37321,7 +37321,7 @@
     "uses_material": [
       "Oak Logs",
       "Antler",
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Artisan"
@@ -37347,12 +37347,12 @@
           "image": "[[File:Antler.png|30px|link=Antler]]"
         },
         {
-          "quantity": "2",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
-          "qty": "2",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "quantity": "4",
+          "name": "Bones",
+          "link": "Bones",
+          "qty": "4",
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -39829,7 +39829,7 @@
     "uses_material": [
       "Ash Logs",
       "Stone",
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -39855,11 +39855,11 @@
         },
         {
           "quantity": "3",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "3",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -43801,7 +43801,7 @@
   {
     "uses_material": [
       "Weeds",
-      "Animal Bone",
+      "Bones",
       "Clean Water"
     ],
     "uses_skill": [
@@ -43820,11 +43820,11 @@
         },
         {
           "quantity": "1",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "1",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "1",
@@ -43863,7 +43863,7 @@
   {
     "uses_material": [
       "Weeds",
-      "Animal Bone",
+      "Bones",
       "Clean Water"
     ],
     "uses_skill": [
@@ -43882,11 +43882,11 @@
         },
         {
           "quantity": "1",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "1",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "1",
@@ -54198,7 +54198,7 @@
     "uses_material": [
       "Willow Logs",
       "Fine Thread",
-      "Animal Bone",
+      "Bones",
       "Green Dragonhide Leather",
       "Dwellberries"
     ],
@@ -54226,11 +54226,11 @@
         },
         {
           "quantity": "10",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "10",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "4",
@@ -60318,6 +60318,70 @@
     ],
     "output": [
       "Fishing Cape (Trimmed)"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Mystic Forge",
+      "materials": [],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Prayer Cape"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Prayer Cape",
+        "link": "Prayer Cape",
+        "qty": 1,
+        "item": "Prayer Cape",
+        "image": "[[File:Prayer Cape.png|30px|link=Prayer Cape]]"
+      }
+    },
+    "uses_facility": [
+      "Mystic Forge"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "output": [
+      "Prayer Cape"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Mystic Forge",
+      "materials": [],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "0"
+        }
+      ],
+      "outputs": [
+        "Prayer Cape (Trimmed)"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Prayer Cape (Trimmed)",
+        "link": "Prayer Cape (Trimmed)",
+        "qty": 1,
+        "item": "Prayer Cape (Trimmed)",
+        "image": "[[File:Prayer Cape (Trimmed).png|30px|link=Prayer Cape (Trimmed)]]"
+      }
+    },
+    "uses_facility": [
+      "Mystic Forge"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "output": [
+      "Prayer Cape (Trimmed)"
     ]
   },
   {
@@ -82068,7 +82132,7 @@
   },
   {
     "uses_material": [
-      "Animal Bone",
+      "Bones",
       "Hard Leather",
       "Wild Anima",
       "Vault Shard",
@@ -82083,11 +82147,11 @@
       "materials": [
         {
           "quantity": "2",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "2",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -89743,7 +89807,7 @@
   {
     "uses_material": [
       "Granite",
-      "Animal Bone",
+      "Bones",
       "Clay Decoration",
       "Dragon Tooth"
     ],
@@ -89763,11 +89827,11 @@
         },
         {
           "quantity": "4",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "4",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "2",
@@ -90677,7 +90741,7 @@
       "Leather",
       "Soft Animal Fur",
       "Naptha",
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -90711,11 +90775,11 @@
         },
         {
           "quantity": "1",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "1",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -93224,7 +93288,7 @@
     "uses_material": [
       "Ash Plank",
       "Hard Leather",
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -93250,11 +93314,11 @@
         },
         {
           "quantity": "2",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "2",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -93453,7 +93517,7 @@
   {
     "uses_material": [
       "Ash Plank",
-      "Animal Bone",
+      "Bones",
       "Feathers"
     ],
     "uses_skill": [
@@ -93472,11 +93536,11 @@
         },
         {
           "quantity": "2",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "2",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         },
         {
           "quantity": "4",
@@ -93764,7 +93828,7 @@
     "uses_material": [
       "Ash Plank",
       "Hard Leather",
-      "Animal Bone"
+      "Bones"
     ],
     "uses_skill": [
       "Construction"
@@ -93790,11 +93854,11 @@
         },
         {
           "quantity": "2",
-          "name": "Animal Bone",
-          "link": "Animal Bone",
+          "name": "Bones",
+          "link": "Bones",
           "qty": "2",
-          "item": "Animal Bone",
-          "image": "[[File:Animal Bone.png|30px|link=Animal Bone]]"
+          "item": "Bones",
+          "image": "[[File:Bones.png|30px|link=Bones]]"
         }
       ],
       "skills": [
@@ -96397,7 +96461,7 @@
     "uses_material": [
       "Harmonised Crystal",
       "Rune Bar",
-      "Evergeen Logs"
+      "Evergreen Logs"
     ],
     "uses_skill": [
       "Construction"
@@ -96424,17 +96488,17 @@
         },
         {
           "quantity": "1",
-          "name": "Evergeen Logs",
-          "link": "Evergeen Logs",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
           "qty": "1",
-          "item": "Evergeen Logs",
-          "image": "[[File:Evergeen Logs.png|30px|link=Evergeen Logs]]"
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
         }
       ],
       "skills": [
         {
           "name": "Construction",
-          "experience": "?"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -96491,7 +96555,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "?"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -96574,7 +96638,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "?"
+          "experience": "26"
         }
       ],
       "outputs": [
@@ -98402,6 +98466,1353 @@
     ],
     "output": [
       "Disgleiried Staff"
+    ]
+  },
+  {
+    "uses_material": [
+      "Evergreen Logs",
+      "Harmonised Crystal",
+      "Wild Anima",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Mystic Forge",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "10",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "24",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "24",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Wild Anima",
+          "link": "Wild Anima",
+          "qty": "2",
+          "item": "Wild Anima",
+          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Wand"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Wand",
+        "link": "Disgleiried Wand",
+        "qty": "1",
+        "item": "Disgleiried Wand",
+        "image": "[[File:Disgleiried Wand.png|30px|link=Disgleiried Wand]]"
+      }
+    },
+    "uses_facility": [
+      "Mystic Forge"
+    ],
+    "output": [
+      "Disgleiried Wand"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Evergreen Logs",
+      "Wool Thread",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Blacksmith's Bench",
+      "materials": [
+        {
+          "quantity": "6",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "6",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "2",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Wool Thread",
+          "link": "Wool Thread",
+          "qty": "2",
+          "item": "Wool Thread",
+          "image": "[[File:Wool Thread.png|30px|link=Wool Thread]]"
+        },
+        {
+          "quantity": "12",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "12",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Dagger"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Dagger",
+        "link": "Disgleiried Dagger",
+        "qty": "1",
+        "item": "Disgleiried Dagger",
+        "image": "[[File:Disgleiried Dagger.png|30px|link=Disgleiried Dagger]]"
+      }
+    },
+    "uses_facility": [
+      "Blacksmith's Bench"
+    ],
+    "output": [
+      "Disgleiried Dagger"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Evergreen Logs",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "recipe": "Remnants of a Shattered Skull",
+      "facility": "Blacksmith's Bench",
+      "materials": [
+        {
+          "quantity": "8",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "8",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "8",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "8",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "12",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "12",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Mace"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Mace",
+        "link": "Disgleiried Mace",
+        "qty": "1",
+        "item": "Disgleiried Mace",
+        "image": "[[File:Disgleiried Mace.png|30px|link=Disgleiried Mace]]"
+      }
+    },
+    "uses_facility": [
+      "Blacksmith's Bench"
+    ],
+    "uses_recipe": [
+      "Remnants of a Shattered Skull"
+    ],
+    "output": [
+      "Disgleiried Mace"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Hard Leather",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "recipe": "An Educational Blade",
+      "facility": "Crafting Table",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "10",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "5",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "12",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "12",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Sword"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Sword",
+        "link": "Disgleiried Sword",
+        "qty": "1",
+        "item": "Disgleiried Sword",
+        "image": "[[File:Disgleiried Sword.png|30px|link=Disgleiried Sword]]"
+      }
+    },
+    "uses_facility": [
+      "Crafting Table"
+    ],
+    "uses_recipe": [
+      "An Educational Blade"
+    ],
+    "output": [
+      "Disgleiried Sword"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Padded Cloth",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "recipe": "Serrated Claw",
+      "facility": "Blacksmith's Bench",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "4",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Padded Cloth",
+          "link": "Padded Cloth",
+          "qty": "2",
+          "item": "Padded Cloth",
+          "image": "[[File:Padded Cloth.png|30px|link=Padded Cloth]]"
+        },
+        {
+          "quantity": "12",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "12",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Scimitar"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Scimitar",
+        "link": "Disgleiried Scimitar",
+        "qty": "1",
+        "item": "Disgleiried Scimitar",
+        "image": "[[File:Disgleiried Scimitar.png|30px|link=Disgleiried Scimitar]]"
+      }
+    },
+    "uses_facility": [
+      "Blacksmith's Bench"
+    ],
+    "uses_recipe": [
+      "Serrated Claw"
+    ],
+    "output": [
+      "Disgleiried Scimitar"
+    ]
+  },
+  {
+    "uses_material": [
+      "Clay Decoration",
+      "Flax",
+      "Shocking Plant Bulb"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Clay Decoration",
+          "link": "Clay Decoration",
+          "qty": "1",
+          "item": "Clay Decoration",
+          "image": "[[File:Clay Decoration.png|30px|link=Clay Decoration]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Flax",
+          "link": "Flax",
+          "qty": "2",
+          "item": "Flax",
+          "image": "[[File:Flax.png|30px|link=Flax]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Shocking Plant Bulb",
+          "link": "Shocking Plant Bulb",
+          "qty": "1",
+          "item": "Shocking Plant Bulb",
+          "image": "[[File:Shocking Plant Bulb.png|30px|link=Shocking Plant Bulb]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": ""
+        }
+      ],
+      "outputs": [
+        "Christmas Cracker"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Christmas Cracker",
+        "link": "Christmas Cracker",
+        "qty": 1,
+        "item": "Christmas Cracker",
+        "image": "[[File:Christmas Cracker.png|30px|link=Christmas Cracker]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Christmas Cracker"
+    ]
+  },
+  {
+    "uses_material": [
+      "Ash Logs",
+      "Flax",
+      "Redberries"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ash Logs",
+          "link": "Ash Logs",
+          "qty": "1",
+          "item": "Ash Logs",
+          "image": "[[File:Ash Logs.png|30px|link=Ash Logs]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Flax",
+          "link": "Flax",
+          "qty": "3",
+          "item": "Flax",
+          "image": "[[File:Flax.png|30px|link=Flax]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Redberries",
+          "link": "Redberries",
+          "qty": "5",
+          "item": "Redberries",
+          "image": "[[File:Redberries.png|30px|link=Redberries]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": ""
+        }
+      ],
+      "outputs": [
+        "Wintumber Wreath"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Wintumber Wreath",
+        "link": "Wintumber Wreath",
+        "qty": 1,
+        "item": "Wintumber Wreath",
+        "image": "[[File:Wintumber Wreath.png|30px|link=Wintumber Wreath]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Wintumber Wreath"
+    ]
+  },
+  {
+    "uses_material": [
+      "Flax",
+      "Harralander"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Flax",
+          "link": "Flax",
+          "qty": "1",
+          "item": "Flax",
+          "image": "[[File:Flax.png|30px|link=Flax]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Harralander",
+          "link": "Harralander",
+          "qty": "3",
+          "item": "Harralander",
+          "image": "[[File:Harralander.png|30px|link=Harralander]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": ""
+        }
+      ],
+      "outputs": [
+        "Festive Mistletoe (White)"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Festive Mistletoe (White)",
+        "link": "Festive Mistletoe (White)",
+        "qty": 1,
+        "item": "Festive Mistletoe (White)",
+        "image": "[[File:Festive Mistletoe (White).png|30px|link=Festive Mistletoe (White)]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Festive Mistletoe (White)"
+    ]
+  },
+  {
+    "uses_material": [
+      "Flax",
+      "Coarse Thread",
+      "Harralander"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Flax",
+          "link": "Flax",
+          "qty": "1",
+          "item": "Flax",
+          "image": "[[File:Flax.png|30px|link=Flax]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Coarse Thread",
+          "link": "Coarse Thread",
+          "qty": "2",
+          "item": "Coarse Thread",
+          "image": "[[File:Coarse Thread.png|30px|link=Coarse Thread]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Harralander",
+          "link": "Harralander",
+          "qty": "3",
+          "item": "Harralander",
+          "image": "[[File:Harralander.png|30px|link=Harralander]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": ""
+        }
+      ],
+      "outputs": [
+        "Festive Mistletoe (Red)"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Festive Mistletoe (Red)",
+        "link": "Festive Mistletoe (Red)",
+        "qty": 1,
+        "item": "Festive Mistletoe (Red)",
+        "image": "[[File:Festive Mistletoe (Red).png|30px|link=Festive Mistletoe (Red)]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Festive Mistletoe (Red)"
+    ]
+  },
+  {
+    "uses_material": [
+      "Oak Logs"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Oak Logs",
+          "link": "Oak Logs",
+          "qty": "4",
+          "item": "Oak Logs",
+          "image": "[[File:Oak Logs.png|30px|link=Oak Logs]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "80"
+        }
+      ],
+      "outputs": [
+        "Wind Chime"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Wind Chime",
+        "link": "Wind Chime",
+        "qty": 1,
+        "item": "Wind Chime",
+        "image": "[[File:Wind Chime.png|30px|link=Wind Chime]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Wind Chime"
+    ]
+  },
+  {
+    "uses_material": [
+      "Evergreen Logs",
+      "Wool Thread",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Fletching Bench",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "10",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Wool Thread",
+          "link": "Wool Thread",
+          "qty": "4",
+          "item": "Wool Thread",
+          "image": "[[File:Wool Thread.png|30px|link=Wool Thread]]"
+        },
+        {
+          "quantity": "18",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "18",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Shortbow"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Shortbow",
+        "link": "Disgleiried Shortbow",
+        "qty": "1",
+        "item": "Disgleiried Shortbow",
+        "image": "[[File:Disgleiried Shortbow.png|30px|link=Disgleiried Shortbow]]"
+      }
+    },
+    "uses_facility": [
+      "Fletching Bench"
+    ],
+    "output": [
+      "Disgleiried Shortbow"
+    ]
+  },
+  {
+    "uses_material": [
+      "Evergreen Logs",
+      "Wool Thread",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "recipe": "A String of Sinew",
+      "facility": "Fletching Bench",
+      "materials": [
+        {
+          "quantity": "12",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "12",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Wool Thread",
+          "link": "Wool Thread",
+          "qty": "4",
+          "item": "Wool Thread",
+          "image": "[[File:Wool Thread.png|30px|link=Wool Thread]]"
+        },
+        {
+          "quantity": "18",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "18",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "40"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Longbow"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Longbow",
+        "link": "Disgleiried Longbow",
+        "qty": "1",
+        "item": "Disgleiried Longbow",
+        "image": "[[File:Disgleiried Longbow.png|30px|link=Disgleiried Longbow]]"
+      }
+    },
+    "uses_facility": [
+      "Fletching Bench"
+    ],
+    "uses_recipe": [
+      "A String of Sinew"
+    ],
+    "output": [
+      "Disgleiried Longbow"
+    ]
+  },
+  {
+    "uses_material": [
+      "Evergreen Logs",
+      "Swamp Thread",
+      "Disgleiried Crossbow Limbs",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Fletching Bench",
+      "materials": [
+        {
+          "quantity": "12",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "12",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "6",
+          "name": "Swamp Thread",
+          "link": "Swamp Thread",
+          "qty": "6",
+          "item": "Swamp Thread",
+          "image": "[[File:Swamp Thread.png|30px|link=Swamp Thread]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Disgleiried Crossbow Limbs",
+          "link": "Disgleiried Crossbow Limbs",
+          "qty": "1",
+          "item": "Disgleiried Crossbow Limbs",
+          "image": "[[File:Disgleiried Crossbow Limbs.png|30px|link=Disgleiried Crossbow Limbs]]"
+        },
+        {
+          "quantity": "12",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "12",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Crossbow"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Disgleiried Crossbow",
+        "link": "Disgleiried Crossbow",
+        "qty": 1,
+        "item": "Disgleiried Crossbow",
+        "image": "[[File:Disgleiried Crossbow.png|30px|link=Disgleiried Crossbow]]"
+      }
+    },
+    "uses_facility": [
+      "Fletching Bench"
+    ],
+    "output": [
+      "Disgleiried Crossbow"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Evergreen Logs",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Blacksmith's Bench",
+      "materials": [
+        {
+          "quantity": "12",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "12",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "6",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "6",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "18",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "18",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "10"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Greataxe"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Greataxe",
+        "link": "Disgleiried Greataxe",
+        "qty": "1",
+        "item": "Disgleiried Greataxe",
+        "image": "[[File:Disgleiried Greataxe.png|30px|link=Disgleiried Greataxe]]"
+      }
+    },
+    "uses_facility": [
+      "Blacksmith's Bench"
+    ],
+    "output": [
+      "Disgleiried Greataxe"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Hard Leather",
+      "Wool Thread",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Blacksmith's Bench",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "10",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "2",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Wool Thread",
+          "link": "Wool Thread",
+          "qty": "2",
+          "item": "Wool Thread",
+          "image": "[[File:Wool Thread.png|30px|link=Wool Thread]]"
+        },
+        {
+          "quantity": "18",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "18",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Greatsword"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Greatsword",
+        "link": "Disgleiried Greatsword",
+        "qty": "1",
+        "item": "Disgleiried Greatsword",
+        "image": "[[File:Disgleiried Greatsword.png|30px|link=Disgleiried Greatsword]]"
+      }
+    },
+    "uses_facility": [
+      "Blacksmith's Bench"
+    ],
+    "output": [
+      "Disgleiried Greatsword"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Evergreen Logs",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Blacksmith's Bench",
+      "materials": [
+        {
+          "quantity": "12",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "12",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Evergreen Logs",
+          "link": "Evergreen Logs",
+          "qty": "4",
+          "item": "Evergreen Logs",
+          "image": "[[File:Evergreen Logs.png|30px|link=Evergreen Logs]]"
+        },
+        {
+          "quantity": "18",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "18",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "4",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "10"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Warhammer"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Disgleiried Warhammer",
+        "link": "Disgleiried Warhammer",
+        "qty": "1",
+        "item": "Disgleiried Warhammer",
+        "image": "[[File:Disgleiried Warhammer.png|30px|link=Disgleiried Warhammer]]"
+      }
+    },
+    "uses_facility": [
+      "Blacksmith's Bench"
+    ],
+    "output": [
+      "Disgleiried Warhammer"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Hard Leather",
+      "Harralander",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Armour Bench",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "4",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "3",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Harralander",
+          "link": "Harralander",
+          "qty": "2",
+          "item": "Harralander",
+          "image": "[[File:Harralander.png|30px|link=Harralander]]"
+        },
+        {
+          "quantity": "12",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "12",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "1",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Stoic Sentry Helmet"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Stoic Sentry Helmet",
+        "link": "Stoic Sentry Helmet",
+        "qty": "1",
+        "item": "Stoic Sentry Helmet",
+        "image": "[[File:Stoic Sentry Helmet.png|30px|link=Stoic Sentry Helmet]]"
+      }
+    },
+    "uses_facility": [
+      "Armour Bench"
+    ],
+    "output": [
+      "Stoic Sentry Helmet"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Hard Leather",
+      "Harralander",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Armour Bench",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "10",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "5",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Harralander",
+          "link": "Harralander",
+          "qty": "4",
+          "item": "Harralander",
+          "image": "[[File:Harralander.png|30px|link=Harralander]]"
+        },
+        {
+          "quantity": "30",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "30",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "3",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Stoic Sentry Platebody"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Stoic Sentry Platebody",
+        "link": "Stoic Sentry Platebody",
+        "qty": "1",
+        "item": "Stoic Sentry Platebody",
+        "image": "[[File:Stoic Sentry Platebody.png|30px|link=Stoic Sentry Platebody]]"
+      }
+    },
+    "uses_facility": [
+      "Armour Bench"
+    ],
+    "output": [
+      "Stoic Sentry Platebody"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Hard Leather",
+      "Harralander",
+      "Harmonised Crystal",
+      "Vault Shard"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Armour Bench",
+      "materials": [
+        {
+          "quantity": "6",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "6",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "3",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "3",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Harralander",
+          "link": "Harralander",
+          "qty": "4",
+          "item": "Harralander",
+          "image": "[[File:Harralander.png|30px|link=Harralander]]"
+        },
+        {
+          "quantity": "18",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "18",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Vault Shard",
+          "link": "Vault Shard",
+          "qty": "2",
+          "item": "Vault Shard",
+          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "100"
+        }
+      ],
+      "outputs": [
+        "Stoic Sentry Platelegs"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Stoic Sentry Platelegs",
+        "link": "Stoic Sentry Platelegs",
+        "qty": "1",
+        "item": "Stoic Sentry Platelegs",
+        "image": "[[File:Stoic Sentry Platelegs.png|30px|link=Stoic Sentry Platelegs]]"
+      }
+    },
+    "uses_facility": [
+      "Armour Bench"
+    ],
+    "output": [
+      "Stoic Sentry Platelegs"
     ]
   }
 ]

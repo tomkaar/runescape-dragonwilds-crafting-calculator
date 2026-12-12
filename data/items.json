@@ -3853,18 +3853,18 @@
     "image": "Leather Shield.png",
     "variants": [
       {
-        "id": "487e59d93231",
+        "id": "4b4058b8101e",
         "name": "Leather Shield",
         "image": "Leather Shield.png",
         "variantName": null,
         "recipe": {
-          "id": "9ecb341591ad",
+          "id": "f0a9f4521354",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 6
             },
             {
@@ -3899,23 +3899,23 @@
     "image": "Tannery.png",
     "variants": [
       {
-        "id": "4f727b901939",
+        "id": "ea7b3e9fb944",
         "name": "Tannery",
         "image": "Tannery.png",
         "variantName": null,
         "recipe": {
-          "id": "c83c9bc71f1f",
+          "id": "e4e3bedab4e1",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
-              "quantity": 4
-            },
-            {
               "itemId": "ash-logs",
               "quantity": 12
+            },
+            {
+              "itemId": "bones",
+              "quantity": 4
             },
             {
               "itemId": "coarse-thread",
@@ -4604,19 +4604,19 @@
     "image": "Ferocious Infusion.png",
     "variants": [
       {
-        "id": "c5e0b272b7de",
+        "id": "94830546a967",
         "name": "Ferocious Infusion",
         "image": "Ferocious Infusion.png",
         "variantName": null,
         "recipe": {
-          "id": "fb3ec1a372e7",
+          "id": "752f65056fb0",
           "facilities": [
             "Stone Range",
             "Cooking Range"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 1
             },
             {
@@ -5564,23 +5564,23 @@
     "image": "Goblin \"Swingslash\".png",
     "variants": [
       {
-        "id": "2f0edbfc8eca",
+        "id": "50597ac8df94",
         "name": "Goblin \"Swingslash\"",
         "image": "Goblin \"Swingslash\".png",
         "variantName": null,
         "recipe": {
-          "id": "002c3b33eeab",
+          "id": "90712fcdeeab",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
-              "quantity": 10
-            },
-            {
               "itemId": "ash-logs",
               "quantity": 6
+            },
+            {
+              "itemId": "bones",
+              "quantity": 10
             },
             {
               "itemId": "leather",
@@ -6578,18 +6578,18 @@
     "image": "Reinforced Helmet.png",
     "variants": [
       {
-        "id": "52e2024f5279",
+        "id": "73007c135bce",
         "name": "Reinforced Helmet",
         "image": "Reinforced Helmet.png",
         "variantName": null,
         "recipe": {
-          "id": "dc0d9acc151d",
+          "id": "46345a878623",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 4
             },
             {
@@ -9308,18 +9308,18 @@
     "image": "Reinforced Body.png",
     "variants": [
       {
-        "id": "9d513042bfbc",
+        "id": "33f3921e86ca",
         "name": "Reinforced Body",
         "image": "Reinforced Body.png",
         "variantName": null,
         "recipe": {
-          "id": "5933eb16113a",
+          "id": "4c6b7b5aecf3",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 10
             },
             {
@@ -9354,18 +9354,18 @@
     "image": "Reinforced Legs.png",
     "variants": [
       {
-        "id": "93eec53a5cea",
+        "id": "686a643069a7",
         "name": "Reinforced Legs",
         "image": "Reinforced Legs.png",
         "variantName": null,
         "recipe": {
-          "id": "d0e31c9c9468",
+          "id": "47b5a5f3e0b0",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 8
             },
             {
@@ -10341,18 +10341,18 @@
     "image": "Weak Focused Mining Potion.png",
     "variants": [
       {
-        "id": "f2761d34a64e",
+        "id": "e95e43464bd1",
         "name": "Weak Focused Mining Potion",
         "image": "Weak Focused Mining Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "20ee86e6cb0b",
+          "id": "49ea53fc32f9",
           "facilities": [
             "Brewing Cauldron"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 1
             },
             {
@@ -21997,18 +21997,18 @@
     "image": "Garou Trophy 03.png",
     "variants": [
       {
-        "id": "a04ec4a8a9ab",
+        "id": "a71a632a02d3",
         "name": "Garou Trophy 03",
         "image": "Garou Trophy 03.png",
         "variantName": null,
         "recipe": {
-          "id": "869866a69c95",
+          "id": "74d056c780c5",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 6
             },
             {
@@ -22043,18 +22043,18 @@
     "image": "Garou Tusks 03.png",
     "variants": [
       {
-        "id": "0234ff9c5ee0",
+        "id": "b333c4158bdf",
         "name": "Garou Tusks 03",
         "image": "Garou Tusks 03.png",
         "variantName": null,
         "recipe": {
-          "id": "a7298d7095a1",
+          "id": "62eaf4ed7182",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 3
             }
           ],
@@ -22131,18 +22131,18 @@
     "image": "Garou Tusks 02.png",
     "variants": [
       {
-        "id": "6362e3009f4c",
+        "id": "8c427bcbaba3",
         "name": "Garou Tusks 02",
         "image": "Garou Tusks 02.png",
         "variantName": null,
         "recipe": {
-          "id": "b91077f6369c",
+          "id": "2b6626306f30",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 3
             }
           ],
@@ -22173,18 +22173,18 @@
     "image": "Garou Hanging Ornament 01.png",
     "variants": [
       {
-        "id": "f5866f83b272",
+        "id": "6ce36c6ec029",
         "name": "Garou Hanging Ornament 01",
         "image": "Garou Hanging Ornament 01.png",
         "variantName": null,
         "recipe": {
-          "id": "9aceeb1060ad",
+          "id": "b859b40e4db4",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 4
             },
             {
@@ -22219,18 +22219,18 @@
     "image": "Garou Trophy 02.png",
     "variants": [
       {
-        "id": "b1dbdd8e887e",
+        "id": "c9200d9898cc",
         "name": "Garou Trophy 02",
         "image": "Garou Trophy 02.png",
         "variantName": null,
         "recipe": {
-          "id": "0da670d2dc75",
+          "id": "bb98f541eee5",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 6
             },
             {
@@ -22349,18 +22349,18 @@
     "image": "Garou Trophy 04.png",
     "variants": [
       {
-        "id": "cebcef124bfd",
+        "id": "422c13399da3",
         "name": "Garou Trophy 04",
         "image": "Garou Trophy 04.png",
         "variantName": null,
         "recipe": {
-          "id": "7e4bbfa57be9",
+          "id": "8b6abf0fa829",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 6
             },
             {
@@ -22395,18 +22395,18 @@
     "image": "Garou Hanging Ornament 04.png",
     "variants": [
       {
-        "id": "e8b90e82d916",
+        "id": "d3d9e91b2963",
         "name": "Garou Hanging Ornament 04",
         "image": "Garou Hanging Ornament 04.png",
         "variantName": null,
         "recipe": {
-          "id": "1660918d2ccb",
+          "id": "a048c8986496",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 4
             },
             {
@@ -22441,18 +22441,18 @@
     "image": "Garou Tusks 01.png",
     "variants": [
       {
-        "id": "f2f7f7eb4639",
+        "id": "76e641ffb621",
         "name": "Garou Tusks 01",
         "image": "Garou Tusks 01.png",
         "variantName": null,
         "recipe": {
-          "id": "43d9bba34633",
+          "id": "b5ba5fdb02c7",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 24
             }
           ],
@@ -22483,18 +22483,18 @@
     "image": "Garou Hanging Ornament 02.png",
     "variants": [
       {
-        "id": "0a6ce18b6c0d",
+        "id": "cebd4e54e7d0",
         "name": "Garou Hanging Ornament 02",
         "image": "Garou Hanging Ornament 02.png",
         "variantName": null,
         "recipe": {
-          "id": "bee7449125e7",
+          "id": "d24cff8582b3",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 4
             },
             {
@@ -22529,18 +22529,18 @@
     "image": "Garou Trophy 01.png",
     "variants": [
       {
-        "id": "d4c71ed0726f",
+        "id": "048bcef7caf6",
         "name": "Garou Trophy 01",
         "image": "Garou Trophy 01.png",
         "variantName": null,
         "recipe": {
-          "id": "69f20cf82454",
+          "id": "c9232eb1c118",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 6
             },
             {
@@ -22575,18 +22575,18 @@
     "image": "Garou Hanging Ornament 03.png",
     "variants": [
       {
-        "id": "b3b33026da1d",
+        "id": "7f53cbde582f",
         "name": "Garou Hanging Ornament 03",
         "image": "Garou Hanging Ornament 03.png",
         "variantName": null,
         "recipe": {
-          "id": "db672c15f92e",
+          "id": "700d4ac0056d",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 4
             },
             {
@@ -28391,23 +28391,23 @@
     "image": "Grieving Moonstaff.png",
     "variants": [
       {
-        "id": "87d03b90506f",
+        "id": "64a5593dd5d5",
         "name": "Grieving Moonstaff",
         "image": "Grieving Moonstaff.png",
         "variantName": null,
         "recipe": {
-          "id": "9f991bfb09d2",
+          "id": "37b902d977ed",
           "facilities": [
             "Mystic Forge"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
-              "quantity": 2
-            },
-            {
               "itemId": "antler",
               "quantity": 6
+            },
+            {
+              "itemId": "bones",
+              "quantity": 4
             },
             {
               "itemId": "oak-logs",
@@ -30434,23 +30434,23 @@
     "image": "Stone Range.png",
     "variants": [
       {
-        "id": "3959a14f79e6",
+        "id": "f8868edea0f6",
         "name": "Stone Range",
         "image": "Stone Range.png",
         "variantName": null,
         "recipe": {
-          "id": "eb633fee432a",
+          "id": "3908d11b3638",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
-              "quantity": 3
-            },
-            {
               "itemId": "ash-logs",
               "quantity": 8
+            },
+            {
+              "itemId": "bones",
+              "quantity": 3
             },
             {
               "itemId": "stone",
@@ -32765,19 +32765,19 @@
     "image": "Plant Cure.png",
     "variants": [
       {
-        "id": "be8fc0739632",
+        "id": "a328f638acf8",
         "name": "Plant Cure",
         "image": "Plant Cure.png",
         "variantName": null,
         "recipe": {
-          "id": "ea0e7b05be61",
+          "id": "2385e085879d",
           "facilities": [
             "Stone Range",
             "Cooking Range"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 1
             },
             {
@@ -40575,18 +40575,18 @@
     "image": "Ulv's Longbow.png",
     "variants": [
       {
-        "id": "a148cf5ac7ce",
+        "id": "9cc9caeba766",
         "name": "Ulv's Longbow",
         "image": "Ulv's Longbow.png",
         "variantName": null,
         "recipe": {
-          "id": "911e164809cf",
+          "id": "59adad280336",
           "facilities": [
             "Fletching Bench"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 10
             },
             {
@@ -45426,6 +45426,78 @@
       "Mystic Forge"
     ],
     "wikiLink": "Fishing_Cape_(Trimmed)"
+  },
+  {
+    "id": "prayer-cape",
+    "name": "Prayer Cape",
+    "image": "Prayer Cape.png",
+    "variants": [
+      {
+        "id": "b54a66ffbec1",
+        "name": "Prayer Cape",
+        "image": "Prayer Cape.png",
+        "variantName": null,
+        "recipe": {
+          "id": "2dde74678a56",
+          "facilities": [
+            "Mystic Forge"
+          ],
+          "materials": [],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Mystic Forge"
+    ],
+    "wikiLink": "Prayer_Cape",
+    "weight": 0,
+    "itemType": "Basic Item"
+  },
+  {
+    "id": "prayer-cape-trimmed",
+    "name": "Prayer Cape (Trimmed)",
+    "image": "Prayer Cape (Trimmed).png",
+    "variants": [
+      {
+        "id": "42c61fa94331",
+        "name": "Prayer Cape (Trimmed)",
+        "image": "Prayer Cape (Trimmed).png",
+        "variantName": "Trimmed",
+        "recipe": {
+          "id": "10e621cf2503",
+          "facilities": [
+            "Mystic Forge"
+          ],
+          "materials": [],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Mystic Forge"
+    ],
+    "wikiLink": "Prayer_Cape_(Trimmed)"
   },
   {
     "id": "zamorak-robes",
@@ -61321,18 +61393,18 @@
     "image": "Zombie Arm.png",
     "variants": [
       {
-        "id": "247d95b911d5",
+        "id": "8a44fd9d87f4",
         "name": "Zombie Arm",
         "image": "Zombie Arm.png",
         "variantName": null,
         "recipe": {
-          "id": "3f58bb0dd057",
+          "id": "94c2af867e7b",
           "facilities": [
             "Blacksmith's Bench"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 2
             },
             {
@@ -62593,7 +62665,7 @@
     "weight": 1,
     "itemType": "Potion",
     "health": null,
-    "stackLimit": 50
+    "stackLimit": 99
   },
   {
     "id": "super-lumberjack-potion",
@@ -67474,18 +67546,18 @@
     "image": "Lougrim Memorial Shrine.png",
     "variants": [
       {
-        "id": "fc834b0164ec",
+        "id": "a5732afac96c",
         "name": "Lougrim Memorial Shrine",
         "image": "Lougrim Memorial Shrine.png",
         "variantName": null,
         "recipe": {
-          "id": "58ff112d3e54",
+          "id": "8d7e3f3d5919",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 4
             },
             {
@@ -68177,18 +68249,18 @@
     "image": "Sleeping Chinchompa.png",
     "variants": [
       {
-        "id": "a92917c3621a",
+        "id": "3519f3eb7a0c",
         "name": "Sleeping Chinchompa",
         "image": "Sleeping Chinchompa.png",
         "variantName": null,
         "recipe": {
-          "id": "56855534810f",
+          "id": "f9b0362f2754",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "bones",
               "quantity": 1
             },
             {
@@ -70209,22 +70281,22 @@
     "image": "Rotridden Cow Trophy.png",
     "variants": [
       {
-        "id": "c4e71bb77e4a",
+        "id": "06bc8fce4823",
         "name": "Rotridden Cow Trophy",
         "image": "Rotridden Cow Trophy.png",
         "variantName": null,
         "recipe": {
-          "id": "1dc0b43482b8",
+          "id": "468c36c12a6d",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "ash-plank",
               "quantity": 2
             },
             {
-              "itemId": "ash-plank",
+              "itemId": "bones",
               "quantity": 2
             },
             {
@@ -70393,22 +70465,22 @@
     "image": "Terrorbird Trophy.png",
     "variants": [
       {
-        "id": "1c7dc059471a",
+        "id": "24007c7239ab",
         "name": "Terrorbird Trophy",
         "image": "Terrorbird Trophy.png",
         "variantName": null,
         "recipe": {
-          "id": "d4f5da179ae9",
+          "id": "94604714bb23",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "ash-plank",
               "quantity": 2
             },
             {
-              "itemId": "ash-plank",
+              "itemId": "bones",
               "quantity": 2
             },
             {
@@ -70633,22 +70705,22 @@
     "image": "Zombie Cow Trophy.png",
     "variants": [
       {
-        "id": "44592aa8918a",
+        "id": "7b10e13e1ee7",
         "name": "Zombie Cow Trophy",
         "image": "Zombie Cow Trophy.png",
         "variantName": null,
         "recipe": {
-          "id": "6b9d95fe249a",
+          "id": "e92642e1beed",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "animal-bone",
+              "itemId": "ash-plank",
               "quantity": 2
             },
             {
-              "itemId": "ash-plank",
+              "itemId": "bones",
               "quantity": 2
             },
             {
@@ -71722,7 +71794,7 @@
     ],
     "wikiLink": "KGP_Hat",
     "weight": 4,
-    "itemType": "Melee Armour"
+    "itemType": "Basic Item"
   },
   {
     "id": "penguin-cape",
@@ -72535,18 +72607,18 @@
     "image": "Elven Wall-Mounted Torch 2.png",
     "variants": [
       {
-        "id": "65f2ebbe2ce1",
+        "id": "f5e9a5877502",
         "name": "Elven Wall-Mounted Torch 2",
         "image": "Elven Wall-Mounted Torch 2.png",
         "variantName": null,
         "recipe": {
-          "id": "3e2ae58c817b",
+          "id": "7df4eab7ba53",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "evergeen-logs",
+              "itemId": "evergreen-logs",
               "quantity": 1
             },
             {
@@ -72562,7 +72634,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -72608,7 +72680,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -72650,7 +72722,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 26
             }
           ]
         },
@@ -73954,6 +74026,1023 @@
     "wikiLink": "Disgleiried_Staff",
     "weight": 15,
     "itemType": "Magic Weapon"
+  },
+  {
+    "id": "disgleiried-wand",
+    "name": "Disgleiried Wand",
+    "image": "Disgleiried Wand.png",
+    "variants": [
+      {
+        "id": "981e7100a0ed",
+        "name": "Disgleiried Wand",
+        "image": "Disgleiried Wand.png",
+        "variantName": null,
+        "recipe": {
+          "id": "9223db087e6e",
+          "facilities": [
+            "Mystic Forge"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 10
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 24
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            },
+            {
+              "itemId": "wild-anima",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Mystic Forge"
+    ],
+    "wikiLink": "Disgleiried_Wand",
+    "weight": 15,
+    "itemType": "Magic Weapon"
+  },
+  {
+    "id": "disgleiried-dagger",
+    "name": "Disgleiried Dagger",
+    "image": "Disgleiried Dagger.png",
+    "variants": [
+      {
+        "id": "b313a6761d32",
+        "name": "Disgleiried Dagger",
+        "image": "Disgleiried Dagger.png",
+        "variantName": null,
+        "recipe": {
+          "id": "239e18baab52",
+          "facilities": [
+            "Blacksmith's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 2
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 12
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 6
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            },
+            {
+              "itemId": "wool-thread",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Blacksmith's Bench"
+    ],
+    "wikiLink": "Disgleiried_Dagger",
+    "weight": 5,
+    "itemType": "Melee Weapon"
+  },
+  {
+    "id": "disgleiried-mace",
+    "name": "Disgleiried Mace",
+    "image": "Disgleiried Mace.png",
+    "variants": [
+      {
+        "id": "9a2ec03a36dd",
+        "name": "Disgleiried Mace",
+        "image": "Disgleiried Mace.png",
+        "variantName": null,
+        "recipe": {
+          "id": "64dfad4ff83d",
+          "facilities": [
+            "Blacksmith's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 8
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 12
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 8
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": [
+          "Remnants of a Shattered Skull"
+        ]
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Blacksmith's Bench"
+    ],
+    "wikiLink": "Disgleiried_Mace",
+    "weight": 15,
+    "itemType": "Melee Weapon"
+  },
+  {
+    "id": "disgleiried-sword",
+    "name": "Disgleiried Sword",
+    "image": "Disgleiried Sword.png",
+    "variants": [
+      {
+        "id": "9f42a40f2409",
+        "name": "Disgleiried Sword",
+        "image": "Disgleiried Sword.png",
+        "variantName": null,
+        "recipe": {
+          "id": "bf1664d31046",
+          "facilities": [
+            "Crafting Table"
+          ],
+          "materials": [
+            {
+              "itemId": "hard-leather",
+              "quantity": 5
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 12
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 10
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": [
+          "An Educational Blade"
+        ]
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Crafting Table"
+    ],
+    "wikiLink": "Disgleiried_Sword",
+    "weight": 10,
+    "itemType": "Melee Weapon",
+    "stackLimit": 1
+  },
+  {
+    "id": "disgleiried-scimitar",
+    "name": "Disgleiried Scimitar",
+    "image": "Disgleiried Scimitar.png",
+    "variants": [
+      {
+        "id": "15896f9498b4",
+        "name": "Disgleiried Scimitar",
+        "image": "Disgleiried Scimitar.png",
+        "variantName": null,
+        "recipe": {
+          "id": "b46f56053252",
+          "facilities": [
+            "Blacksmith's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 12
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 4
+            },
+            {
+              "itemId": "padded-cloth",
+              "quantity": 2
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": [
+          "Serrated Claw"
+        ]
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Blacksmith's Bench"
+    ],
+    "wikiLink": "Disgleiried_Scimitar",
+    "weight": 15,
+    "itemType": "Melee Weapon"
+  },
+  {
+    "id": "christmas-cracker",
+    "name": "Christmas Cracker",
+    "image": "Christmas Cracker.png",
+    "variants": [
+      {
+        "id": "092922e77347",
+        "name": "Christmas Cracker",
+        "image": "Christmas Cracker.png",
+        "variantName": null,
+        "recipe": {
+          "id": "2943a1c29814",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "clay-decoration",
+              "quantity": 1
+            },
+            {
+              "itemId": "flax",
+              "quantity": 2
+            },
+            {
+              "itemId": "shocking-plant-bulb",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Christmas_Cracker"
+  },
+  {
+    "id": "wintumber-wreath",
+    "name": "Wintumber Wreath",
+    "image": "Wintumber Wreath.png",
+    "variants": [
+      {
+        "id": "e9ffd99f9d5c",
+        "name": "Wintumber Wreath",
+        "image": "Wintumber Wreath.png",
+        "variantName": null,
+        "recipe": {
+          "id": "5a2f6ca98dcd",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "ash-logs",
+              "quantity": 1
+            },
+            {
+              "itemId": "flax",
+              "quantity": 3
+            },
+            {
+              "itemId": "redberries",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Wintumber_Wreath"
+  },
+  {
+    "id": "festive-mistletoe-white",
+    "name": "Festive Mistletoe (White)",
+    "image": "Festive Mistletoe (White).png",
+    "variants": [
+      {
+        "id": "b6c1e1f24053",
+        "name": "Festive Mistletoe (White)",
+        "image": "Festive Mistletoe (White).png",
+        "variantName": "White",
+        "recipe": {
+          "id": "f8f3536125c3",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "flax",
+              "quantity": 1
+            },
+            {
+              "itemId": "harralander",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Festive_Mistletoe_(White)"
+  },
+  {
+    "id": "festive-mistletoe-red",
+    "name": "Festive Mistletoe (Red)",
+    "image": "Festive Mistletoe (Red).png",
+    "variants": [
+      {
+        "id": "651bd084f050",
+        "name": "Festive Mistletoe (Red)",
+        "image": "Festive Mistletoe (Red).png",
+        "variantName": "Red",
+        "recipe": {
+          "id": "6da112a9a3a2",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "coarse-thread",
+              "quantity": 2
+            },
+            {
+              "itemId": "flax",
+              "quantity": 1
+            },
+            {
+              "itemId": "harralander",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 0
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Festive_Mistletoe_(Red)"
+  },
+  {
+    "id": "wind-chime",
+    "name": "Wind Chime",
+    "image": "Wind Chime.png",
+    "variants": [
+      {
+        "id": "b2eb2ea744de",
+        "name": "Wind Chime",
+        "image": "Wind Chime.png",
+        "variantName": null,
+        "recipe": {
+          "id": "2e88cf0dc8af",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "oak-logs",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 80
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Wind_Chime"
+  },
+  {
+    "id": "disgleiried-shortbow",
+    "name": "Disgleiried Shortbow",
+    "image": "Disgleiried Shortbow.png",
+    "variants": [
+      {
+        "id": "7071a3db105c",
+        "name": "Disgleiried Shortbow",
+        "image": "Disgleiried Shortbow.png",
+        "variantName": null,
+        "recipe": {
+          "id": "c60719aafe1b",
+          "facilities": [
+            "Fletching Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 10
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 18
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            },
+            {
+              "itemId": "wool-thread",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Fletching Bench"
+    ],
+    "wikiLink": "Disgleiried_Shortbow",
+    "weight": 10,
+    "itemType": "Ranged Weapon"
+  },
+  {
+    "id": "disgleiried-longbow",
+    "name": "Disgleiried Longbow",
+    "image": "Disgleiried Longbow.png",
+    "variants": [
+      {
+        "id": "a8f5ffbefc00",
+        "name": "Disgleiried Longbow",
+        "image": "Disgleiried Longbow.png",
+        "variantName": null,
+        "recipe": {
+          "id": "dcf455159700",
+          "facilities": [
+            "Fletching Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 12
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 18
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            },
+            {
+              "itemId": "wool-thread",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 40
+            }
+          ]
+        },
+        "usesRecipe": [
+          "A String of Sinew"
+        ]
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Fletching Bench"
+    ],
+    "wikiLink": "Disgleiried_Longbow",
+    "weight": 15,
+    "itemType": "Ranged Weapon"
+  },
+  {
+    "id": "disgleiried-crossbow",
+    "name": "Disgleiried Crossbow",
+    "image": "Disgleiried Crossbow.png",
+    "variants": [
+      {
+        "id": "6ee053e4bb45",
+        "name": "Disgleiried Crossbow",
+        "image": "Disgleiried Crossbow.png",
+        "variantName": null,
+        "recipe": {
+          "id": "b744ee66c7a0",
+          "facilities": [
+            "Fletching Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "disgleiried-crossbow-limbs",
+              "quantity": 1
+            },
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 12
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 12
+            },
+            {
+              "itemId": "swamp-thread",
+              "quantity": 6
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Fletching Bench"
+    ],
+    "wikiLink": "Disgleiried_Crossbow",
+    "weight": 10,
+    "itemType": "Ranged Weapon"
+  },
+  {
+    "id": "disgleiried-greataxe",
+    "name": "Disgleiried Greataxe",
+    "image": "Disgleiried Greataxe.png",
+    "variants": [
+      {
+        "id": "dfcc3d41a9c0",
+        "name": "Disgleiried Greataxe",
+        "image": "Disgleiried Greataxe.png",
+        "variantName": null,
+        "recipe": {
+          "id": "2e0e6456e8ce",
+          "facilities": [
+            "Blacksmith's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 6
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 18
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 12
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 10
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Blacksmith's Bench"
+    ],
+    "wikiLink": "Disgleiried_Greataxe",
+    "weight": 25,
+    "itemType": "Melee Weapon"
+  },
+  {
+    "id": "disgleiried-greatsword",
+    "name": "Disgleiried Greatsword",
+    "image": "Disgleiried Greatsword.png",
+    "variants": [
+      {
+        "id": "253a1b9e3d44",
+        "name": "Disgleiried Greatsword",
+        "image": "Disgleiried Greatsword.png",
+        "variantName": null,
+        "recipe": {
+          "id": "ac8320c9a40e",
+          "facilities": [
+            "Blacksmith's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "hard-leather",
+              "quantity": 2
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 18
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 10
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            },
+            {
+              "itemId": "wool-thread",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Blacksmith's Bench"
+    ],
+    "wikiLink": "Disgleiried_Greatsword",
+    "weight": 25,
+    "itemType": "Melee Weapon"
+  },
+  {
+    "id": "disgleiried-warhammer",
+    "name": "Disgleiried Warhammer",
+    "image": "Disgleiried Warhammer.png",
+    "variants": [
+      {
+        "id": "67d0ff7c423e",
+        "name": "Disgleiried Warhammer",
+        "image": "Disgleiried Warhammer.png",
+        "variantName": null,
+        "recipe": {
+          "id": "f1aeee9c7c5a",
+          "facilities": [
+            "Blacksmith's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "evergreen-logs",
+              "quantity": 4
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 18
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 12
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 10
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Blacksmith's Bench"
+    ],
+    "wikiLink": "Disgleiried_Warhammer",
+    "weight": 25,
+    "itemType": "Melee Weapon"
+  },
+  {
+    "id": "stoic-sentry-helmet",
+    "name": "Stoic Sentry Helmet",
+    "image": "Stoic Sentry Helmet.png",
+    "variants": [
+      {
+        "id": "375731d73329",
+        "name": "Stoic Sentry Helmet",
+        "image": "Stoic Sentry Helmet.png",
+        "variantName": null,
+        "recipe": {
+          "id": "265825cb4953",
+          "facilities": [
+            "Armour Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "hard-leather",
+              "quantity": 3
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 12
+            },
+            {
+              "itemId": "harralander",
+              "quantity": 2
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 4
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Armour Bench"
+    ],
+    "wikiLink": "Stoic_Sentry_Helmet",
+    "weight": 8,
+    "itemType": "Melee Armour"
+  },
+  {
+    "id": "stoic-sentry-platebody",
+    "name": "Stoic Sentry Platebody",
+    "image": "Stoic Sentry Platebody.png",
+    "variants": [
+      {
+        "id": "15f67380a89a",
+        "name": "Stoic Sentry Platebody",
+        "image": "Stoic Sentry Platebody.png",
+        "variantName": null,
+        "recipe": {
+          "id": "0ca03d057ecc",
+          "facilities": [
+            "Armour Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "hard-leather",
+              "quantity": 5
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 30
+            },
+            {
+              "itemId": "harralander",
+              "quantity": 4
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 10
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 3
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Armour Bench"
+    ],
+    "wikiLink": "Stoic_Sentry_Platebody",
+    "weight": 16,
+    "itemType": "Melee Armour"
+  },
+  {
+    "id": "stoic-sentry-platelegs",
+    "name": "Stoic Sentry Platelegs",
+    "image": "Stoic Sentry Platelegs.png",
+    "variants": [
+      {
+        "id": "914f6b667234",
+        "name": "Stoic Sentry Platelegs",
+        "image": "Stoic Sentry Platelegs.png",
+        "variantName": null,
+        "recipe": {
+          "id": "dacd81de14da",
+          "facilities": [
+            "Armour Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "hard-leather",
+              "quantity": 3
+            },
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 18
+            },
+            {
+              "itemId": "harralander",
+              "quantity": 4
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 6
+            },
+            {
+              "itemId": "vault-shard",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 100
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Armour Bench"
+    ],
+    "wikiLink": "Stoic_Sentry_Platelegs",
+    "weight": 12,
+    "itemType": "Melee Armour"
   },
   {
     "id": "goblin-pack",
@@ -90927,6 +92016,27 @@
     "facilities": [],
     "wikiLink": "Ensouled_Zogre_Bone",
     "weight": 2,
+    "itemType": "Basic Material",
+    "stackLimit": 99
+  },
+  {
+    "id": "ranaar-weed",
+    "name": "Ranaar weed",
+    "image": "Ranaar weed.png",
+    "variants": [
+      {
+        "id": "ranaar-weed",
+        "name": "Ranaar weed",
+        "image": "Ranaar weed.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ranaar_weed",
+    "weight": 0.1,
     "itemType": "Basic Material",
     "stackLimit": 99
   }
