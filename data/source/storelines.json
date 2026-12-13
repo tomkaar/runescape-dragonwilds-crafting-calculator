@@ -684,6 +684,30 @@
     }
   },
   {
+    "page_name_sub": "Postie Pete",
+    "sold_item_json": "{\"Mode\":\"sell\",\"Sold by\":\"Postie Pete\",\"Currency\":\"Infernal Fragment\",\"Cost\":50}",
+    "sold_item": "PLAN: Dowdun Postbox",
+    "page_name": "Postie Pete",
+    "json": {
+      "Mode": "sell",
+      "Sold by": "Postie Pete",
+      "Currency": "Infernal Fragment",
+      "Cost": 50
+    }
+  },
+  {
+    "page_name_sub": "Postie Pete",
+    "sold_item_json": "{\"Mode\":\"sell\",\"Sold by\":\"Postie Pete\",\"Currency\":\"Garou Chit\",\"Cost\":50}",
+    "sold_item": "PLAN: Umbral Postbox",
+    "page_name": "Postie Pete",
+    "json": {
+      "Mode": "sell",
+      "Sold by": "Postie Pete",
+      "Currency": "Garou Chit",
+      "Cost": 50
+    }
+  },
+  {
     "page_name_sub": "Iasadair - The Merchant",
     "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Iasadair - The Merchant\",\"Currency\":\"Garou Chit\",\"Cost\":2}",
     "sold_item": "Small Bones",

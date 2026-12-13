@@ -699,6 +699,7 @@
       "compostable": "[[Compost Bin]]",
       "description": "A sturdy bone from a sizable creature.",
       "weight": "1.0",
+      "bonestopeaches": true,
       "image": "[[File:Bones.png|32px]]",
       "name": "Bones",
       "item_type": "Basic Material",
@@ -876,8 +877,8 @@
     "item_name": "Wild Pie",
     "json": {
       "description": "A triumph of man over nature.",
-      "duration": "600s",
       "weight": "0.7",
+      "duration": "600s",
       "health": "90",
       "image": "[[File:Wild Pie.png|32px]]",
       "name": "Wild Pie",
@@ -897,8 +898,8 @@
     "item_name": "Meat Pizza",
     "json": {
       "description": "A pizza with bits of meat on it.",
-      "duration": "600s",
       "weight": "0.7",
+      "duration": "600s",
       "health": "90",
       "image": "[[File:Meat Pizza.png|32px]]",
       "name": "Meat Pizza",
@@ -974,8 +975,8 @@
     "item_name": "Grilled Mushrooms",
     "json": {
       "description": "A rich and earthy treat.",
-      "duration": "150 seconds",
       "weight": "0.4",
+      "duration": "150 seconds",
       "health": "20",
       "image": "[[File:Grilled Mushrooms.png|32px]]",
       "name": "Grilled Mushrooms",
@@ -3731,8 +3732,8 @@
     "item_name": "Flank Steak",
     "json": {
       "description": "A thick and juicy steak.",
-      "duration": "150 seconds",
       "weight": "1.0",
+      "duration": "150 seconds",
       "health": "30",
       "image": "[[File:Flank Steak.png|32px]]",
       "name": "Flank Steak",
@@ -3822,8 +3823,8 @@
     "item_name": "Fried Onions",
     "json": {
       "description": "A pungent meal that brings a tear to your eye.",
-      "duration": "150 seconds",
       "weight": "0.4",
+      "duration": "150 seconds",
       "health": "20",
       "image": "[[File:Fried Onions.png|32px]]",
       "name": "Fried Onions",
@@ -3939,8 +3940,8 @@
     "item_name": "Mushroom Kebab",
     "json": {
       "description": "A meaty kebab with mushrooms.",
-      "duration": "600s",
       "weight": "0.7",
+      "duration": "600s",
       "health": "120",
       "image": "[[File:Mushroom Kebab.png|32px]]",
       "name": "Mushroom Kebab",
@@ -3960,8 +3961,8 @@
     "item_name": "Mixed Grill",
     "json": {
       "description": "Why eat just one animal? A carnivore's favourite.",
-      "duration": "300 seconds",
       "weight": "2.0",
+      "duration": "300 seconds",
       "health": "70",
       "image": "[[File:Mixed Grill.png|32px]]",
       "name": "Mixed Grill",
@@ -7117,8 +7118,8 @@
     "item_name": "Squeaking Sausage",
     "json": {
       "description": "Tail not included.",
-      "duration": "300 seconds",
       "weight": "2.0",
+      "duration": "300 seconds",
       "health": "80",
       "image": "[[File:Squeaking Sausage.png|32px]]",
       "name": "Squeaking Sausage",
@@ -7238,8 +7239,8 @@
     "item_name": "Roast Dinner",
     "json": {
       "description": "It's not even Sunday.",
-      "duration": "300 seconds",
       "weight": "2.0",
+      "duration": "300 seconds",
       "health": "80",
       "image": "[[File:Roast Dinner.png|32px]]",
       "name": "Roast Dinner",
@@ -7279,8 +7280,8 @@
     "item_name": "Sweet Veg Ball",
     "json": {
       "description": "A marvelous amalgamation of sweet and savoury.",
-      "duration": "300 seconds",
       "weight": "0.5",
+      "duration": "300 seconds",
       "health": "70",
       "image": "[[File:Sweet Veg Ball.png|32px]]",
       "name": "Sweet Veg Ball",
@@ -7300,8 +7301,8 @@
     "item_name": "Pungent Omelette",
     "json": {
       "description": "Tastes much better than it's<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"The preceding quoted material has been reproduced verbatim from the quoted original and is not a transcription error.\">sic</span>&#93;</sup> name suggests.",
-      "duration": "300 seconds",
       "weight": "2.0",
+      "duration": "300 seconds",
       "health": "70",
       "image": "[[File:Pungent Omelette.png|32px]]",
       "name": "Pungent Omelette",
@@ -7321,8 +7322,8 @@
     "item_name": "Cheeky Fryup",
     "json": {
       "description": "A surefire hangover cure.",
-      "duration": "300 seconds",
       "weight": "2.0",
+      "duration": "300 seconds",
       "health": "70",
       "image": "[[File:Cheeky Fryup.png|32px]]",
       "name": "Cheeky Fryup",
@@ -9647,8 +9648,8 @@
     "item_name": "Cauterised Undead Steak",
     "json": {
       "description": "A technically edible steak. Morally? That's another question<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
-      "duration": "150 seconds",
       "weight": "1.0",
+      "duration": "150 seconds",
       "health": "2",
       "image": "[[File:Cauterised Undead Steak.png|32px]]",
       "name": "Cauterised Undead Steak",
@@ -9885,8 +9886,8 @@
     "json": {
       "compostable": "[[Super Compost Bin]]",
       "description": "A tough but tasty treat.",
-      "duration": "150 seconds",
       "weight": "1.0",
+      "duration": "150 seconds",
       "health": "20",
       "image": "[[File:Roast Pumpkin.png|32px]]",
       "name": "Roast Pumpkin",
@@ -10398,8 +10399,8 @@
     "item_name": "Dubious Meat Pie",
     "json": {
       "description": "Pastry makes everything better.",
-      "duration": "300s",
       "weight": "2.0",
+      "duration": "300s",
       "health": "50",
       "image": "[[File:Dubious Meat Pie.png|32px]]",
       "name": "Dubious Meat Pie",
@@ -10783,8 +10784,8 @@
     "item_name": "Pumpkin Soup",
     "json": {
       "description": "Sweet, yet savory.",
-      "duration": "300 seconds",
       "weight": "2.0",
+      "duration": "300 seconds",
       "health": "70",
       "image": "[[File:Pumpkin Soup.png|32px]]",
       "name": "Pumpkin Soup",
@@ -11547,6 +11548,24 @@
     },
     "item_weight": 0,
     "page_name_sub": "Spectral Silver Thread"
+  },
+  {
+    "page_name": "Fellhollow Letter",
+    "item_stacklimit": 0,
+    "item_description": "varies",
+    "item_type": "Basic Item",
+    "item_name": "Fellhollow Letter",
+    "json": {
+      "description": "varies",
+      "weight": "0.0",
+      "image": "[[File:Fellhollow Letter.png|32px]]",
+      "name": "Fellhollow Letter",
+      "item_type": "Basic Item",
+      "stacklimit": "",
+      "image_raw": "Fellhollow Letter.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Fellhollow Letter"
   },
   {
     "page_name": "Mithril Sword",
@@ -12710,8 +12729,8 @@
     "item_name": "Meat Sandwich",
     "json": {
       "description": "A carnivore's favourite, made with flank steak and rat roast.",
-      "duration": "600 seconds",
       "weight": "2.0",
+      "duration": "600 seconds",
       "health": "80",
       "image": "[[File:Meat Sandwich.png|32px]]",
       "name": "Meat Sandwich",
@@ -12731,8 +12750,8 @@
     "item_name": "Forager's Sandwich",
     "json": {
       "description": "A hunger-reducing snack made with fried cabbages and grilled mushrooms.",
-      "duration": "600 seconds",
       "weight": "2.0",
+      "duration": "600 seconds",
       "health": "70",
       "image": "[[File:Forager's Sandwich.png|32px]]",
       "name": "Forager's Sandwich",
@@ -12768,8 +12787,8 @@
     "item_name": "Steak Sandwich",
     "json": {
       "description": "A delectable treat made with flank steak, fried onions and grilled mushrooms.",
-      "duration": "600 seconds",
       "weight": "2.0",
+      "duration": "600 seconds",
       "health": "90",
       "image": "[[File:Steak Sandwich.png|32px]]",
       "name": "Steak Sandwich",
@@ -12821,8 +12840,8 @@
     "item_name": "Meat Twist Sandwich",
     "json": {
       "description": "Meat, meat and more meat. A sandwich with flank steak, rat roast and dried redberries.",
-      "duration": "600 seconds",
       "weight": "2.0",
+      "duration": "600 seconds",
       "health": "90",
       "image": "[[File:Meat Twist Sandwich.png|32px]]",
       "name": "Meat Twist Sandwich",
@@ -12842,8 +12861,8 @@
     "item_name": "Glazed Pumpkin Sandwich",
     "json": {
       "description": "A warming dish made with roast pumpkin, maple syrup and dried redberry.",
-      "duration": "600 seconds",
       "weight": "2.0",
+      "duration": "600 seconds",
       "health": "80",
       "image": "[[File:Glazed Pumpkin Sandwich.png|32px]]",
       "name": "Glazed Pumpkin Sandwich",
@@ -12863,8 +12882,8 @@
     "item_name": "Maple Toastie",
     "json": {
       "description": "A sweet lunch made with maple syrup and dried redberry.",
-      "duration": "600 seconds",
       "weight": "2.0",
+      "duration": "600 seconds",
       "health": "70",
       "image": "[[File:Maple Toastie.png|32px]]",
       "name": "Maple Toastie",
@@ -16099,8 +16118,8 @@
     "item_name": "Victoria Sponge Cake",
     "json": {
       "description": "A delicious sponge cake, thankfully without the goblin version of frosting.",
-      "duration": "300 seconds",
       "weight": "0.4",
+      "duration": "300 seconds",
       "health": "50",
       "image": "[[File:Victoria Sponge Cake.png|32px]]",
       "name": "Victoria Sponge Cake",
@@ -16390,8 +16409,8 @@
     "item_name": "Shrimp Omelette",
     "json": {
       "description": "Made by combining fried egg and sauté shrimp. Grants the Sea Legs perk.",
-      "duration": "600 seconds",
       "weight": "0.7",
+      "duration": "600 seconds",
       "health": "50",
       "image": "[[File:Shrimp Omelette.png|32px]]",
       "name": "Shrimp Omelette",
@@ -16411,8 +16430,8 @@
     "item_name": "Sauteed Sardines",
     "json": {
       "description": "Made by combining fried sardine and dried redberry. Grants the Sea Life perk.",
-      "duration": "600 seconds",
       "weight": "0.7",
+      "duration": "600 seconds",
       "health": "70",
       "image": "[[File:Sauteed Sardines.png|32px]]",
       "name": "Sauteed Sardines",
@@ -16432,8 +16451,8 @@
     "item_name": "Herb Baked Trout",
     "json": {
       "description": "Made by combining grilled trout and a baked potato. Grants the Sea Life perk.<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Herb Baked Trout does not currently provide the Perk Sea Life.\">sic</span>&#93;</sup>",
-      "duration": "600 seconds",
       "weight": "0.7",
+      "duration": "600 seconds",
       "health": "100",
       "image": "[[File:Herb Baked Trout.png|32px]]",
       "name": "Herb Baked Trout",
@@ -16453,8 +16472,8 @@
     "item_name": "Eggs Royale",
     "json": {
       "description": "Made by combining fried egg and fried salmon. Grants the Sea Life perk.",
-      "duration": "900 seconds",
       "weight": "0.7",
+      "duration": "900 seconds",
       "health": "120",
       "image": "[[File:Eggs Royale.png|32px]]",
       "name": "Eggs Royale",
@@ -16474,8 +16493,8 @@
     "item_name": "Undead Delight",
     "json": {
       "description": "Made by combining fried grilled undead bass and grilled tomato. Grants the Sea Life perk.",
-      "duration": "1,200 seconds",
       "weight": "0.7",
+      "duration": "1,200 seconds",
       "health": "180",
       "image": "[[File:Undead Delight.png|32px]]",
       "name": "Undead Delight",
@@ -16495,8 +16514,8 @@
     "item_name": "Berry Drizzle Pan-Seared",
     "json": {
       "description": "Made by combining smoked herring, seared anchovies and dried dwellberry.",
-      "duration": "900 seconds",
       "weight": "0.7",
+      "duration": "900 seconds",
       "health": "160",
       "image": "[[File:Berry Drizzle Pan-Seared.png|32px]]",
       "name": "Berry Drizzle Pan-Seared",
@@ -16516,8 +16535,8 @@
     "item_name": "Fish Fry",
     "json": {
       "description": "Made by combining roasted lobster, braised undead eel and fried cabbage.",
-      "duration": "1,200 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 1,200 seconds, Fish Fry does not currently provide a Perk.\">sic</span>&#93;</sup>",
       "weight": "0.7",
+      "duration": "1,200 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 1,200 seconds, Fish Fry does not currently provide a Perk.\">sic</span>&#93;</sup>",
       "health": "180",
       "image": "[[File:Fish Fry.png|32px]]",
       "name": "Fish Fry",
@@ -16537,8 +16556,8 @@
     "item_name": "Stir-Fry",
     "json": {
       "description": "Made by combining dried giant krill, dried redberry<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"The description refers to redberries which can also be found by the other two ingredients but the recipe calls for dwellberries.\">sic</span>&#93;</sup> and smoked infernal eel.",
-      "duration": "600 seconds",
       "weight": "0.7",
+      "duration": "600 seconds",
       "health": "150",
       "image": "[[File:Stir-Fry.png|32px]]",
       "name": "Stir-Fry",
@@ -16558,8 +16577,8 @@
     "item_name": "Stuffed Catfish",
     "json": {
       "description": "Made by combining dried giant krill, fried cabbage and a braised catfish.",
-      "duration": "600 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite still listing a duration of 600 seconds, Stuffed Catfish no longer provides the Perks Sea Legs or Sea Life.\">sic</span>&#93;</sup>",
       "weight": "0.7",
+      "duration": "600 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite still listing a duration of 600 seconds, Stuffed Catfish no longer provides the Perks Sea Legs or Sea Life.\">sic</span>&#93;</sup>",
       "health": "200",
       "image": "[[File:Stuffed Catfish.png|32px]]",
       "name": "Stuffed Catfish",
@@ -16756,8 +16775,8 @@
     "item_name": "Grilled Trout",
     "json": {
       "description": "Stave off hunger with this tasty bite. Grants the Sea Life perk.<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Grilled Trout does not currently provide the Perk Sea Life.\">sic</span>&#93;</sup>",
-      "duration": "180 seconds",
       "weight": "0.7",
+      "duration": "180 seconds",
       "health": "40",
       "image": "[[File:Grilled Trout.png|32px]]",
       "name": "Grilled Trout",
@@ -16777,8 +16796,8 @@
     "item_name": "Fried Sardine",
     "json": {
       "description": "Delicious little fishies. Grants the Warding Fish perk.<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"The Perk Warding Fish was replaced by the Perk Sea Life.\">sic</span>&#93;</sup>",
-      "duration": "180 seconds",
       "weight": "0.5",
+      "duration": "180 seconds",
       "health": "30",
       "image": "[[File:Fried Sardine.png|32px]]",
       "name": "Fried Sardine",
@@ -16798,8 +16817,8 @@
     "item_name": "Sauteed Shrimp",
     "json": {
       "description": "A simple meal but one that will hold back the hunger.",
-      "duration": "180 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 180 seconds, Sauteed Shrimp does not currently provide the expected Perk Sea Legs.\">sic</span>&#93;</sup>",
       "weight": "0.5",
+      "duration": "180 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 180 seconds, Sauteed Shrimp does not currently provide the expected Perk Sea Legs.\">sic</span>&#93;</sup>",
       "health": "20",
       "image": "[[File:Sauteed Shrimp.png|32px]]",
       "name": "Sauteed Shrimp",
@@ -16851,8 +16870,8 @@
     "item_name": "Smoked Herring",
     "json": {
       "description": "Nothing beats hunger like a herring. Grants the Warding Fish perk.<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"The Perk Warding Fish has been removed from the game.\">sic</span>&#93;</sup>",
-      "duration": "300 seconds",
       "weight": "0.7",
+      "duration": "300 seconds",
       "health": "50",
       "image": "[[File:Smoked Herring.png|32px]]",
       "name": "Smoked Herring",
@@ -16872,8 +16891,8 @@
     "item_name": "Seared Anchovies",
     "json": {
       "description": "Hold hunger back until lunch.",
-      "duration": "300 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 300 seconds, Seared Anchovies do not currently provide the expected Perk Sea Legs.\">sic</span>&#93;</sup>",
       "weight": "0.5",
+      "duration": "300 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 300 seconds, Seared Anchovies do not currently provide the expected Perk Sea Legs.\">sic</span>&#93;</sup>",
       "health": "30",
       "image": "[[File:Seared Anchovies.png|32px]]",
       "name": "Seared Anchovies",
@@ -16893,8 +16912,8 @@
     "item_name": "Fried Salmon",
     "json": {
       "description": "For when you feel like a hungry bear. Grants the Sea Life perk.",
-      "duration": "300 seconds",
       "weight": "0.7",
+      "duration": "300 seconds",
       "health": "70",
       "image": "[[File:Fried Salmon.png|32px]]",
       "name": "Fried Salmon",
@@ -16914,8 +16933,8 @@
     "item_name": "Roasted Lobster",
     "json": {
       "description": "Does wonders for your hunger bar. Grants the Sea Legs perk.",
-      "duration": "120 seconds",
       "weight": "0.7",
+      "duration": "120 seconds",
       "health": "50",
       "image": "[[File:Roasted Lobster.png|32px]]",
       "name": "Roasted Lobster",
@@ -16935,8 +16954,8 @@
     "item_name": "Braised Undead Eel",
     "json": {
       "description": "Makes you queasy but does wonders for hunger. Grants the Warding Fish perk.<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Warding Fish was removed from the game.\">sic</span>&#93;</sup>",
-      "duration": "600 seconds",
       "weight": "1.0",
+      "duration": "600 seconds",
       "health": "60",
       "image": "[[File:Braised Undead Eel.png|32px]]",
       "name": "Braised Undead Eel",
@@ -16956,8 +16975,8 @@
     "item_name": "Grilled Undead Bass",
     "json": {
       "description": "Undead and makes you unhungry. Grants the Sea Life perk.",
-      "duration": "600 seconds",
       "weight": "1.0",
+      "duration": "600 seconds",
       "health": "80",
       "image": "[[File:Grilled Undead Bass.png|32px]]",
       "name": "Grilled Undead Bass",
@@ -16977,8 +16996,8 @@
     "item_name": "Dried Giant Krill",
     "json": {
       "description": "Krills hunger with one bite. Grants the Sea Legs perk.",
-      "duration": "300 seconds",
       "weight": "0.7",
+      "duration": "300 seconds",
       "health": "50",
       "image": "[[File:Dried Giant Krill.png|32px]]",
       "name": "Dried Giant Krill",
@@ -16998,8 +17017,8 @@
     "item_name": "Smoked Infernal Eel",
     "json": {
       "description": "An unusual meal, but a good one. Grants the Warding Fish perk.<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Warding Fish was removed from the game.\">sic</span>&#93;</sup>",
-      "duration": "900 seconds",
       "weight": "1.0",
+      "duration": "900 seconds",
       "health": "100",
       "image": "[[File:Smoked Infernal Eel.png|32px]]",
       "name": "Smoked Infernal Eel",
@@ -17019,8 +17038,8 @@
     "item_name": "Braised Catfish",
     "json": {
       "description": "If your feline hungry, eat a catfish. Grants the Sea Life perk.<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Braised Catfish does not currently provide the Perk Sea Life.\">sic</span>&#93;</sup>",
-      "duration": "900 seconds",
       "weight": "2.0",
+      "duration": "900 seconds",
       "health": "120",
       "image": "[[File:Braised Catfish.png|32px]]",
       "name": "Braised Catfish",
@@ -18576,8 +18595,8 @@
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "Tastier than the Piscatoris monkfish, in our humble opinion.",
-      "duration": "300 seconds",
       "weight": "1.0",
+      "duration": "300 seconds",
       "health": "60",
       "image": "[[File:Monkfish Fillets.png|32px]]",
       "name": "Monkfish Fillets",
@@ -19174,8 +19193,8 @@
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "You'd be surprised at how tasty an eight-ounce cactus, medium-rare can be.",
-      "duration": "120 seconds",
       "weight": "0.2",
+      "duration": "120 seconds",
       "health": "20",
       "image": "[[File:Seared Cactus Steak.png|32px]]",
       "name": "Seared Cactus Steak",
@@ -19267,8 +19286,8 @@
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "Tasty monkfish meat, pierced on a skewer for convenient eating.",
-      "duration": "300 seconds",
       "weight": "1.4",
+      "duration": "300 seconds",
       "health": "120",
       "image": "[[File:Monkfish Skewers.png|32px]]",
       "name": "Monkfish Skewers",
@@ -19455,8 +19474,8 @@
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "A potent soup made from beltfish.",
-      "duration": "300 seconds",
       "weight": "1.1",
+      "duration": "300 seconds",
       "health": "130",
       "image": "[[File:Beltfish Broth.png|32px]]",
       "name": "Beltfish Broth",
@@ -19792,8 +19811,8 @@
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "A long, tough meal. Don't eat it in one swallow.",
-      "duration": "300 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 300 seconds, the Steamed Beltfish does not currently provide a Perk.\">sic</span>&#93;</sup>",
       "weight": "1.0",
+      "duration": "300 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 300 seconds, the Steamed Beltfish does not currently provide a Perk.\">sic</span>&#93;</sup>",
       "health": "100",
       "image": "[[File:Steamed Beltfish.png|32px]]",
       "name": "Steamed Beltfish",
@@ -19851,8 +19870,8 @@
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "Even when cooked it still smells a great deal.",
-      "duration": "300 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 300 seconds, the Sun Baked Sole does not currently provide a Perk.\">sic</span>&#93;</sup>",
       "weight": "1.0",
+      "duration": "300 seconds<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"Despite listing a duration of 300 seconds, the Sun Baked Sole does not currently provide a Perk.\">sic</span>&#93;</sup>",
       "health": "130",
       "image": "[[File:Sun Baked Sole.png|32px]]",
       "name": "Sun Baked Sole",
@@ -19909,8 +19928,8 @@
     "json": {
       "compostable": "[[Ultra Compost Bin]]",
       "description": "A pie reserved for the less prestigious members of a ship's crew.",
-      "duration": "300 seconds",
       "weight": "1.5",
+      "duration": "300 seconds",
       "health": "220",
       "image": "[[File:Swabbie Pie.png|32px]]",
       "name": "Swabbie Pie",
@@ -19930,8 +19949,8 @@
     "item_name": "Umbral Kebab",
     "json": {
       "description": "A garou delicacy, ideal for those night-time munchies.",
-      "duration": "300 seconds",
       "weight": "1.2",
+      "duration": "300 seconds",
       "health": "80",
       "image": "[[File:Umbral Kebab.png|32px]]",
       "name": "Umbral Kebab",
@@ -21521,14 +21540,14 @@
   },
   {
     "page_name": "Super Focused Runecrafting Potion",
-    "item_stacklimit": 99,
+    "item_stacklimit": 50,
     "item_description": "PERK: Focused Runecrafting II<br><br>Grants a 30% XP BOOST for the RUNECRAFING Skill",
     "item_type": "Potion",
     "item_name": "Super Focused Runecrafting Potion",
     "json": {
       "description": "PERK: Focused Runecrafting II<br><br>Grants a 30% XP BOOST for the RUNECRAFING Skill",
       "duration": "600 seconds",
-      "stacklimit": "99",
+      "stacklimit": "50",
       "weight": "1.0",
       "image": "[[File:Super Focused Runecrafting Potion.png|32px]]",
       "name": "Super Focused Runecrafting Potion",
@@ -27276,5 +27295,171 @@
     },
     "item_weight": 12,
     "page_name_sub": "Stoic Sentry Platelegs"
+  },
+  {
+    "page_name": "Dowdun Reach Letter",
+    "item_stacklimit": 0,
+    "item_description": "varies",
+    "item_type": "Basic Item",
+    "item_name": "Dowdun Reach Letter",
+    "json": {
+      "description": "varies",
+      "weight": "0.0",
+      "image": "[[File:Dowdun Reach Letter.png|32px]]",
+      "name": "Dowdun Reach Letter",
+      "item_type": "Basic Item",
+      "stacklimit": "",
+      "image_raw": "Dowdun Reach Letter.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Dowdun Reach Letter"
+  },
+  {
+    "page_name": "Umbral Sands Letter",
+    "item_stacklimit": 0,
+    "item_description": "varies",
+    "item_type": "Basic Item",
+    "item_name": "Umbral Sands Letter",
+    "json": {
+      "description": "varies",
+      "weight": "0.0",
+      "image": "[[File:Umbral Sands Letter.png|32px]]",
+      "name": "Umbral Sands Letter",
+      "item_type": "Basic Item",
+      "stacklimit": "",
+      "image_raw": "Umbral Sands Letter.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Umbral Sands Letter"
+  },
+  {
+    "page_name": "Ring of Retribution",
+    "item_stacklimit": 1,
+    "item_description": "A ring filled with fury it can barely contain.",
+    "item_type": "Trinket",
+    "item_name": "Ring of Retribution",
+    "json": {
+      "description": "A ring filled with fury it can barely contain.",
+      "weight": "1.0",
+      "image": "[[File:Ring of Retribution.png|32px]]",
+      "name": "Ring of Retribution",
+      "item_type": "Trinket",
+      "stacklimit": "1",
+      "image_raw": "Ring of Retribution.png"
+    },
+    "item_weight": 1,
+    "page_name_sub": "Ring of Retribution"
+  },
+  {
+    "page_name": "Roving Scout Cowl",
+    "item_description": "A lightweight cowl, styled after the ranger elves of Disgleiried.",
+    "item_type": "Ranged Armour",
+    "item_name": "Roving Scout Cowl",
+    "json": {
+      "description": "A lightweight cowl, styled after the ranger elves of Disgleiried.",
+      "weight": "8.0",
+      "image": "[[File:Roving Scout Cowl.png|32px]]",
+      "name": "Roving Scout Cowl",
+      "item_type": "Ranged Armour",
+      "image_raw": "Roving Scout Cowl.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Roving Scout Cowl"
+  },
+  {
+    "page_name": "Roving Scout Body",
+    "item_description": "A lightweight body, styled after the ranger elves of Disgleiried.",
+    "item_type": "Ranged Armour",
+    "item_name": "Roving Scout Body",
+    "json": {
+      "description": "A lightweight body, styled after the ranger elves of Disgleiried.",
+      "weight": "8.0",
+      "image": "[[File:Roving Scout Body.png|32px]]",
+      "name": "Roving Scout Body",
+      "item_type": "Ranged Armour",
+      "image_raw": "Roving Scout Body.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Roving Scout Body"
+  },
+  {
+    "page_name": "Roving Scout Chaps",
+    "item_description": "A lightweight chaps, styled after the ranger elves of Disgleiried.",
+    "item_type": "Ranged Armour",
+    "item_name": "Roving Scout Chaps",
+    "json": {
+      "description": "A lightweight chaps, styled after the ranger elves of Disgleiried.",
+      "weight": "8.0",
+      "image": "[[File:Roving Scout Chaps.png|32px]]",
+      "name": "Roving Scout Chaps",
+      "item_type": "Ranged Armour",
+      "image_raw": "Roving Scout Chaps.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Roving Scout Chaps"
+  },
+  {
+    "page_name": "Light Dancer Hood",
+    "item_description": "A fetching hood, styled after crystal-growing elves.",
+    "item_type": "Magic Armour",
+    "item_name": "Light Dancer Hood",
+    "json": {
+      "description": "A fetching hood, styled after crystal-growing elves.",
+      "weight": "8.0",
+      "image": "[[File:Light Dancer Hood.png|32px]]",
+      "name": "Light Dancer Hood",
+      "item_type": "Magic Armour",
+      "image_raw": "Light Dancer Hood.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Light Dancer Hood"
+  },
+  {
+    "page_name": "Light Dancer Robes",
+    "item_description": "A fetching robes, styled after crystal-growing elves.",
+    "item_type": "Magic Armour",
+    "item_name": "Light Dancer Robed",
+    "json": {
+      "description": "A fetching robes, styled after crystal-growing elves.",
+      "weight": "8.0",
+      "image": "[[File:Light Dancer Robes.png|32px]]",
+      "name": "Light Dancer Robed",
+      "item_type": "Magic Armour",
+      "image_raw": "Light Dancer Robes.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Light Dancer Robes"
+  },
+  {
+    "page_name": "Light Dancer Legs",
+    "item_description": "A fetching legs, styled after crystal-growing elves.",
+    "item_type": "Magic Armour",
+    "item_name": "Light Dancer Legs",
+    "json": {
+      "description": "A fetching legs, styled after crystal-growing elves.",
+      "weight": "8.0",
+      "image": "[[File:Light Dancer Legs.png|32px]]",
+      "name": "Light Dancer Legs",
+      "item_type": "Magic Armour",
+      "image_raw": "Light Dancer Legs.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Light Dancer Legs"
+  },
+  {
+    "page_name": "Disgleiried Shield",
+    "item_description": "A elegant shield, in the style of Disgleiried elves.",
+    "item_type": "Shield",
+    "item_name": "Disgleiried Shield",
+    "json": {
+      "description": "A elegant shield, in the style of Disgleiried elves.",
+      "weight": "10.0",
+      "image": "[[File:Disgleiried Shield.png|32px]]",
+      "name": "Disgleiried Shield",
+      "item_type": "Shield",
+      "image_raw": "Disgleiried Shield.png"
+    },
+    "item_weight": 10,
+    "page_name_sub": "Disgleiried Shield"
   }
 ]
