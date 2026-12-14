@@ -1787,6 +1787,27 @@
         "usesRecipe": null
       },
       {
+        "id": "cc4a139a1806",
+        "name": "Compost",
+        "image": "Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "0fd005adb3cc",
+          "facilities": [
+            "Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "ranarr-weed",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
+      },
+      {
         "id": "2a94cb336caf",
         "name": "Compost",
         "image": "Compost.png",
@@ -2926,6 +2947,54 @@
           "materials": [
             {
               "itemId": "bones",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Cooking",
+              "experience": 15
+            }
+          ]
+        },
+        "usesRecipe": null
+      },
+      {
+        "id": "2a5c6f4fb693",
+        "name": "Peach",
+        "image": "Peach.png",
+        "variantName": null,
+        "recipe": {
+          "id": "24eb4a7399c9",
+          "facilities": [],
+          "materials": [
+            {
+              "itemId": "undead-bone",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Cooking",
+              "experience": 15
+            }
+          ]
+        },
+        "usesRecipe": null
+      },
+      {
+        "id": "42c979d31529",
+        "name": "Peach",
+        "image": "Peach.png",
+        "variantName": null,
+        "recipe": {
+          "id": "4a9d9bfcf07f",
+          "facilities": [],
+          "materials": [
+            {
+              "itemId": "small-bones",
               "quantity": 1
             }
           ],
@@ -11387,7 +11456,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 20
             }
           ]
         },
@@ -32831,7 +32900,7 @@
           "skills": [
             {
               "name": "Farming",
-              "experience": 2
+              "experience": 3
             }
           ]
         },
@@ -63817,7 +63886,7 @@
     "wikiLink": "Super_Focused_Agility_Potion",
     "weight": 1,
     "itemType": "Potion",
-    "stackLimit": 99
+    "stackLimit": 50
   },
   {
     "id": "gyrhawk-amulet",
@@ -73005,6 +73074,46 @@
     "stackLimit": 1
   },
   {
+    "id": "god-statue-saradomin-small",
+    "name": "God Statue - Saradomin (Small)",
+    "image": "God Statue - Saradomin (Small).png",
+    "variants": [
+      {
+        "id": "5da451144d89",
+        "name": "God Statue - Saradomin (Small)",
+        "image": "God Statue - Saradomin (Small).png",
+        "variantName": "Small",
+        "recipe": {
+          "id": "88972eb185a3",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "granite",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "God_Statue_-_Saradomin_(Small)"
+  },
+  {
     "id": "symbol-of-balance",
     "name": "Symbol of Balance",
     "image": "Symbol of Balance.png",
@@ -73933,6 +74042,138 @@
     "weight": 1,
     "itemType": "Potion",
     "stackLimit": 50
+  },
+  {
+    "id": "god-statue-saradomin",
+    "name": "God Statue - Saradomin",
+    "image": "God Statue - Saradomin.png",
+    "variants": [
+      {
+        "id": "16537a9bc3a9",
+        "name": "God Statue - Saradomin",
+        "image": "God Statue - Saradomin.png",
+        "variantName": null,
+        "recipe": {
+          "id": "2b3629e002bd",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 5
+            },
+            {
+              "itemId": "granite",
+              "quantity": 15
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 40
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "God_Statue_-_Saradomin"
+  },
+  {
+    "id": "god-statue-zamorak",
+    "name": "God Statue - Zamorak",
+    "image": "God Statue - Zamorak.png",
+    "variants": [
+      {
+        "id": "b6d33f8378ba",
+        "name": "God Statue - Zamorak",
+        "image": "God Statue - Zamorak.png",
+        "variantName": null,
+        "recipe": {
+          "id": "224e0f8a7c7a",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 5
+            },
+            {
+              "itemId": "granite",
+              "quantity": 15
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 40
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "God_Statue_-_Zamorak"
+  },
+  {
+    "id": "god-statue-guthix",
+    "name": "God Statue - Guthix",
+    "image": "God Statue - Guthix.png",
+    "variants": [
+      {
+        "id": "e404222f1e26",
+        "name": "God Statue - Guthix",
+        "image": "God Statue - Guthix.png",
+        "variantName": null,
+        "recipe": {
+          "id": "cd6727c4ec89",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-guthix",
+              "quantity": 5
+            },
+            {
+              "itemId": "granite",
+              "quantity": 15
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 40
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "God_Statue_-_Guthix"
   },
   {
     "id": "skill-tome-standing-prayer",
@@ -75657,6 +75898,246 @@
     "wikiLink": "Disgleiried_Shield",
     "weight": 10,
     "itemType": "Shield"
+  },
+  {
+    "id": "god-statue-zamorak-small",
+    "name": "God Statue - Zamorak (Small)",
+    "image": "God Statue - Zamorak (Small).png",
+    "variants": [
+      {
+        "id": "e7691d872a70",
+        "name": "God Statue - Zamorak (Small)",
+        "image": "God Statue - Zamorak (Small).png",
+        "variantName": "Small",
+        "recipe": {
+          "id": "7edb388fbd63",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "granite",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "God_Statue_-_Zamorak_(Small)"
+  },
+  {
+    "id": "god-statue-guthix-small",
+    "name": "God Statue - Guthix (Small)",
+    "image": "God Statue - Guthix (Small).png",
+    "variants": [
+      {
+        "id": "fb6eaeb89903",
+        "name": "God Statue - Guthix (Small)",
+        "image": "God Statue - Guthix (Small).png",
+        "variantName": "Small",
+        "recipe": {
+          "id": "6bf05f77b793",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "granite",
+              "quantity": 5
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 20
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "God_Statue_-_Guthix_(Small)"
+  },
+  {
+    "id": "church-pew",
+    "name": "Church Pew",
+    "image": "Church Pew.png",
+    "variants": [
+      {
+        "id": "165b629e5913",
+        "name": "Church Pew",
+        "image": "Church Pew.png",
+        "variantName": null,
+        "recipe": {
+          "id": "669ac2c41286",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "oak-plank",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 60
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Church_Pew"
+  },
+  {
+    "id": "religious-rug-saradomin",
+    "name": "Religious Rug - Saradomin",
+    "image": "Religious Rug - Saradomin.png",
+    "variants": [
+      {
+        "id": "5e2950600d07",
+        "name": "Religious Rug - Saradomin",
+        "image": "Religious Rug - Saradomin.png",
+        "variantName": null,
+        "recipe": {
+          "id": "98f578464af3",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 60
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Religious_Rug_-_Saradomin"
+  },
+  {
+    "id": "religious-rug-zamorak",
+    "name": "Religious Rug - Zamorak",
+    "image": "Religious Rug - Zamorak.png",
+    "variants": [
+      {
+        "id": "5d96d55b0204",
+        "name": "Religious Rug - Zamorak",
+        "image": "Religious Rug - Zamorak.png",
+        "variantName": null,
+        "recipe": {
+          "id": "ec5ff9a96619",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 60
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Religious_Rug_-_Zamorak"
+  },
+  {
+    "id": "religious-rug-guthix",
+    "name": "Religious Rug - Guthix",
+    "image": "Religious Rug - Guthix.png",
+    "variants": [
+      {
+        "id": "e0407a9c6af4",
+        "name": "Religious Rug - Guthix",
+        "image": "Religious Rug - Guthix.png",
+        "variantName": null,
+        "recipe": {
+          "id": "99cf0155e50e",
+          "facilities": [
+            "Build Menu"
+          ],
+          "materials": [
+            {
+              "itemId": "gold-leaf",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Construction",
+              "experience": 60
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Construction"
+    ],
+    "facilities": [
+      "Build Menu"
+    ],
+    "wikiLink": "Religious_Rug_-_Guthix"
   },
   {
     "id": "goblin-pack",
@@ -91346,9 +91827,9 @@
     "skills": [],
     "facilities": [],
     "wikiLink": "Ranarr_Weed",
-    "weight": 0,
+    "weight": 0.1,
     "itemType": "Basic Material",
-    "stackLimit": 0
+    "stackLimit": 99
   },
   {
     "id": "dragon-bones",
@@ -92122,27 +92603,6 @@
     "stackLimit": 99
   },
   {
-    "id": "plan-church-pew",
-    "name": "PLAN: Church Pew",
-    "image": "PLAN- Church Pew.png",
-    "variants": [
-      {
-        "id": "plan-church-pew",
-        "name": "PLAN: Church Pew",
-        "image": "PLAN- Church Pew.png",
-        "variantName": null,
-        "recipe": null,
-        "usesRecipe": null
-      }
-    ],
-    "skills": [],
-    "facilities": [],
-    "wikiLink": "PLAN:_Church_Pew",
-    "weight": 0,
-    "itemType": "Consumable",
-    "stackLimit": 99
-  },
-  {
     "id": "plan-church-stained-glass-window",
     "name": "PLAN: Church Stained Glass Window",
     "image": "PLAN- Church Stained Glass Window.png",
@@ -92245,27 +92705,6 @@
     "wikiLink": "Ensouled_KotHaar_Ashes",
     "weight": 2,
     "itemType": "Basic Material",
-    "stackLimit": 99
-  },
-  {
-    "id": "plan-wind-chime",
-    "name": "PLAN: Wind Chime",
-    "image": "PLAN- Wind Chime.png",
-    "variants": [
-      {
-        "id": "plan-wind-chime",
-        "name": "PLAN: Wind Chime",
-        "image": "PLAN- Wind Chime.png",
-        "variantName": null,
-        "recipe": null,
-        "usesRecipe": null
-      }
-    ],
-    "skills": [],
-    "facilities": [],
-    "wikiLink": "PLAN:_Wind_Chime",
-    "weight": 0,
-    "itemType": "Consumable",
     "stackLimit": 99
   },
   {
@@ -92708,5 +93147,47 @@
     "weight": 0,
     "itemType": "Basic Item",
     "stackLimit": 0
+  },
+  {
+    "id": "tome-of-prayer-vol-2",
+    "name": "Tome of Prayer - Vol 2",
+    "image": "Tome of Prayer - Vol 2.png",
+    "variants": [
+      {
+        "id": "tome-of-prayer-vol-2",
+        "name": "Tome of Prayer - Vol 2",
+        "image": "Tome of Prayer - Vol 2.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Tome_of_Prayer_-_Vol_2",
+    "weight": 2,
+    "itemType": "Tome",
+    "stackLimit": 99
+  },
+  {
+    "id": "tome-of-prayer-vol-1",
+    "name": "Tome of Prayer - Vol 1",
+    "image": "Tome of Prayer - Vol 1.png",
+    "variants": [
+      {
+        "id": "tome-of-prayer-vol-1",
+        "name": "Tome of Prayer - Vol 1",
+        "image": "Tome of Prayer - Vol 1.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Tome_of_Prayer_-_Vol_1",
+    "weight": 2,
+    "itemType": "Tome",
+    "stackLimit": 99
   }
 ]
