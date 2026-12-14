@@ -13589,7 +13589,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "20"
         }
       ],
       "outputs": [
@@ -43876,7 +43876,7 @@
       "skills": [
         {
           "name": "Farming",
-          "experience": "2"
+          "experience": "3"
         }
       ],
       "outputs": [
@@ -43938,7 +43938,7 @@
       "skills": [
         {
           "name": "Farming",
-          "experience": "2"
+          "experience": "3"
         }
       ],
       "outputs": [
@@ -48020,6 +48020,44 @@
     ],
     "output": [
       "Super Compost"
+    ]
+  },
+  {
+    "json": {
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Undead Bone",
+          "link": "Undead Bone",
+          "qty": "1",
+          "image": "[[File:Undead Bone.png|30px|link=Undead Bone]]",
+          "item": "Undead Bone"
+        }
+      ],
+      "process": "Bones to Peaches",
+      "skills": [
+        {
+          "name": "Cooking",
+          "experience": 15
+        }
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Peach",
+        "link": "Peach",
+        "qty": 1,
+        "image": "[[File:Peach.png|30px|link=Peach]]",
+        "item": "Peach"
+      },
+      "outputs": [
+        "Peach"
+      ]
+    },
+    "uses_material": [
+      "Undead Bone"
+    ],
+    "output": [
+      "Peach"
     ]
   },
   {
@@ -96274,6 +96312,44 @@
     ]
   },
   {
+    "json": {
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Small Bones",
+          "link": "Small Bones",
+          "qty": "1",
+          "image": "[[File:Small Bones.png|30px|link=Small Bones]]",
+          "item": "Small Bones"
+        }
+      ],
+      "process": "Bones to Peaches",
+      "skills": [
+        {
+          "name": "Cooking",
+          "experience": 15
+        }
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Peach",
+        "link": "Peach",
+        "qty": 1,
+        "image": "[[File:Peach.png|30px|link=Peach]]",
+        "item": "Peach"
+      },
+      "outputs": [
+        "Peach"
+      ]
+    },
+    "uses_material": [
+      "Small Bones"
+    ],
+    "output": [
+      "Peach"
+    ]
+  },
+  {
     "uses_material": [
       "Holy Water",
       "Snapdragon",
@@ -96377,6 +96453,42 @@
     ],
     "output": [
       "Holy Water"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Ranarr Weed",
+          "link": "Ranarr Weed",
+          "qty": "1",
+          "image": "[[File:Ranarr Weed.png|30px|link=Ranarr Weed]]",
+          "item": "Ranarr Weed"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": "10",
+        "name": "Compost",
+        "link": "Compost",
+        "qty": "10",
+        "image": "[[File:Compost.png|30px|link=Compost]]",
+        "item": "Compost"
+      },
+      "outputs": [
+        "Compost"
+      ]
+    },
+    "uses_facility": [
+      "Compost Bin"
+    ],
+    "uses_material": [
+      "Ranarr Weed"
+    ],
+    "output": [
+      "Compost"
     ]
   },
   {
@@ -96998,6 +97110,50 @@
     },
     "output": [
       "Holy Symbol"
+    ]
+  },
+  {
+    "uses_material": [
+      "Granite"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Granite",
+          "link": "Granite",
+          "qty": "5",
+          "item": "Granite",
+          "image": "[[File:Granite.png|30px|link=Granite]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "God Statue - Saradomin (Small)"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "God Statue - Saradomin (Small)",
+        "link": "God Statue - Saradomin (Small)",
+        "qty": "1",
+        "item": "God Statue - Saradomin (Small)",
+        "image": "[[File:God Statue - Saradomin (Small).png|30px|link=God Statue - Saradomin (Small)]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "God Statue - Saradomin (Small)"
     ]
   },
   {
@@ -98164,6 +98320,165 @@
     ],
     "output": [
       "Weak Focused Prayer Potion"
+    ]
+  },
+  {
+    "uses_material": [
+      "Granite",
+      "Gold Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "15",
+          "name": "Granite",
+          "link": "Granite",
+          "qty": "15",
+          "item": "Granite",
+          "image": "[[File:Granite.png|30px|link=Granite]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "5",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "40"
+        }
+      ],
+      "outputs": [
+        "God Statue - Saradomin"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "God Statue - Saradomin",
+        "link": "God Statue - Saradomin",
+        "qty": "1",
+        "item": "God Statue - Saradomin",
+        "image": "[[File:God Statue - Saradomin.png|30px|link=God Statue - Saradomin]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "God Statue - Saradomin"
+    ]
+  },
+  {
+    "uses_material": [
+      "Granite",
+      "Gold Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "15",
+          "name": "Granite",
+          "link": "Granite",
+          "qty": "15",
+          "item": "Granite",
+          "image": "[[File:Granite.png|30px|link=Granite]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "5",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "40"
+        }
+      ],
+      "outputs": [
+        "God Statue - Zamorak"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "God Statue - Zamorak",
+        "link": "God Statue - Zamorak",
+        "qty": "1",
+        "item": "God Statue - Zamorak",
+        "image": "[[File:God Statue - Zamorak.png|30px|link=God Statue - Zamorak]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "God Statue - Zamorak"
+    ]
+  },
+  {
+    "uses_material": [
+      "Granite",
+      "Gold Guthix"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "15",
+          "name": "Granite",
+          "link": "Granite",
+          "qty": "15",
+          "item": "Granite",
+          "image": "[[File:Granite.png|30px|link=Granite]]"
+        },
+        {
+          "quantity": "5",
+          "name": "Gold Guthix",
+          "link": "Gold Guthix",
+          "qty": "5",
+          "item": "Gold Guthix",
+          "image": "[[File:Gold Guthix.png|30px|link=Gold Guthix]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "40"
+        }
+      ],
+      "outputs": [
+        "God Statue - Guthix"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "God Statue - Guthix",
+        "link": "God Statue - Guthix",
+        "qty": "1",
+        "item": "God Statue - Guthix",
+        "image": "[[File:God Statue - Guthix.png|30px|link=God Statue - Guthix]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "God Statue - Guthix"
     ]
   },
   {
@@ -100640,6 +100955,270 @@
     ],
     "output": [
       "Disgleiried Shield"
+    ]
+  },
+  {
+    "uses_material": [
+      "Granite"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Granite",
+          "link": "Granite",
+          "qty": "5",
+          "item": "Granite",
+          "image": "[[File:Granite.png|30px|link=Granite]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "God Statue - Zamorak (Small)"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "God Statue - Zamorak (Small)",
+        "link": "God Statue - Zamorak (Small)",
+        "qty": "1",
+        "item": "God Statue - Zamorak (Small)",
+        "image": "[[File:God Statue - Zamorak (Small).png|30px|link=God Statue - Zamorak (Small)]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "God Statue - Zamorak (Small)"
+    ]
+  },
+  {
+    "uses_material": [
+      "Granite"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "5",
+          "name": "Granite",
+          "link": "Granite",
+          "qty": "5",
+          "item": "Granite",
+          "image": "[[File:Granite.png|30px|link=Granite]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "God Statue - Guthix (Small)"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "God Statue - Guthix (Small)",
+        "link": "God Statue - Guthix (Small)",
+        "qty": "1",
+        "item": "God Statue - Guthix (Small)",
+        "image": "[[File:God Statue - Guthix (Small).png|30px|link=God Statue - Guthix (Small)]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "God Statue - Guthix (Small)"
+    ]
+  },
+  {
+    "uses_material": [
+      "Oak Plank"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Oak Plank",
+          "link": "Oak Plank",
+          "qty": "4",
+          "item": "Oak Plank",
+          "image": "[[File:Oak Plank.png|30px|link=Oak Plank]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "60"
+        }
+      ],
+      "outputs": [
+        "Church Pew"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Church Pew",
+        "link": "Church Pew",
+        "qty": 1,
+        "item": "Church Pew",
+        "image": "[[File:Church Pew.png|30px|link=Church Pew]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Church Pew"
+    ]
+  },
+  {
+    "uses_material": [
+      "Gold Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "2",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "2",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "60"
+        }
+      ],
+      "outputs": [
+        "Religious Rug - Saradomin"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Religious Rug - Saradomin",
+        "link": "Religious Rug - Saradomin",
+        "qty": "1",
+        "item": "Religious Rug - Saradomin",
+        "image": "[[File:Religious Rug - Saradomin.png|30px|link=Religious Rug - Saradomin]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Religious Rug - Saradomin"
+    ]
+  },
+  {
+    "uses_material": [
+      "Gold Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "2",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "2",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "60"
+        }
+      ],
+      "outputs": [
+        "Religious Rug - Zamorak"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Religious Rug - Zamorak",
+        "link": "Religious Rug - Zamorak",
+        "qty": "1",
+        "item": "Religious Rug - Zamorak",
+        "image": "[[File:Religious Rug - Zamorak.png|30px|link=Religious Rug - Zamorak]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Religious Rug - Zamorak"
+    ]
+  },
+  {
+    "uses_material": [
+      "Gold Leaf"
+    ],
+    "uses_skill": [
+      "Construction"
+    ],
+    "json": {
+      "facility": "Build Menu",
+      "materials": [
+        {
+          "quantity": "2",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
+          "qty": "2",
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Construction",
+          "experience": "60"
+        }
+      ],
+      "outputs": [
+        "Religious Rug - Guthix"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Religious Rug - Guthix",
+        "link": "Religious Rug - Guthix",
+        "qty": "1",
+        "item": "Religious Rug - Guthix",
+        "image": "[[File:Religious Rug - Guthix.png|30px|link=Religious Rug - Guthix]]"
+      }
+    },
+    "uses_facility": [
+      "Build Menu"
+    ],
+    "output": [
+      "Religious Rug - Guthix"
     ]
   }
 ]

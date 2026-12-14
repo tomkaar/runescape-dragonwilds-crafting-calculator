@@ -9113,6 +9113,7 @@
       "compostable": "[[Super Compost Bin]]",
       "description": "Dropped from the restless dead. Use as a crafting material, or process at a grindstone.",
       "weight": "1.0",
+      "bonestopeaches": true,
       "image": "[[File:Undead Bone.png|32px]]",
       "name": "Undead Bone",
       "item_type": "Basic Material",
@@ -22148,14 +22149,14 @@
   },
   {
     "page_name": "Super Focused Agility Potion",
-    "item_stacklimit": 99,
+    "item_stacklimit": 50,
     "item_description": "PERK: Focused Agility II<br><br>Grants a 30% XP BOOST for the Agility Skill",
     "item_type": "Potion",
     "item_name": "Super Focused Agility Potion",
     "json": {
       "description": "PERK: Focused Agility II<br><br>Grants a 30% XP BOOST for the Agility Skill",
       "duration": "600 seconds",
-      "stacklimit": "99",
+      "stacklimit": "50",
       "weight": "1.0",
       "image": "[[File:Super Focused Agility Potion.png|32px]]",
       "name": "Super Focused Agility Potion",
@@ -25602,6 +25603,7 @@
       "compostable": "[[Compost Bin]]",
       "description": "",
       "weight": "0.25",
+      "bonestopeaches": true,
       "image": "[[File:Small Bones.png|32px]]",
       "name": "Small Bones",
       "item_type": "Basic Material",
@@ -25672,20 +25674,22 @@
   },
   {
     "page_name": "Ranarr Weed",
-    "item_stacklimit": 0,
-    "item_description": "",
+    "item_stacklimit": 99,
+    "item_description": "A fragrant weed that is essential for training the Prayer skill.",
     "item_type": "Basic Material",
     "item_name": "Ranarr Weed",
     "json": {
-      "description": "",
-      "weight": "",
+      "compostable": "[[Compost Bin]]",
+      "description": "A fragrant weed that is essential for training the Prayer skill.",
+      "weight": "0.1",
+      "compostvalue": "10",
       "image": "[[File:Ranarr Weed.png|32px]]",
       "name": "Ranarr Weed",
       "item_type": "Basic Material",
-      "stacklimit": "",
+      "stacklimit": "99",
       "image_raw": "Ranarr Weed.png"
     },
-    "item_weight": 0,
+    "item_weight": 0.1,
     "page_name_sub": "Ranarr Weed"
   },
   {
@@ -25720,6 +25724,7 @@
     "json": {
       "description": "Large, sturdy bones from a mighty dragon.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Dragon Bones.png|32px]]",
       "name": "Dragon Bones",
       "item_type": "Basic Material",
@@ -25793,6 +25798,7 @@
     "json": {
       "description": "Large and sturdy bones from a sizeable creature.",
       "weight": "1.5",
+      "bonestopeaches": false,
       "image": "[[File:Big Bones.png|32px]]",
       "name": "Big Bones",
       "item_type": "Basic Material",
@@ -26142,6 +26148,7 @@
     "json": {
       "description": "Massive bones from a creature of immense strength",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Titan Bones.png|32px]]",
       "name": "Titan Bones",
       "item_type": "Basic Item",
@@ -26160,6 +26167,7 @@
     "json": {
       "description": "A rare ensouled bone from a Garou, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Bone.png|32px]]",
       "name": "Ensouled Garou Bone",
       "item_type": "Basic Material",
@@ -26233,6 +26241,7 @@
       "compostable": "",
       "description": "Exceptionally large and sturdy bones from a powerful dragon.",
       "weight": "",
+      "bonestopeaches": false,
       "image": "[[File:Superior Dragon Bones.png|32px]]",
       "name": "Superior Dragon Bones",
       "item_type": "Basic Material",
@@ -26251,6 +26260,7 @@
     "json": {
       "description": "A rare ensouled bone from a cow, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Bone.png|32px]]",
       "name": "Ensouled Cow Bone",
       "item_type": "Basic Material",
@@ -26269,6 +26279,7 @@
     "json": {
       "description": "A rare ensouled bone from a Goblin, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Bone.png|32px]]",
       "name": "Ensouled Goblin Bone",
       "item_type": "Basic Material",
@@ -26287,6 +26298,7 @@
     "json": {
       "description": "A rare ensouled bone from a Rat, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Bone.png|32px]]",
       "name": "Ensouled Rat King Bone",
       "item_type": "Basic Material",
@@ -26305,6 +26317,7 @@
     "json": {
       "description": "A rare ensouled bone from a Zombie, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Undead Bone.png|32px]]",
       "name": "Ensouled Zombie Bone",
       "item_type": "Basic Material",
@@ -26387,6 +26400,7 @@
     "json": {
       "description": "A rare ensouled bone from a Zamorakian, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Bone.png|32px]]",
       "name": "Ensouled Zamorakian Bone",
       "item_type": "Basic Material",
@@ -26578,24 +26592,6 @@
     "page_name_sub": "PLAN: Religious Rug - Saradomin"
   },
   {
-    "page_name": "PLAN: Church Pew",
-    "item_stacklimit": 99,
-    "item_description": "",
-    "item_type": "Consumable",
-    "item_name": "PLAN: Church Pew",
-    "json": {
-      "description": "",
-      "weight": "0",
-      "image": "[[File:PLAN- Church Pew.png|32px]]",
-      "name": "PLAN: Church Pew",
-      "item_type": "Consumable",
-      "stacklimit": "99",
-      "image_raw": "PLAN- Church Pew.png"
-    },
-    "item_weight": 0,
-    "page_name_sub": "PLAN: Church Pew"
-  },
-  {
     "page_name": "PLAN: Church Stained Glass Window",
     "item_stacklimit": 99,
     "item_description": "",
@@ -26684,24 +26680,6 @@
     },
     "item_weight": 2,
     "page_name_sub": "Ensouled KotHaar Ashes"
-  },
-  {
-    "page_name": "PLAN: Wind Chime",
-    "item_stacklimit": 99,
-    "item_description": "",
-    "item_type": "Consumable",
-    "item_name": "PLAN: Wind Chime",
-    "json": {
-      "description": "",
-      "weight": "0",
-      "image": "[[File:PLAN- Wind Chime.png|32px]]",
-      "name": "PLAN: Wind Chime",
-      "item_type": "Consumable",
-      "stacklimit": "99",
-      "image_raw": "PLAN- Wind Chime.png"
-    },
-    "item_weight": 0,
-    "page_name_sub": "PLAN: Wind Chime"
   },
   {
     "page_name": "PLAN: Narrow Church Stained Glass Window",
@@ -26893,6 +26871,7 @@
       "compostable": "[[Compost Bin]]",
       "description": "A rare ensouled bone from a Skeleton, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "0.1",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Skeleton Bone.png|32px]]",
       "name": "Ensouled Skeleton Bone",
       "item_type": "Basic Material",
@@ -26912,6 +26891,7 @@
       "compostable": "[[Compost Bin]]",
       "description": "A rare ensouled bone from a Red Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "0.1",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Dragon Bone.png|32px]]",
       "name": "Ensouled Red Dragon Bone",
       "item_type": "Basic Material",
@@ -26931,6 +26911,7 @@
       "compostable": "[[Compost Bin]]",
       "description": "A rare ensouled bone from a Blue Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "0.1",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Dragon Bone.png|32px]]",
       "name": "Ensouled Blue Dragon Bone",
       "item_type": "Basic Material",
@@ -26950,6 +26931,7 @@
       "compostable": "[[Compost Bin]]",
       "description": "A rare ensouled bone from a Green Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "0.1",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Dragon Bone.png|32px]]",
       "name": "Ensouled Green Dragon Bone",
       "item_type": "Basic Material",
@@ -26969,6 +26951,7 @@
       "compostable": "[[Compost Bin]]",
       "description": "A rare ensouled bone from a Black Dragon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "0.1",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Dragon Bone.png|32px]]",
       "name": "Ensouled Black Dragon Bone",
       "item_type": "Basic Material",
@@ -27005,6 +26988,7 @@
     "json": {
       "description": "A rare ensouled bone from a Thane, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Big Bone.png|32px]]",
       "name": "Ensouled Thane Bone",
       "item_type": "Basic Material",
@@ -27023,6 +27007,7 @@
     "json": {
       "description": "A rare ensouled bone from a Zogre, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
       "weight": "2",
+      "bonestopeaches": false,
       "image": "[[File:Ensouled Big Bone.png|32px]]",
       "name": "Ensouled Zogre Bone",
       "item_type": "Basic Material",
@@ -27461,5 +27446,41 @@
     },
     "item_weight": 10,
     "page_name_sub": "Disgleiried Shield"
+  },
+  {
+    "page_name": "Tome of Prayer - Vol 2",
+    "item_stacklimit": 99,
+    "item_description": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP.",
+    "item_type": "Tome",
+    "item_name": "Tome of Prayer - Vol 2",
+    "json": {
+      "description": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP.",
+      "weight": "2.0",
+      "image": "[[File:Tome of Prayer - Vol 2.png|32px]]",
+      "name": "Tome of Prayer - Vol 2",
+      "item_type": "Tome",
+      "stacklimit": "99",
+      "image_raw": "Tome of Prayer - Vol 2.png"
+    },
+    "item_weight": 2,
+    "page_name_sub": "Tome of Prayer - Vol 2"
+  },
+  {
+    "page_name": "Tome of Prayer - Vol 1",
+    "item_stacklimit": 99,
+    "item_description": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP.",
+    "item_type": "Tome",
+    "item_name": "Tome of Prayer - Vol 1",
+    "json": {
+      "description": "A book filled with knowledge on how to commune with the gods. Awards a small amount of Prayer XP.",
+      "weight": "2.0",
+      "image": "[[File:Tome of Prayer - Vol 1.png|32px]]",
+      "name": "Tome of Prayer - Vol 1",
+      "item_type": "Tome",
+      "stacklimit": "99",
+      "image_raw": "Tome of Prayer - Vol 1.png"
+    },
+    "item_weight": 2,
+    "page_name_sub": "Tome of Prayer - Vol 1"
   }
 ]
