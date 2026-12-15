@@ -44530,6 +44530,50 @@
     ]
   },
   {
+    "uses_material": [
+      "Undead Oil"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Gilded Sanctifier",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Undead Oil",
+          "link": "Undead Oil",
+          "qty": "1",
+          "item": "Undead Oil",
+          "image": "[[File:Undead Oil.png|30px|link=Undead Oil]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Sacred Oil"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Sacred Oil",
+        "link": "Sacred Oil",
+        "qty": "1",
+        "item": "Sacred Oil",
+        "image": "[[File:Sacred Oil.png|30px|link=Sacred Oil]]"
+      }
+    },
+    "uses_facility": [
+      "Gilded Sanctifier"
+    ],
+    "output": [
+      "Sacred Oil"
+    ]
+  },
+  {
     "json": {
       "facility": "Crafting Table",
       "materials": [
@@ -96456,6 +96500,50 @@
     ]
   },
   {
+    "uses_material": [
+      "Clean Water"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Gilded Sanctifier",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Clean Water",
+          "link": "Clean Water",
+          "qty": "4",
+          "item": "Clean Water",
+          "image": "[[File:Clean Water.png|30px|link=Clean Water]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "20"
+        }
+      ],
+      "outputs": [
+        "Holy Water"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Holy Water",
+        "link": "Holy Water",
+        "qty": 1,
+        "item": "Holy Water",
+        "image": "[[File:Holy Water.png|30px|link=Holy Water]]"
+      }
+    },
+    "uses_facility": [
+      "Gilded Sanctifier"
+    ],
+    "output": [
+      "Holy Water"
+    ]
+  },
+  {
     "json": {
       "facility": "Compost Bin",
       "materials": [
@@ -96531,7 +96619,7 @@
       "skills": [
         {
           "name": "Prayer",
-          "experience": "26"
+          "experience": "12"
         }
       ],
       "outputs": [
@@ -97063,10 +97151,10 @@
       "facility": "Jeweler's Bench",
       "materials": [
         {
-          "quantity": "2",
+          "quantity": "1",
           "name": "Clay Mould",
           "link": "Clay Mould",
-          "qty": "2",
+          "qty": "1",
           "item": "Clay Mould",
           "image": "[[File:Clay Mould.png|30px|link=Clay Mould]]"
         },
@@ -97511,7 +97599,7 @@
       "skills": [
         {
           "name": "Construction",
-          "experience": "0"
+          "experience": "12"
         }
       ],
       "outputs": [

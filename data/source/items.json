@@ -9522,7 +9522,7 @@
     "item_name": "Bread",
     "json": {
       "description": "Crusty brown outside, pillowy white inside.",
-      "weight": "1.0",
+      "weight": "0.2",
       "health": "20",
       "image": "[[File:Bread.png|32px]]",
       "name": "Bread",
@@ -9531,7 +9531,7 @@
       "stacklimit": "50",
       "image_raw": "Bread.png"
     },
-    "item_weight": 1,
+    "item_weight": 0.2,
     "page_name_sub": "Bread"
   },
   {
@@ -26536,60 +26536,6 @@
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Religious Wall Symbol - Guthix"
-  },
-  {
-    "page_name": "PLAN: Religious Rug - Zamorak",
-    "item_stacklimit": 99,
-    "item_description": "",
-    "item_type": "Consumable",
-    "item_name": "PLAN: Religious Rug - Zamorak",
-    "json": {
-      "description": "",
-      "weight": "0",
-      "image": "[[File:PLAN- Religious Rug - Zamorak.png|32px]]",
-      "name": "PLAN: Religious Rug - Zamorak",
-      "item_type": "Consumable",
-      "stacklimit": "99",
-      "image_raw": "PLAN- Religious Rug - Zamorak.png"
-    },
-    "item_weight": 0,
-    "page_name_sub": "PLAN: Religious Rug - Zamorak"
-  },
-  {
-    "page_name": "PLAN: Religious Rug - Guthix",
-    "item_stacklimit": 99,
-    "item_description": "",
-    "item_type": "Consumable",
-    "item_name": "PLAN: Religious Rug - Guthix",
-    "json": {
-      "description": "",
-      "weight": "0",
-      "image": "[[File:PLAN- Religious Rug - Guthix.png|32px]]",
-      "name": "PLAN: Religious Rug - Guthix",
-      "item_type": "Consumable",
-      "stacklimit": "99",
-      "image_raw": "PLAN- Religious Rug - Guthix.png"
-    },
-    "item_weight": 0,
-    "page_name_sub": "PLAN: Religious Rug - Guthix"
-  },
-  {
-    "page_name": "PLAN: Religious Rug - Saradomin",
-    "item_stacklimit": 99,
-    "item_description": "",
-    "item_type": "Consumable",
-    "item_name": "PLAN: Religious Rug - Saradomin",
-    "json": {
-      "description": "",
-      "weight": "0",
-      "image": "[[File:PLAN- Religious Rug - Saradomin.png|32px]]",
-      "name": "PLAN: Religious Rug - Saradomin",
-      "item_type": "Consumable",
-      "stacklimit": "99",
-      "image_raw": "PLAN- Religious Rug - Saradomin.png"
-    },
-    "item_weight": 0,
-    "page_name_sub": "PLAN: Religious Rug - Saradomin"
   },
   {
     "page_name": "PLAN: Church Stained Glass Window",
