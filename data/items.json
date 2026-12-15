@@ -33339,7 +33339,8 @@
         "recipe": {
           "id": "0f905985fbac",
           "facilities": [
-            "Sanctifier"
+            "Sanctifier",
+            "Gilded Sanctifier"
           ],
           "materials": [
             {
@@ -33362,7 +33363,8 @@
       "Artisan"
     ],
     "facilities": [
-      "Sanctifier"
+      "Sanctifier",
+      "Gilded Sanctifier"
     ],
     "wikiLink": "Sacred_Oil",
     "weight": 0.5,
@@ -36952,7 +36954,7 @@
       "Kiln"
     ],
     "wikiLink": "Bread",
-    "weight": 1,
+    "weight": 0.2,
     "itemType": "Food",
     "health": 20,
     "stackLimit": 50,
@@ -72586,7 +72588,8 @@
         "recipe": {
           "id": "01cbdf112327",
           "facilities": [
-            "Sanctifier"
+            "Sanctifier",
+            "Gilded Sanctifier"
           ],
           "materials": [
             {
@@ -72609,7 +72612,8 @@
       "Artisan"
     ],
     "facilities": [
-      "Sanctifier"
+      "Sanctifier",
+      "Gilded Sanctifier"
     ],
     "wikiLink": "Holy_Water",
     "weight": 1,
@@ -72649,7 +72653,7 @@
           "skills": [
             {
               "name": "Prayer",
-              "experience": 26
+              "experience": 12
             }
           ]
         },
@@ -73029,19 +73033,19 @@
     "image": "Holy Symbol.png",
     "variants": [
       {
-        "id": "4f2cbf7d2aa5",
+        "id": "5bb0b381f2bb",
         "name": "Holy Symbol",
         "image": "Holy Symbol.png",
         "variantName": null,
         "recipe": {
-          "id": "ed938b7884b1",
+          "id": "2f1e45446da2",
           "facilities": [
             "Jeweler's Bench"
           ],
           "materials": [
             {
               "itemId": "clay-mould",
-              "quantity": 2
+              "quantity": 1
             },
             {
               "itemId": "gold-bar",
@@ -73391,7 +73395,7 @@
           "skills": [
             {
               "name": "Construction",
-              "experience": 0
+              "experience": 12
             }
           ]
         },
@@ -92535,69 +92539,6 @@
     "skills": [],
     "facilities": [],
     "wikiLink": "PLAN:_Religious_Wall_Symbol_-_Guthix",
-    "weight": 0,
-    "itemType": "Consumable",
-    "stackLimit": 99
-  },
-  {
-    "id": "plan-religious-rug-zamorak",
-    "name": "PLAN: Religious Rug - Zamorak",
-    "image": "PLAN- Religious Rug - Zamorak.png",
-    "variants": [
-      {
-        "id": "plan-religious-rug-zamorak",
-        "name": "PLAN: Religious Rug - Zamorak",
-        "image": "PLAN- Religious Rug - Zamorak.png",
-        "variantName": null,
-        "recipe": null,
-        "usesRecipe": null
-      }
-    ],
-    "skills": [],
-    "facilities": [],
-    "wikiLink": "PLAN:_Religious_Rug_-_Zamorak",
-    "weight": 0,
-    "itemType": "Consumable",
-    "stackLimit": 99
-  },
-  {
-    "id": "plan-religious-rug-guthix",
-    "name": "PLAN: Religious Rug - Guthix",
-    "image": "PLAN- Religious Rug - Guthix.png",
-    "variants": [
-      {
-        "id": "plan-religious-rug-guthix",
-        "name": "PLAN: Religious Rug - Guthix",
-        "image": "PLAN- Religious Rug - Guthix.png",
-        "variantName": null,
-        "recipe": null,
-        "usesRecipe": null
-      }
-    ],
-    "skills": [],
-    "facilities": [],
-    "wikiLink": "PLAN:_Religious_Rug_-_Guthix",
-    "weight": 0,
-    "itemType": "Consumable",
-    "stackLimit": 99
-  },
-  {
-    "id": "plan-religious-rug-saradomin",
-    "name": "PLAN: Religious Rug - Saradomin",
-    "image": "PLAN- Religious Rug - Saradomin.png",
-    "variants": [
-      {
-        "id": "plan-religious-rug-saradomin",
-        "name": "PLAN: Religious Rug - Saradomin",
-        "image": "PLAN- Religious Rug - Saradomin.png",
-        "variantName": null,
-        "recipe": null,
-        "usesRecipe": null
-      }
-    ],
-    "skills": [],
-    "facilities": [],
-    "wikiLink": "PLAN:_Religious_Rug_-_Saradomin",
     "weight": 0,
     "itemType": "Consumable",
     "stackLimit": 99
