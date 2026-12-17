@@ -73994,7 +73994,7 @@
     "wikiLink": "Super_Focused_Prayer_Potion",
     "weight": 1,
     "itemType": "Potion",
-    "stackLimit": 99
+    "stackLimit": 50
   },
   {
     "id": "weak-focused-prayer-potion",
@@ -91460,12 +91460,12 @@
   {
     "id": "plan-desert-vase-collection-02",
     "name": "PLAN: Desert Vase Collection 02",
-    "image": "PLAN- Desert Vase Collection 02.png",
+    "image": "PLAN: Desert Vase Collection 02.png",
     "variants": [
       {
         "id": "plan-desert-vase-collection-02",
         "name": "PLAN: Desert Vase Collection 02",
-        "image": "PLAN- Desert Vase Collection 02.png",
+        "image": "PLAN: Desert Vase Collection 02.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -91481,12 +91481,12 @@
   {
     "id": "plan-desert-vase-collection-03",
     "name": "PLAN: Desert Vase Collection 03",
-    "image": "PLAN- Desert Vase Collection 03.png",
+    "image": "PLAN: Desert Vase Collection 03.png",
     "variants": [
       {
         "id": "plan-desert-vase-collection-03",
         "name": "PLAN: Desert Vase Collection 03",
-        "image": "PLAN- Desert Vase Collection 03.png",
+        "image": "PLAN: Desert Vase Collection 03.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -91502,12 +91502,12 @@
   {
     "id": "plan-desert-vase-collection-04",
     "name": "PLAN: Desert Vase Collection 04",
-    "image": "PLAN- Desert Vase Collection 04.png",
+    "image": "PLAN: Desert Vase Collection 04.png",
     "variants": [
       {
         "id": "plan-desert-vase-collection-04",
         "name": "PLAN: Desert Vase Collection 04",
-        "image": "PLAN- Desert Vase Collection 04.png",
+        "image": "PLAN: Desert Vase Collection 04.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -91680,6 +91680,27 @@
         "cost": 50
       }
     ]
+  },
+  {
+    "id": "ceridwens-lyre",
+    "name": "Ceridwen's Lyre",
+    "image": "Ceridwen's Lyre.png",
+    "variants": [
+      {
+        "id": "ceridwens-lyre",
+        "name": "Ceridwen's Lyre",
+        "image": "Ceridwen's Lyre.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Ceridwen's_Lyre",
+    "weight": 5,
+    "itemType": "Basic Item",
+    "stackLimit": 1
   },
   {
     "id": "scarecrows-treasure-map-1",

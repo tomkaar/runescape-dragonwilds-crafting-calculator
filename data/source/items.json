@@ -25298,11 +25298,11 @@
     "json": {
       "description": "",
       "weight": "0",
-      "image": "[[File:PLAN- Desert Vase Collection 02.png|32px]]",
+      "image": "[[File:PLAN: Desert Vase Collection 02.png|32px]]",
       "name": "PLAN: Desert Vase Collection 02",
       "item_type": "Consumable",
       "stacklimit": "99",
-      "image_raw": "PLAN- Desert Vase Collection 02.png"
+      "image_raw": "PLAN: Desert Vase Collection 02.png"
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Desert Vase Collection 02"
@@ -25316,11 +25316,11 @@
     "json": {
       "description": "",
       "weight": "0",
-      "image": "[[File:PLAN- Desert Vase Collection 03.png|32px]]",
+      "image": "[[File:PLAN: Desert Vase Collection 03.png|32px]]",
       "name": "PLAN: Desert Vase Collection 03",
       "item_type": "Consumable",
       "stacklimit": "99",
-      "image_raw": "PLAN- Desert Vase Collection 03.png"
+      "image_raw": "PLAN: Desert Vase Collection 03.png"
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Desert Vase Collection 03"
@@ -25334,11 +25334,11 @@
     "json": {
       "description": "",
       "weight": "0",
-      "image": "[[File:PLAN- Desert Vase Collection 04.png|32px]]",
+      "image": "[[File:PLAN: Desert Vase Collection 04.png|32px]]",
       "name": "PLAN: Desert Vase Collection 04",
       "item_type": "Consumable",
       "stacklimit": "99",
-      "image_raw": "PLAN- Desert Vase Collection 04.png"
+      "image_raw": "PLAN: Desert Vase Collection 04.png"
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Desert Vase Collection 04"
@@ -25468,6 +25468,24 @@
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Dowdun Postbox"
+  },
+  {
+    "page_name": "Ceridwen's Lyre",
+    "item_stacklimit": 1,
+    "item_description": "A lyre attuned to the songstones and fairy rings of Disgleiried.",
+    "item_type": "Basic Item",
+    "item_name": "Ceridwen's Lyre",
+    "json": {
+      "description": "A lyre attuned to the songstones and fairy rings of Disgleiried.",
+      "weight": "5.0",
+      "image": "[[File:Ceridwen's Lyre.png|32px]]",
+      "name": "Ceridwen's Lyre",
+      "item_type": "Basic Item",
+      "stacklimit": "1",
+      "image_raw": "Ceridwen's Lyre.png"
+    },
+    "item_weight": 5,
+    "page_name_sub": "Ceridwen's Lyre"
   },
   {
     "page_name": "Scarecrow's Treasure Map 1",
@@ -26347,14 +26365,14 @@
   },
   {
     "page_name": "Super Focused Prayer Potion",
-    "item_stacklimit": 99,
+    "item_stacklimit": 50,
     "item_description": "PERK: Focused Prayer II<br><br>Grants a 30% XP BOOST for the PRAYER Skill",
     "item_type": "Potion",
     "item_name": "Super Focused Prayer Potion",
     "json": {
       "description": "PERK: Focused Prayer II<br><br>Grants a 30% XP BOOST for the PRAYER Skill",
       "duration": "600 seconds",
-      "stacklimit": "99",
+      "stacklimit": "50",
       "weight": "1.0",
       "image": "[[File:Super Focused Prayer Potion.png|32px]]",
       "name": "Super Focused Prayer Potion",
