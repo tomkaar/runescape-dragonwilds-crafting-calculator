@@ -27367,12 +27367,12 @@
     "page_name": "Light Dancer Robes",
     "item_description": "A fetching robes, styled after crystal-growing elves.",
     "item_type": "Magic Armour",
-    "item_name": "Light Dancer Robed",
+    "item_name": "Light Dancer Robes",
     "json": {
       "description": "A fetching robes, styled after crystal-growing elves.",
       "weight": "8.0",
       "image": "[[File:Light Dancer Robes.png|32px]]",
-      "name": "Light Dancer Robed",
+      "name": "Light Dancer Robes",
       "item_type": "Magic Armour",
       "image_raw": "Light Dancer Robes.png"
     },

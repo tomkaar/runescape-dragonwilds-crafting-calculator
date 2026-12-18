@@ -73914,9 +73914,7 @@
         "variantName": null,
         "recipe": {
           "id": "e7cad68dd7ef",
-          "facilities": [
-            "Crafting Table"
-          ],
+          "facilities": [],
           "materials": [
             {
               "itemId": "irit",
@@ -73941,9 +73939,7 @@
     "skills": [
       "Artisan"
     ],
-    "facilities": [
-      "Crafting Table"
-    ],
+    "facilities": [],
     "wikiLink": "Aromatic_Incense_Sticks",
     "weight": 0.2,
     "itemType": "Processed Material",

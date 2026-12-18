@@ -98251,7 +98251,6 @@
       "Artisan"
     ],
     "json": {
-      "facility": "Crafting Table",
       "materials": [
         {
           "quantity": "3",
@@ -98289,7 +98288,7 @@
       }
     },
     "uses_facility": [
-      "Crafting Table"
+      ""
     ],
     "output": [
       "Aromatic Incense Sticks"
