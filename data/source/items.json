@@ -27037,11 +27037,11 @@
   },
   {
     "page_name": "Disgleiried Dagger",
-    "item_description": "A. elegant dagger, in the style of Disgleiried elves",
+    "item_description": "An elegant dagger, in the style of Disgleiried elves",
     "item_type": "Melee Weapon",
     "item_name": "Disgleiried Dagger",
     "json": {
-      "description": "A. elegant dagger, in the style of Disgleiried elves",
+      "description": "An elegant dagger, in the style of Disgleiried elves",
       "weight": "5",
       "image": "[[File:Disgleiried Dagger.png|32px]]",
       "name": "Disgleiried Dagger",
@@ -27103,11 +27103,11 @@
   },
   {
     "page_name": "Disgleiried Shortbow",
-    "item_description": "",
+    "item_description": "An elegant shortbow, in the style of Disgleiried elves.",
     "item_type": "Ranged Weapon",
     "item_name": "Disgleiried Shortbow",
     "json": {
-      "description": "",
+      "description": "An elegant shortbow, in the style of Disgleiried elves.",
       "weight": "10.0",
       "image": "[[File:Disgleiried Shortbow.png|32px]]",
       "name": "Disgleiried Shortbow",
@@ -27233,12 +27233,12 @@
     "page_name": "Stoic Sentry Platelegs",
     "item_description": "A robust platelegs, styled after the guards of Fynedfa.",
     "item_type": "Melee Armour",
-    "item_name": "Stoic Sentry PlateLegs",
+    "item_name": "Stoic Sentry Platelegs",
     "json": {
       "description": "A robust platelegs, styled after the guards of Fynedfa.",
       "weight": "12.0",
       "image": "[[File:Stoic Sentry Platelegs.png|32px]]",
-      "name": "Stoic Sentry PlateLegs",
+      "name": "Stoic Sentry Platelegs",
       "item_type": "Melee Armour",
       "image_raw": "Stoic Sentry Platelegs.png"
     },
@@ -27446,5 +27446,417 @@
     },
     "item_weight": 2,
     "page_name_sub": "Tome of Prayer - Vol 1"
+  },
+  {
+    "page_name": "Disgleiried Crossbow Limbs",
+    "item_description": "A pair of elven crossbow limbs. Essential for creating a Disgleiried crossbow.",
+    "item_type": "Component",
+    "item_name": "Disgleiried Crossbow Limbs",
+    "json": {
+      "description": "A pair of elven crossbow limbs. Essential for creating a Disgleiried crossbow.",
+      "weight": "4.5",
+      "image": "[[File:Disgleiried Crossbow Limbs.png|32px]]",
+      "name": "Disgleiried Crossbow Limbs",
+      "item_type": "Component",
+      "image_raw": "Disgleiried Crossbow Limbs.png"
+    },
+    "item_weight": 4.5,
+    "page_name_sub": "Disgleiried Crossbow Limbs"
+  },
+  {
+    "page_name": "Shimmering Sawdust",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Shimmering Sawdust",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Shimmering Sawdust.png|32px]]",
+      "name": "Shimmering Sawdust",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Shimmering Sawdust.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Shimmering Sawdust"
+  },
+  {
+    "page_name": "A Whispering Swatch",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Whispering Swatch",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Whispering Swatch.png|32px]]",
+      "name": "A Whispering Swatch",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Whispering Swatch.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Whispering Swatch"
+  },
+  {
+    "page_name": "A Cuff with Wanderlust",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Cuff with Wanderlust",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Cuff with Wanderlust.png|32px]]",
+      "name": "A Cuff with Wanderlust",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Cuff with Wanderlust.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Cuff with Wanderlust"
+  },
+  {
+    "page_name": "Stubbornly Stained Leather",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Stubbornly Stained Leather",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Stubbornly Stained Leather.png|32px]]",
+      "name": "Stubbornly Stained Leather",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Stubbornly Stained Leather.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Stubbornly Stained Leather"
+  },
+  {
+    "page_name": "Fabric Turning in the Air",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Fabric Turning in the Air",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Fabric Turning in the Air.png|32px]]",
+      "name": "Fabric Turning in the Air",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Fabric Turning in the Air.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Fabric Turning in the Air"
+  },
+  {
+    "page_name": "The Forever Rolling Button",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "The Forever Rolling Button",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:The Forever Rolling Button.png|32px]]",
+      "name": "The Forever Rolling Button",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "The Forever Rolling Button.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "The Forever Rolling Button"
+  },
+  {
+    "page_name": "Robust Stitches and Hems",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Robust Stitches and Hems",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Robust Stitches and Hems.png|32px]]",
+      "name": "Robust Stitches and Hems",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Robust Stitches and Hems.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Robust Stitches and Hems"
+  },
+  {
+    "page_name": "Cloth Dancing Between Your Fingers",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Cloth Dancing Between Your Fingers",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Cloth Dancing Between Your Fingers.png|32px]]",
+      "name": "Cloth Dancing Between Your Fingers",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Cloth Dancing Between Your Fingers.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Cloth Dancing Between Your Fingers"
+  },
+  {
+    "page_name": "An Unseemly Seam",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "An Unseemly Seam",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:An Unseemly Seam.png|32px]]",
+      "name": "An Unseemly Seam",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "An Unseemly Seam.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "An Unseemly Seam"
+  },
+  {
+    "page_name": "A Patch with Seren's Likeness",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Patch with Seren&#39;s Likeness",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Patch with Seren&#39;s Likeness.png|32px]]",
+      "name": "A Patch with Seren&#39;s Likeness",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Patch with Seren&#39;s Likeness.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Patch with Seren's Likeness"
+  },
+  {
+    "page_name": "Notches from a Killer's Hilt",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Notches from a Killer&#39;s Hilt",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Notches from a Killer&#39;s Hilt.png|32px]]",
+      "name": "Notches from a Killer&#39;s Hilt",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Notches from a Killer&#39;s Hilt.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Notches from a Killer's Hilt"
+  },
+  {
+    "page_name": "Barest Whisper of a Pommel",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Barest Whisper of a Pommel",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Barest Whisper of a Pommel.png|32px]]",
+      "name": "Barest Whisper of a Pommel",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Barest Whisper of a Pommel.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Barest Whisper of a Pommel"
+  },
+  {
+    "page_name": "A Sense of Weight",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Sense of Weight",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Sense of Weight.png|32px]]",
+      "name": "A Sense of Weight",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Sense of Weight.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Sense of Weight"
+  },
+  {
+    "page_name": "Not Quite a Warhammer",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Not Quite a Warhammer",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Not Quite a Warhammer.png|32px]]",
+      "name": "Not Quite a Warhammer",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Not Quite a Warhammer.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Not Quite a Warhammer"
+  },
+  {
+    "page_name": "A Scrap Conveying Elegance",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Scrap Conveying Elegance",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Scrap Conveying Elegance.png|32px]]",
+      "name": "A Scrap Conveying Elegance",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Scrap Conveying Elegance.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Scrap Conveying Elegance"
+  },
+  {
+    "page_name": "A Dappling of Garou Blood",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Dappling of Garou Blood",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Dappling of Garou Blood.png|32px]]",
+      "name": "A Dappling of Garou Blood",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Dappling of Garou Blood.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Dappling of Garou Blood"
+  },
+  {
+    "page_name": "A Flash of Brilliance",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Flash of Brilliance",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Flash of Brilliance.png|32px]]",
+      "name": "A Flash of Brilliance",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Flash of Brilliance.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Flash of Brilliance"
+  },
+  {
+    "page_name": "A Mirrored Shieldback",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Mirrored Shieldback",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Mirrored Shieldback.png|32px]]",
+      "name": "A Mirrored Shieldback",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Mirrored Shieldback.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Mirrored Shieldback"
+  },
+  {
+    "page_name": "The Sight of a Hawk",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "The Sight of a Hawk",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:The Sight of a Hawk.png|32px]]",
+      "name": "The Sight of a Hawk",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "The Sight of a Hawk.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "The Sight of a Hawk"
+  },
+  {
+    "page_name": "A Forestworn Staff Grip",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "A Forestworn Staff Grip",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:A Forestworn Staff Grip.png|32px]]",
+      "name": "A Forestworn Staff Grip",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "A Forestworn Staff Grip.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "A Forestworn Staff Grip"
+  },
+  {
+    "page_name": "Tumbledown Sword Hilt",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "Tumbledown Sword Hilt",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:Tumbledown Sword Hilt.png|32px]]",
+      "name": "Tumbledown Sword Hilt",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "Tumbledown Sword Hilt.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "Tumbledown Sword Hilt"
+  },
+  {
+    "page_name": "An Unwanted Splinter",
+    "item_stacklimit": 99,
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+    "item_type": "Vestige",
+    "item_name": "An Unwanted Splinter",
+    "json": {
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+      "weight": "0.0",
+      "image": "[[File:An Unwanted Splinter.png|32px]]",
+      "name": "An Unwanted Splinter",
+      "item_type": "Vestige",
+      "stacklimit": "99",
+      "image_raw": "An Unwanted Splinter.png"
+    },
+    "item_weight": 0,
+    "page_name_sub": "An Unwanted Splinter"
   }
 ]

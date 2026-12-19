@@ -98865,6 +98865,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "A Forestworn Staff Grip",
       "facility": "Mystic Forge",
       "materials": [
         {
@@ -98921,6 +98922,9 @@
     "uses_facility": [
       "Mystic Forge"
     ],
+    "uses_recipe": [
+      "A Forestworn Staff Grip"
+    ],
     "output": [
       "Disgleiried Staff"
     ]
@@ -98936,6 +98940,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "An Unwanted Splinter",
       "facility": "Mystic Forge",
       "materials": [
         {
@@ -98992,6 +98997,9 @@
     "uses_facility": [
       "Mystic Forge"
     ],
+    "uses_recipe": [
+      "An Unwanted Splinter"
+    ],
     "output": [
       "Disgleiried Wand"
     ]
@@ -99008,6 +99016,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "Notches from a Killer's Hilt",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -99072,6 +99081,9 @@
     "uses_facility": [
       "Blacksmith's Bench"
     ],
+    "uses_recipe": [
+      "Notches from a Killer's Hilt"
+    ],
     "output": [
       "Disgleiried Dagger"
     ]
@@ -99087,7 +99099,7 @@
       "Artisan"
     ],
     "json": {
-      "recipe": "Remnants of a Shattered Skull",
+      "recipe": "A Dappling of Garou Blood",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -99145,7 +99157,7 @@
       "Blacksmith's Bench"
     ],
     "uses_recipe": [
-      "Remnants of a Shattered Skull"
+      "A Dappling of Garou Blood"
     ],
     "output": [
       "Disgleiried Mace"
@@ -99162,7 +99174,7 @@
       "Artisan"
     ],
     "json": {
-      "recipe": "An Educational Blade",
+      "recipe": "Tumbledown Sword Hilt",
       "facility": "Crafting Table",
       "materials": [
         {
@@ -99220,7 +99232,7 @@
       "Crafting Table"
     ],
     "uses_recipe": [
-      "An Educational Blade"
+      "Tumbledown Sword Hilt"
     ],
     "output": [
       "Disgleiried Sword"
@@ -99237,7 +99249,7 @@
       "Artisan"
     ],
     "json": {
-      "recipe": "Serrated Claw",
+      "recipe": "A Flash of Brilliance",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -99295,7 +99307,7 @@
       "Blacksmith's Bench"
     ],
     "uses_recipe": [
-      "Serrated Claw"
+      "A Flash of Brilliance"
     ],
     "output": [
       "Disgleiried Scimitar"
@@ -99595,6 +99607,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "The Sight of a Hawk",
       "facility": "Fletching Bench",
       "materials": [
         {
@@ -99651,6 +99664,9 @@
     "uses_facility": [
       "Fletching Bench"
     ],
+    "uses_recipe": [
+      "The Sight of a Hawk"
+    ],
     "output": [
       "Disgleiried Shortbow"
     ]
@@ -99666,7 +99682,7 @@
       "Artisan"
     ],
     "json": {
-      "recipe": "A String of Sinew",
+      "recipe": "A Scrap Conveying Elegance",
       "facility": "Fletching Bench",
       "materials": [
         {
@@ -99724,7 +99740,7 @@
       "Fletching Bench"
     ],
     "uses_recipe": [
-      "A String of Sinew"
+      "A Scrap Conveying Elegance"
     ],
     "output": [
       "Disgleiried Longbow"
@@ -99821,6 +99837,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "Barest Whisper of a Pommel",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -99877,6 +99894,9 @@
     "uses_facility": [
       "Blacksmith's Bench"
     ],
+    "uses_recipe": [
+      "Barest Whisper of a Pommel"
+    ],
     "output": [
       "Disgleiried Greataxe"
     ]
@@ -99893,6 +99913,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "A Sense of Weight",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -99957,6 +99978,9 @@
     "uses_facility": [
       "Blacksmith's Bench"
     ],
+    "uses_recipe": [
+      "A Sense of Weight"
+    ],
     "output": [
       "Disgleiried Greatsword"
     ]
@@ -99972,6 +99996,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "Not Quite a Warhammer",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -100028,6 +100053,9 @@
     "uses_facility": [
       "Blacksmith's Bench"
     ],
+    "uses_recipe": [
+      "Not Quite a Warhammer"
+    ],
     "output": [
       "Disgleiried Warhammer"
     ]
@@ -100044,6 +100072,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "Robust Stitches and Hems",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100108,6 +100137,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "Robust Stitches and Hems"
+    ],
     "output": [
       "Stoic Sentry Helmet"
     ]
@@ -100124,6 +100156,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "Stubbornly Stained Leather",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100188,6 +100221,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "Stubbornly Stained Leather"
+    ],
     "output": [
       "Stoic Sentry Platebody"
     ]
@@ -100204,6 +100240,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "A Patch with Seren's Likeness",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100267,6 +100304,9 @@
     },
     "uses_facility": [
       "Armour Bench"
+    ],
+    "uses_recipe": [
+      "A Patch with Seren's Likeness"
     ],
     "output": [
       "Stoic Sentry Platelegs"
@@ -100523,6 +100563,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "The Forever Rolling Button",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100587,6 +100628,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "The Forever Rolling Button"
+    ],
     "output": [
       "Roving Scout Cowl"
     ]
@@ -100603,6 +100647,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "A Cuff with Wanderlust",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100622,10 +100667,10 @@
           "image": "[[File:Padded Cloth.png|30px|link=Padded Cloth]]"
         },
         {
-          "quantity": "04",
+          "quantity": "4",
           "name": "Snapdragon",
           "link": "Snapdragon",
-          "qty": "04",
+          "qty": "4",
           "item": "Snapdragon",
           "image": "[[File:Snapdragon.png|30px|link=Snapdragon]]"
         },
@@ -100638,10 +100683,10 @@
           "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
         },
         {
-          "quantity": "03",
+          "quantity": "3",
           "name": "Vault Shard",
           "link": "Vault Shard",
-          "qty": "03",
+          "qty": "3",
           "item": "Vault Shard",
           "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
         }
@@ -100667,6 +100712,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "A Cuff with Wanderlust"
+    ],
     "output": [
       "Roving Scout Body"
     ]
@@ -100683,6 +100731,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "An Unseemly Seam",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100702,10 +100751,10 @@
           "image": "[[File:Padded Cloth.png|30px|link=Padded Cloth]]"
         },
         {
-          "quantity": "04",
+          "quantity": "4",
           "name": "Snapdragon",
           "link": "Snapdragon",
-          "qty": "04",
+          "qty": "4",
           "item": "Snapdragon",
           "image": "[[File:Snapdragon.png|30px|link=Snapdragon]]"
         },
@@ -100718,10 +100767,10 @@
           "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
         },
         {
-          "quantity": "02",
+          "quantity": "2",
           "name": "Vault Shard",
           "link": "Vault Shard",
-          "qty": "02",
+          "qty": "2",
           "item": "Vault Shard",
           "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
         }
@@ -100747,6 +100796,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "An Unseemly Seam"
+    ],
     "output": [
       "Roving Scout Chaps"
     ]
@@ -100762,6 +100814,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "Fabric Turning in the Air",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100818,6 +100871,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "Fabric Turning in the Air"
+    ],
     "output": [
       "Light Dancer Hood"
     ]
@@ -100834,6 +100890,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "A Whispering Swatch",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100898,6 +100955,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "A Whispering Swatch"
+    ],
     "output": [
       "Light Dancer Robes"
     ]
@@ -100913,6 +100973,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "Cloth Dancing Between Your Fingers",
       "facility": "Armour Bench",
       "materials": [
         {
@@ -100969,6 +101030,9 @@
     "uses_facility": [
       "Armour Bench"
     ],
+    "uses_recipe": [
+      "Cloth Dancing Between Your Fingers"
+    ],
     "output": [
       "Light Dancer Legs"
     ]
@@ -100984,6 +101048,7 @@
       "Artisan"
     ],
     "json": {
+      "recipe": "A Mirrored Shieldback",
       "facility": "Blacksmith's Bench",
       "materials": [
         {
@@ -101039,6 +101104,9 @@
     },
     "uses_facility": [
       "Blacksmith's Bench"
+    ],
+    "uses_recipe": [
+      "A Mirrored Shieldback"
     ],
     "output": [
       "Disgleiried Shield"
@@ -101306,6 +101374,63 @@
     ],
     "output": [
       "Religious Rug - Guthix"
+    ]
+  },
+  {
+    "uses_material": [
+      "Iron Bar",
+      "Harmonised Crystal"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "recipe": "Shimmering Sawdust",
+      "facility": "Blacksmith's Bench",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Iron Bar",
+          "link": "Iron Bar",
+          "qty": "1",
+          "item": "Iron Bar",
+          "image": "[[File:Iron Bar.png|30px|link=Iron Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Harmonised Crystal",
+          "link": "Harmonised Crystal",
+          "qty": "2",
+          "item": "Harmonised Crystal",
+          "image": "[[File:Harmonised Crystal.png|30px|link=Harmonised Crystal]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "40"
+        }
+      ],
+      "outputs": [
+        "Disgleiried Crossbow Limbs"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Disgleiried Crossbow Limbs",
+        "link": "Disgleiried Crossbow Limbs",
+        "qty": 1,
+        "item": "Disgleiried Crossbow Limbs",
+        "image": "[[File:Disgleiried Crossbow Limbs.png|30px|link=Disgleiried Crossbow Limbs]]"
+      }
+    },
+    "uses_facility": [
+      "Blacksmith's Bench"
+    ],
+    "uses_recipe": [
+      "Shimmering Sawdust"
+    ],
+    "output": [
+      "Disgleiried Crossbow Limbs"
     ]
   }
 ]
