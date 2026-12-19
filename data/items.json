@@ -74304,7 +74304,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "A Forestworn Staff Grip"
+        ]
       }
     ],
     "skills": [
@@ -74358,7 +74360,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "An Unwanted Splinter"
+        ]
       }
     ],
     "skills": [
@@ -74416,7 +74420,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "Notches from a Killer's Hilt"
+        ]
       }
     ],
     "skills": [
@@ -74471,7 +74477,7 @@
           ]
         },
         "usesRecipe": [
-          "Remnants of a Shattered Skull"
+          "A Dappling of Garou Blood"
         ]
       }
     ],
@@ -74527,7 +74533,7 @@
           ]
         },
         "usesRecipe": [
-          "An Educational Blade"
+          "Tumbledown Sword Hilt"
         ]
       }
     ],
@@ -74584,7 +74590,7 @@
           ]
         },
         "usesRecipe": [
-          "Serrated Claw"
+          "A Flash of Brilliance"
         ]
       }
     ],
@@ -74867,7 +74873,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "The Sight of a Hawk"
+        ]
       }
     ],
     "skills": [
@@ -74922,7 +74930,7 @@
           ]
         },
         "usesRecipe": [
-          "A String of Sinew"
+          "A Scrap Conveying Elegance"
         ]
       }
     ],
@@ -75035,7 +75043,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "Barest Whisper of a Pommel"
+        ]
       }
     ],
     "skills": [
@@ -75093,7 +75103,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "A Sense of Weight"
+        ]
       }
     ],
     "skills": [
@@ -75147,7 +75159,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "Not Quite a Warhammer"
+        ]
       }
     ],
     "skills": [
@@ -75205,7 +75219,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "Robust Stitches and Hems"
+        ]
       }
     ],
     "skills": [
@@ -75263,7 +75279,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "Stubbornly Stained Leather"
+        ]
       }
     ],
     "skills": [
@@ -75321,7 +75339,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "A Patch with Seren's Likeness"
+        ]
       }
     ],
     "skills": [
@@ -75550,7 +75570,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "The Forever Rolling Button"
+        ]
       }
     ],
     "skills": [
@@ -75608,7 +75630,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "A Cuff with Wanderlust"
+        ]
       }
     ],
     "skills": [
@@ -75666,7 +75690,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "An Unseemly Seam"
+        ]
       }
     ],
     "skills": [
@@ -75720,7 +75746,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "Fabric Turning in the Air"
+        ]
       }
     ],
     "skills": [
@@ -75778,7 +75806,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "A Whispering Swatch"
+        ]
       }
     ],
     "skills": [
@@ -75832,7 +75862,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "Cloth Dancing Between Your Fingers"
+        ]
       }
     ],
     "skills": [
@@ -75886,7 +75918,9 @@
             }
           ]
         },
-        "usesRecipe": null
+        "usesRecipe": [
+          "A Mirrored Shieldback"
+        ]
       }
     ],
     "skills": [
@@ -76138,6 +76172,54 @@
       "Build Menu"
     ],
     "wikiLink": "Religious_Rug_-_Guthix"
+  },
+  {
+    "id": "disgleiried-crossbow-limbs",
+    "name": "Disgleiried Crossbow Limbs",
+    "image": "Disgleiried Crossbow Limbs.png",
+    "variants": [
+      {
+        "id": "0d2052de3515",
+        "name": "Disgleiried Crossbow Limbs",
+        "image": "Disgleiried Crossbow Limbs.png",
+        "variantName": null,
+        "recipe": {
+          "id": "11875a3e64b5",
+          "facilities": [
+            "Blacksmith's Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "harmonised-crystal",
+              "quantity": 2
+            },
+            {
+              "itemId": "iron-bar",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 40
+            }
+          ]
+        },
+        "usesRecipe": [
+          "Shimmering Sawdust"
+        ]
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Blacksmith's Bench"
+    ],
+    "wikiLink": "Disgleiried_Crossbow_Limbs",
+    "weight": 4.5,
+    "itemType": "Component"
   },
   {
     "id": "goblin-pack",
@@ -93147,5 +93229,621 @@
     "weight": 2,
     "itemType": "Tome",
     "stackLimit": 99
+  },
+  {
+    "id": "shimmering-sawdust",
+    "name": "Shimmering Sawdust",
+    "image": "Shimmering Sawdust.png",
+    "variants": [
+      {
+        "id": "shimmering-sawdust",
+        "name": "Shimmering Sawdust",
+        "image": "Shimmering Sawdust.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Shimmering_Sawdust",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "a-whispering-swatch",
+    "name": "A Whispering Swatch",
+    "image": "A Whispering Swatch.png",
+    "variants": [
+      {
+        "id": "a-whispering-swatch",
+        "name": "A Whispering Swatch",
+        "image": "A Whispering Swatch.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Whispering_Swatch",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 60
+      }
+    ]
+  },
+  {
+    "id": "a-cuff-with-wanderlust",
+    "name": "A Cuff with Wanderlust",
+    "image": "A Cuff with Wanderlust.png",
+    "variants": [
+      {
+        "id": "a-cuff-with-wanderlust",
+        "name": "A Cuff with Wanderlust",
+        "image": "A Cuff with Wanderlust.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Cuff_with_Wanderlust",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 60
+      }
+    ]
+  },
+  {
+    "id": "stubbornly-stained-leather",
+    "name": "Stubbornly Stained Leather",
+    "image": "Stubbornly Stained Leather.png",
+    "variants": [
+      {
+        "id": "stubbornly-stained-leather",
+        "name": "Stubbornly Stained Leather",
+        "image": "Stubbornly Stained Leather.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Stubbornly_Stained_Leather",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 60
+      }
+    ]
+  },
+  {
+    "id": "fabric-turning-in-the-air",
+    "name": "Fabric Turning in the Air",
+    "image": "Fabric Turning in the Air.png",
+    "variants": [
+      {
+        "id": "fabric-turning-in-the-air",
+        "name": "Fabric Turning in the Air",
+        "image": "Fabric Turning in the Air.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Fabric_Turning_in_the_Air",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "the-forever-rolling-button",
+    "name": "The Forever Rolling Button",
+    "image": "The Forever Rolling Button.png",
+    "variants": [
+      {
+        "id": "the-forever-rolling-button",
+        "name": "The Forever Rolling Button",
+        "image": "The Forever Rolling Button.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "The_Forever_Rolling_Button",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "robust-stitches-and-hems",
+    "name": "Robust Stitches and Hems",
+    "image": "Robust Stitches and Hems.png",
+    "variants": [
+      {
+        "id": "robust-stitches-and-hems",
+        "name": "Robust Stitches and Hems",
+        "image": "Robust Stitches and Hems.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Robust_Stitches_and_Hems",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "cloth-dancing-between-your-fingers",
+    "name": "Cloth Dancing Between Your Fingers",
+    "image": "Cloth Dancing Between Your Fingers.png",
+    "variants": [
+      {
+        "id": "cloth-dancing-between-your-fingers",
+        "name": "Cloth Dancing Between Your Fingers",
+        "image": "Cloth Dancing Between Your Fingers.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Cloth_Dancing_Between_Your_Fingers",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "an-unseemly-seam",
+    "name": "An Unseemly Seam",
+    "image": "An Unseemly Seam.png",
+    "variants": [
+      {
+        "id": "an-unseemly-seam",
+        "name": "An Unseemly Seam",
+        "image": "An Unseemly Seam.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "An_Unseemly_Seam",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "a-patch-with-serens-likeness",
+    "name": "A Patch with Seren's Likeness",
+    "image": "A Patch with Seren&#39;s Likeness.png",
+    "variants": [
+      {
+        "id": "a-patch-with-seren39s-likeness",
+        "name": "A Patch with Seren&#39;s Likeness",
+        "image": "A Patch with Seren&#39;s Likeness.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Patch_with_Seren's_Likeness",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "notches-from-a-killers-hilt",
+    "name": "Notches from a Killer's Hilt",
+    "image": "Notches from a Killer&#39;s Hilt.png",
+    "variants": [
+      {
+        "id": "notches-from-a-killer39s-hilt",
+        "name": "Notches from a Killer&#39;s Hilt",
+        "image": "Notches from a Killer&#39;s Hilt.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Notches_from_a_Killer's_Hilt",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "barest-whisper-of-a-pommel",
+    "name": "Barest Whisper of a Pommel",
+    "image": "Barest Whisper of a Pommel.png",
+    "variants": [
+      {
+        "id": "barest-whisper-of-a-pommel",
+        "name": "Barest Whisper of a Pommel",
+        "image": "Barest Whisper of a Pommel.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Barest_Whisper_of_a_Pommel",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "a-sense-of-weight",
+    "name": "A Sense of Weight",
+    "image": "A Sense of Weight.png",
+    "variants": [
+      {
+        "id": "a-sense-of-weight",
+        "name": "A Sense of Weight",
+        "image": "A Sense of Weight.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Sense_of_Weight",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "not-quite-a-warhammer",
+    "name": "Not Quite a Warhammer",
+    "image": "Not Quite a Warhammer.png",
+    "variants": [
+      {
+        "id": "not-quite-a-warhammer",
+        "name": "Not Quite a Warhammer",
+        "image": "Not Quite a Warhammer.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Not_Quite_a_Warhammer",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "a-scrap-conveying-elegance",
+    "name": "A Scrap Conveying Elegance",
+    "image": "A Scrap Conveying Elegance.png",
+    "variants": [
+      {
+        "id": "a-scrap-conveying-elegance",
+        "name": "A Scrap Conveying Elegance",
+        "image": "A Scrap Conveying Elegance.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Scrap_Conveying_Elegance",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "a-dappling-of-garou-blood",
+    "name": "A Dappling of Garou Blood",
+    "image": "A Dappling of Garou Blood.png",
+    "variants": [
+      {
+        "id": "a-dappling-of-garou-blood",
+        "name": "A Dappling of Garou Blood",
+        "image": "A Dappling of Garou Blood.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Dappling_of_Garou_Blood",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "a-flash-of-brilliance",
+    "name": "A Flash of Brilliance",
+    "image": "A Flash of Brilliance.png",
+    "variants": [
+      {
+        "id": "a-flash-of-brilliance",
+        "name": "A Flash of Brilliance",
+        "image": "A Flash of Brilliance.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Flash_of_Brilliance",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "a-mirrored-shieldback",
+    "name": "A Mirrored Shieldback",
+    "image": "A Mirrored Shieldback.png",
+    "variants": [
+      {
+        "id": "a-mirrored-shieldback",
+        "name": "A Mirrored Shieldback",
+        "image": "A Mirrored Shieldback.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Mirrored_Shieldback",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "the-sight-of-a-hawk",
+    "name": "The Sight of a Hawk",
+    "image": "The Sight of a Hawk.png",
+    "variants": [
+      {
+        "id": "the-sight-of-a-hawk",
+        "name": "The Sight of a Hawk",
+        "image": "The Sight of a Hawk.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "The_Sight_of_a_Hawk",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "a-forestworn-staff-grip",
+    "name": "A Forestworn Staff Grip",
+    "image": "A Forestworn Staff Grip.png",
+    "variants": [
+      {
+        "id": "a-forestworn-staff-grip",
+        "name": "A Forestworn Staff Grip",
+        "image": "A Forestworn Staff Grip.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "A_Forestworn_Staff_Grip",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 45
+      }
+    ]
+  },
+  {
+    "id": "tumbledown-sword-hilt",
+    "name": "Tumbledown Sword Hilt",
+    "image": "Tumbledown Sword Hilt.png",
+    "variants": [
+      {
+        "id": "tumbledown-sword-hilt",
+        "name": "Tumbledown Sword Hilt",
+        "image": "Tumbledown Sword Hilt.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "Tumbledown_Sword_Hilt",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
+  },
+  {
+    "id": "an-unwanted-splinter",
+    "name": "An Unwanted Splinter",
+    "image": "An Unwanted Splinter.png",
+    "variants": [
+      {
+        "id": "an-unwanted-splinter",
+        "name": "An Unwanted Splinter",
+        "image": "An Unwanted Splinter.png",
+        "variantName": null,
+        "recipe": null,
+        "usesRecipe": null
+      }
+    ],
+    "skills": [],
+    "facilities": [],
+    "wikiLink": "An_Unwanted_Splinter",
+    "weight": 0,
+    "itemType": "Vestige",
+    "stackLimit": 99,
+    "bought_by": [
+      {
+        "name": "Saer - Elven Crafter",
+        "currency": "Harmonised Crystal",
+        "cost": 30
+      }
+    ]
   }
 ]

@@ -3106,5 +3106,269 @@
       "Currency": "Penguin Coin",
       "Cost": 50
     }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":60}",
+    "sold_item": "A Whispering Swatch",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 60
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":60}",
+    "sold_item": "A Cuff with Wanderlust",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 60
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":60}",
+    "sold_item": "Stubbornly Stained Leather",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 60
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "Fabric Turning in the Air",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "The Forever Rolling Button",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "Robust Stitches and Hems",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "Cloth Dancing Between Your Fingers",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "An Unseemly Seam",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "A Patch with Seren's Likeness",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "Shimmering Sawdust",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "Notches from a Killer's Hilt",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "Barest Whisper of a Pommel",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "A Sense of Weight",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "Not Quite a Warhammer",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "A Scrap Conveying Elegance",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "A Dappling of Garou Blood",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "A Flash of Brilliance",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "A Mirrored Shieldback",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "The Sight of a Hawk",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":45}",
+    "sold_item": "A Forestworn Staff Grip",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 45
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "Tumbledown Sword Hilt",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
+  },
+  {
+    "page_name_sub": "Saer - Elven Crafter",
+    "sold_item_json": "{\"Mode\":\"buy\",\"Sold by\":\"Saer - Elven Crafter\",\"Currency\":\"Harmonised Crystal\",\"Cost\":30}",
+    "sold_item": "An Unwanted Splinter",
+    "page_name": "Saer - Elven Crafter",
+    "json": {
+      "Mode": "buy",
+      "Sold by": "Saer - Elven Crafter",
+      "Currency": "Harmonised Crystal",
+      "Cost": 30
+    }
   }
 ]
