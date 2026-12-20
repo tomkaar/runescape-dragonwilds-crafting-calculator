@@ -679,7 +679,7 @@
     "item_name": "Rune Essence",
     "json": {
       "description": "A mysterious porous rock used as a base for powerful runes.",
-      "weight": "0.2'\"`UNIQ--ref-00000002-QINU`\"'",
+      "weight": "0.2'\"`UNIQ--ref-00000000-QINU`\"'",
       "image": "[[File:Rune Essence.png|32px]]",
       "name": "Rune Essence",
       "item_type": "Basic Item",
@@ -22656,11 +22656,11 @@
   {
     "page_name": "Shred of Sunbleached Weave",
     "item_stacklimit": 99,
-    "item_description": "Perhaps you could learn from it",
+    "item_description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
     "item_type": "Vestige",
     "item_name": "Shred of Sunbleached Weave",
     "json": {
-      "description": "Perhaps you could learn from it",
+      "description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
       "weight": "0.0",
       "image": "[[File:Shred of Sunbleached Weave.png|32px]]",
       "name": "Shred of Sunbleached Weave",
