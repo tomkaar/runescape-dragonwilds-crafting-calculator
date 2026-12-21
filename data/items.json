@@ -88695,27 +88695,6 @@
     "stackLimit": 50
   },
   {
-    "id": "icthlarian-fetish",
-    "name": "Icthlarian Fetish",
-    "image": "Icthlarian Fetish.png",
-    "variants": [
-      {
-        "id": "icthlarian-fetish",
-        "name": "Icthlarian Fetish",
-        "image": "Icthlarian Fetish.png",
-        "variantName": null,
-        "recipe": null,
-        "usesRecipe": null
-      }
-    ],
-    "skills": [],
-    "facilities": [],
-    "wikiLink": "Icthlarian_Fetish",
-    "weight": 0,
-    "itemType": "Vestige",
-    "stackLimit": 99
-  },
-  {
     "id": "crucible-engram-of-betrayal",
     "name": "Crucible Engram of Betrayal",
     "image": "Crucible Engram of Betrayal.png",
