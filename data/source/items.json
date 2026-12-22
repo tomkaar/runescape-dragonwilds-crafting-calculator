@@ -17339,11 +17339,11 @@
   {
     "page_name": "MOUNT: Magic Carpet",
     "item_stacklimit": 50,
-    "item_description": "",
+    "item_description": "A carpet, woven from enchanted thread. Summon it to carry you across the desert. Unlike terrorbirds, the carpet will glide smoothly across the desert, showing you a whole new world of sandy sights.",
     "item_type": "Basic Item",
     "item_name": "MOUNT: Magic Carpet",
     "json": {
-      "description": "",
+      "description": "A carpet, woven from enchanted thread. Summon it to carry you across the desert. Unlike terrorbirds, the carpet will glide smoothly across the desert, showing you a whole new world of sandy sights.",
       "weight": "0.0",
       "image": "[[File:Magic Carpet.png|32px]]",
       "name": "MOUNT: Magic Carpet",
@@ -22159,8 +22159,10 @@
     "item_type": "Resource",
     "item_name": "Avantoe",
     "json": {
+      "compostable": "[[Super Compost Bin]]",
       "description": "Can be used for potions.",
       "weight": "0.1",
+      "compostvalue": "10",
       "image": "[[File:Avantoe.png|32px]]",
       "name": "Avantoe",
       "item_type": "Resource",
@@ -26142,11 +26144,11 @@
   {
     "page_name": "Titan Bones",
     "item_stacklimit": 99,
-    "item_description": "Massive bones from a creature of immense strength",
+    "item_description": "Massive bones from a creature of immense strength.",
     "item_type": "Basic Item",
     "item_name": "Titan Bones",
     "json": {
-      "description": "Massive bones from a creature of immense strength",
+      "description": "Massive bones from a creature of immense strength.",
       "weight": "2",
       "bonestopeaches": false,
       "image": "[[File:Titan Bones.png|32px]]",
