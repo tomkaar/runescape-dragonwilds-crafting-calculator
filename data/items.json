@@ -35104,6 +35104,27 @@
         "usesRecipe": null
       },
       {
+        "id": "5fe81c912f87",
+        "name": "Super Compost",
+        "image": "Super Compost.png",
+        "variantName": null,
+        "recipe": {
+          "id": "9214bd78a424",
+          "facilities": [
+            "Super Compost Bin"
+          ],
+          "materials": [
+            {
+              "itemId": "avantoe",
+              "quantity": 1
+            }
+          ],
+          "quantity": 10,
+          "skills": []
+        },
+        "usesRecipe": null
+      },
+      {
         "id": "2ff61b17c42d",
         "name": "Super Compost",
         "image": "Super Compost.png",
@@ -58786,9 +58807,7 @@
             }
           ]
         },
-        "usesRecipe": [
-          "Ornate Golden Scarab"
-        ]
+        "usesRecipe": null
       }
     ],
     "skills": [
@@ -62965,22 +62984,18 @@
     "image": "Super Focused Attack Potion.png",
     "variants": [
       {
-        "id": "8e9ce735db98",
+        "id": "72d714f489fb",
         "name": "Super Focused Attack Potion",
         "image": "Super Focused Attack Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "bf3afa11cff2",
+          "id": "55b6bfb8c547",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-attack-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],
@@ -63012,22 +63027,18 @@
     "image": "Super Focused Construction Potion.png",
     "variants": [
       {
-        "id": "67344d6c59e8",
+        "id": "a6f4f72b054c",
         "name": "Super Focused Construction Potion",
         "image": "Super Focused Construction Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "90bf0d508eb6",
+          "id": "5dd0a6e88985",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-construction-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],
@@ -63059,22 +63070,18 @@
     "image": "Super Focused Cooking Potion.png",
     "variants": [
       {
-        "id": "be4817f2152c",
+        "id": "00058aeeca66",
         "name": "Super Focused Cooking Potion",
         "image": "Super Focused Cooking Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "1933047e426e",
+          "id": "6d865c9c3069",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-cooking-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],
@@ -63106,22 +63113,18 @@
     "image": "Super Focused Farming Potion.png",
     "variants": [
       {
-        "id": "983345ade9be",
+        "id": "4ca183b32045",
         "name": "Super Focused Farming Potion",
         "image": "Super Focused Farming Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "161621bf33bb",
+          "id": "8f5b7f36a5e8",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-farming-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],
@@ -63153,22 +63156,18 @@
     "image": "Super Focused Fishing Potion.png",
     "variants": [
       {
-        "id": "cab78513ffa5",
+        "id": "0233fb4e156e",
         "name": "Super Focused Fishing Potion",
         "image": "Super Focused Fishing Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "9f74f5a4237e",
+          "id": "e77840f91921",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-fishing-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],
@@ -63200,22 +63199,18 @@
     "image": "Super Focused Runecrafting Potion.png",
     "variants": [
       {
-        "id": "9e9e4c52bc37",
+        "id": "718d7b519823",
         "name": "Super Focused Runecrafting Potion",
         "image": "Super Focused Runecrafting Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "0c63a2e78983",
+          "id": "efddc777bf6f",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-runecrafting-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],
@@ -63247,22 +63242,18 @@
     "image": "Super Focused Woodcutting Potion.png",
     "variants": [
       {
-        "id": "0c7abf707596",
+        "id": "c88086b0f569",
         "name": "Super Focused Woodcutting Potion",
         "image": "Super Focused Woodcutting Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "836bf9e86f04",
+          "id": "4825ac1dbd77",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-woodcutting-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],
@@ -63849,22 +63840,18 @@
     "image": "Super Focused Agility Potion.png",
     "variants": [
       {
-        "id": "775b033d2560",
+        "id": "6c6fbb7ff5f3",
         "name": "Super Focused Agility Potion",
         "image": "Super Focused Agility Potion.png",
         "variantName": null,
         "recipe": {
-          "id": "8ea01f547788",
+          "id": "fbddf34adeda",
           "facilities": [
             "Imbuing Barrel"
           ],
           "materials": [
             {
               "itemId": "focused-agility-potion",
-              "quantity": 1
-            },
-            {
-              "itemId": "wild-anima",
               "quantity": 1
             }
           ],

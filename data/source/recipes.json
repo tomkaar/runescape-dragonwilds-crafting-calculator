@@ -67006,18 +67006,18 @@
           "image": "[[File:Irit.png|30px|link=Irit]]"
         },
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Grilled Trout",
           "link": "Grilled Trout",
-          "qty": 1,
+          "qty": "1",
           "item": "Grilled Trout",
           "image": "[[File:Grilled Trout.png|30px|link=Grilled Trout]]"
         },
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Glass Vessel",
           "link": "Glass Vessel",
-          "qty": 1,
+          "qty": "1",
           "item": "Glass Vessel",
           "image": "[[File:Glass Vessel.png|30px|link=Glass Vessel]]"
         }
@@ -67032,10 +67032,10 @@
         "Focused Fishing Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Focused Fishing Potion",
         "link": "Focused Fishing Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Focused Fishing Potion",
         "image": "[[File:Focused Fishing Potion.png|30px|link=Focused Fishing Potion]]"
       }
@@ -78131,7 +78131,6 @@
       "Artisan"
     ],
     "json": {
-      "recipe": "Ornate Golden Scarab",
       "facility": "Mystic Forge",
       "materials": [
         {
@@ -78195,9 +78194,6 @@
     },
     "uses_facility": [
       "Mystic Forge"
-    ],
-    "uses_recipe": [
-      "Ornate Golden Scarab"
     ],
     "output": [
       "Master's Staff"
@@ -83868,10 +83864,10 @@
           "image": "[[File:Antifire Potion.png|30px|link=Antifire Potion]]"
         },
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Wild Anima",
           "link": "Wild Anima",
-          "qty": 1,
+          "qty": "1",
           "item": "Wild Anima",
           "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
@@ -84088,8 +84084,7 @@
   },
   {
     "uses_material": [
-      "Focused Attack Potion",
-      "Wild Anima"
+      "Focused Attack Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -84098,20 +84093,12 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Attack Potion",
           "link": "Focused Attack Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Attack Potion",
           "image": "[[File:Focused Attack Potion.png|30px|link=Focused Attack Potion]]"
-        },
-        {
-          "quantity": 1,
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": 1,
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -84124,10 +84111,10 @@
         "Super Focused Attack Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Attack Potion",
         "link": "Super Focused Attack Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Attack Potion",
         "image": "[[File:Super Focused Attack Potion.png|30px|link=Super Focused Attack Potion]]"
       }
@@ -84141,8 +84128,7 @@
   },
   {
     "uses_material": [
-      "Focused Construction Potion",
-      "Wild Anima"
+      "Focused Construction Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -84151,20 +84137,12 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Construction Potion",
           "link": "Focused Construction Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Construction Potion",
           "image": "[[File:Focused Construction Potion.png|30px|link=Focused Construction Potion]]"
-        },
-        {
-          "quantity": 1,
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": 1,
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -84177,10 +84155,10 @@
         "Super Focused Construction Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Construction Potion",
         "link": "Super Focused Construction Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Construction Potion",
         "image": "[[File:Super Focused Construction Potion.png|30px|link=Super Focused Construction Potion]]"
       }
@@ -84194,8 +84172,7 @@
   },
   {
     "uses_material": [
-      "Focused Cooking Potion",
-      "Wild Anima"
+      "Focused Cooking Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -84204,20 +84181,12 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Cooking Potion",
           "link": "Focused Cooking Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Cooking Potion",
           "image": "[[File:Focused Cooking Potion.png|30px|link=Focused Cooking Potion]]"
-        },
-        {
-          "quantity": 1,
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": 1,
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -84230,10 +84199,10 @@
         "Super Focused Cooking Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Cooking Potion",
         "link": "Super Focused Cooking Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Cooking Potion",
         "image": "[[File:Super Focused Cooking Potion.png|30px|link=Super Focused Cooking Potion]]"
       }
@@ -84247,8 +84216,7 @@
   },
   {
     "uses_material": [
-      "Focused Farming Potion",
-      "Wild Anima"
+      "Focused Farming Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -84257,20 +84225,12 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Farming Potion",
           "link": "Focused Farming Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Farming Potion",
           "image": "[[File:Focused Farming Potion.png|30px|link=Focused Farming Potion]]"
-        },
-        {
-          "quantity": 1,
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": 1,
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -84283,10 +84243,10 @@
         "Super Focused Farming Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Farming Potion",
         "link": "Super Focused Farming Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Farming Potion",
         "image": "[[File:Super Focused Farming Potion.png|30px|link=Super Focused Farming Potion]]"
       }
@@ -84300,8 +84260,7 @@
   },
   {
     "uses_material": [
-      "Focused Fishing Potion",
-      "Wild Anima"
+      "Focused Fishing Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -84310,20 +84269,12 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Fishing Potion",
           "link": "Focused Fishing Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Fishing Potion",
           "image": "[[File:Focused Fishing Potion.png|30px|link=Focused Fishing Potion]]"
-        },
-        {
-          "quantity": 1,
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": 1,
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -84336,10 +84287,10 @@
         "Super Focused Fishing Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Fishing Potion",
         "link": "Super Focused Fishing Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Fishing Potion",
         "image": "[[File:Super Focused Fishing Potion.png|30px|link=Super Focused Fishing Potion]]"
       }
@@ -84353,8 +84304,7 @@
   },
   {
     "uses_material": [
-      "Focused Runecrafting Potion",
-      "Wild Anima"
+      "Focused Runecrafting Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -84363,20 +84313,12 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Runecrafting Potion",
           "link": "Focused Runecrafting Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Runecrafting Potion",
           "image": "[[File:Focused Runecrafting Potion.png|30px|link=Focused Runecrafting Potion]]"
-        },
-        {
-          "quantity": 1,
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": 1,
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -84389,10 +84331,10 @@
         "Super Focused Runecrafting Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Runecrafting Potion",
         "link": "Super Focused Runecrafting Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Runecrafting Potion",
         "image": "[[File:Super Focused Runecrafting Potion.png|30px|link=Super Focused Runecrafting Potion]]"
       }
@@ -84406,8 +84348,7 @@
   },
   {
     "uses_material": [
-      "Focused Woodcutting Potion",
-      "Wild Anima"
+      "Focused Woodcutting Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -84416,20 +84357,12 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Woodcutting Potion",
           "link": "Focused Woodcutting Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Woodcutting Potion",
           "image": "[[File:Focused Woodcutting Potion.png|30px|link=Focused Woodcutting Potion]]"
-        },
-        {
-          "quantity": 1,
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": 1,
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -84442,10 +84375,10 @@
         "Super Focused Woodcutting Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Woodcutting Potion",
         "link": "Super Focused Woodcutting Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Woodcutting Potion",
         "image": "[[File:Super Focused Woodcutting Potion.png|30px|link=Super Focused Woodcutting Potion]]"
       }
@@ -85095,18 +85028,18 @@
           "image": "[[File:Glass Vessel.png|30px|link=Glass Vessel]]"
         },
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Avantoe",
           "link": "Avantoe",
-          "qty": 1,
+          "qty": "1",
           "item": "Avantoe",
           "image": "[[File:Avantoe.png|30px|link=Avantoe]]"
         },
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Gold Leaf",
           "link": "Gold Leaf",
-          "qty": 1,
+          "qty": "1",
           "item": "Gold Leaf",
           "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
         }
@@ -85138,8 +85071,7 @@
   },
   {
     "uses_material": [
-      "Focused Agility Potion",
-      "Wild Anima"
+      "Focused Agility Potion"
     ],
     "uses_skill": [
       "Artisan"
@@ -85154,14 +85086,6 @@
           "qty": "1",
           "item": "Focused Agility Potion",
           "image": "[[File:Focused Agility Potion.png|30px|link=Focused Agility Potion]]"
-        },
-        {
-          "quantity": "1",
-          "name": "Wild Anima",
-          "link": "Wild Anima",
-          "qty": "1",
-          "item": "Wild Anima",
-          "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
       ],
       "skills": [
@@ -85187,6 +85111,42 @@
     ],
     "output": [
       "Super Focused Agility Potion"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Super Compost Bin",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Avantoe",
+          "link": "Avantoe",
+          "qty": "1",
+          "image": "[[File:Avantoe.png|30px|link=Avantoe]]",
+          "item": "Avantoe"
+        }
+      ],
+      "skills": [],
+      "output": {
+        "quantity": "10",
+        "name": "Super Compost",
+        "link": "Super Compost",
+        "qty": "10",
+        "image": "[[File:Super Compost.png|30px|link=Super Compost]]",
+        "item": "Super Compost"
+      },
+      "outputs": [
+        "Super Compost"
+      ]
+    },
+    "uses_facility": [
+      "Super Compost Bin"
+    ],
+    "uses_material": [
+      "Avantoe"
+    ],
+    "output": [
+      "Super Compost"
     ]
   },
   {
@@ -98306,18 +98266,18 @@
       "facility": "Imbuing Barrel",
       "materials": [
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Focused Prayer Potion",
           "link": "Focused Prayer Potion",
-          "qty": 1,
+          "qty": "1",
           "item": "Focused Prayer Potion",
           "image": "[[File:Focused Prayer Potion.png|30px|link=Focused Prayer Potion]]"
         },
         {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Wild Anima",
           "link": "Wild Anima",
-          "qty": 1,
+          "qty": "1",
           "item": "Wild Anima",
           "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         }
@@ -98332,10 +98292,10 @@
         "Super Focused Prayer Potion"
       ],
       "output": {
-        "quantity": 1,
+        "quantity": "1",
         "name": "Super Focused Prayer Potion",
         "link": "Super Focused Prayer Potion",
-        "qty": 1,
+        "qty": "1",
         "item": "Super Focused Prayer Potion",
         "image": "[[File:Super Focused Prayer Potion.png|30px|link=Super Focused Prayer Potion]]"
       }
