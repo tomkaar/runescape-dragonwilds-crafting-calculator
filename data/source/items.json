@@ -17897,89 +17897,14 @@
   {
     "page_name": "Ascension Core",
     "item_stacklimit": 99,
-    "item_description": "Used to upgrade Masterwork Weapons and Vestiges from a lower Power level to Power Level 4.",
     "item_type": "Basic Material",
     "item_name": "Ascension Core",
     "json": {
-      "description": "Used to upgrade Masterwork Weapons and Vestiges from a lower Power level to Power Level 4.",
       "weight": "0.3",
-      "image": "[[File:Ascension Core (Power Level 4).png|32px]]",
+      "image": "",
       "name": "Ascension Core",
       "item_type": "Basic Material",
-      "stacklimit": "99",
-      "image_raw": "Ascension Core (Power Level 4).png"
-    },
-    "item_weight": 0.3,
-    "page_name_sub": "Ascension Core"
-  },
-  {
-    "page_name": "Ascension Core",
-    "item_stacklimit": 99,
-    "item_description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 4 to Power Level 5",
-    "item_type": "Basic Material",
-    "item_name": "Ascension Core",
-    "json": {
-      "description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 4 to Power Level 5",
-      "weight": "0.3",
-      "image": "[[File:Ascension Core (Power Level 5).png|32px]]",
-      "name": "Ascension Core",
-      "item_type": "Basic Material",
-      "stacklimit": "99",
-      "image_raw": "Ascension Core (Power Level 5).png"
-    },
-    "item_weight": 0.3,
-    "page_name_sub": "Ascension Core"
-  },
-  {
-    "page_name": "Ascension Core",
-    "item_stacklimit": 99,
-    "item_description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 5 to Power Level 6",
-    "item_type": "Basic Material",
-    "item_name": "Ascension Core",
-    "json": {
-      "description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 5 to Power Level 6",
-      "weight": "0.3",
-      "image": "[[File:Ascension Core (Power Level 6).png|32px]]",
-      "name": "Ascension Core",
-      "item_type": "Basic Material",
-      "stacklimit": "99",
-      "image_raw": "Ascension Core (Power Level 6).png"
-    },
-    "item_weight": 0.3,
-    "page_name_sub": "Ascension Core"
-  },
-  {
-    "page_name": "Ascension Core",
-    "item_stacklimit": 99,
-    "item_description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 6 to Power Level 7",
-    "item_type": "Basic Material",
-    "item_name": "Ascension Core",
-    "json": {
-      "description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 6 to Power Level 7",
-      "weight": "0.3",
-      "image": "[[File:Ascension Core (Power Level 7).png|32px]]",
-      "name": "Ascension Core",
-      "item_type": "Basic Material",
-      "stacklimit": "99",
-      "image_raw": "Ascension Core (Power Level 7).png"
-    },
-    "item_weight": 0.3,
-    "page_name_sub": "Ascension Core"
-  },
-  {
-    "page_name": "Ascension Core",
-    "item_stacklimit": 99,
-    "item_description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 7 to Power Level 8",
-    "item_type": "Basic Material",
-    "item_name": "Ascension Core",
-    "json": {
-      "description": "Used to upgrade Masterwork Weapons and Vestiges from Power Level 7 to Power Level 8",
-      "weight": "0.3",
-      "image": "[[File:Ascension Core (Power Level 8).png|32px]]",
-      "name": "Ascension Core",
-      "item_type": "Basic Material",
-      "stacklimit": "99",
-      "image_raw": "Ascension Core (Power Level 8).png"
+      "stacklimit": "99"
     },
     "item_weight": 0.3,
     "page_name_sub": "Ascension Core"
@@ -25725,7 +25650,7 @@
     "item_name": "Dragon Bones",
     "json": {
       "description": "Large, sturdy bones from a mighty dragon.",
-      "weight": "2",
+      "weight": "2.0",
       "bonestopeaches": false,
       "image": "[[File:Dragon Bones.png|32px]]",
       "name": "Dragon Bones",
