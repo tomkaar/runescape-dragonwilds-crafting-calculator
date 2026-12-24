@@ -12177,11 +12177,11 @@
   {
     "page_name": "Zamorakian Mage Pack",
     "item_stacklimit": 99,
-    "item_description": "",
+    "item_description": "A sack holding the personal effects of a Zamorakian.",
     "item_type": "Container",
     "item_name": "Zamorakian Mage Pack",
     "json": {
-      "description": "",
+      "description": "A sack holding the personal effects of a Zamorakian.",
       "weight": "1.0",
       "image": "[[File:Zamorakian Mage Pack.png|32px]]",
       "name": "Zamorakian Mage Pack",
