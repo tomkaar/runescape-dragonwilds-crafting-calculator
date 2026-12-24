@@ -98478,7 +98478,7 @@
   {
     "uses_material": [
       "Granite",
-      "Gold Guthix"
+      "Gold Leaf"
     ],
     "uses_skill": [
       "Construction"
@@ -98496,11 +98496,11 @@
         },
         {
           "quantity": "5",
-          "name": "Gold Guthix",
-          "link": "Gold Guthix",
+          "name": "Gold Leaf",
+          "link": "Gold Leaf",
           "qty": "5",
-          "item": "Gold Guthix",
-          "image": "[[File:Gold Guthix.png|30px|link=Gold Guthix]]"
+          "item": "Gold Leaf",
+          "image": "[[File:Gold Leaf.png|30px|link=Gold Leaf]]"
         }
       ],
       "skills": [

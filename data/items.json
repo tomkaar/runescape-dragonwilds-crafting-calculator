@@ -74124,18 +74124,18 @@
     "image": "God Statue - Guthix.png",
     "variants": [
       {
-        "id": "e404222f1e26",
+        "id": "62cd1df44b60",
         "name": "God Statue - Guthix",
         "image": "God Statue - Guthix.png",
         "variantName": null,
         "recipe": {
-          "id": "cd6727c4ec89",
+          "id": "786d96298135",
           "facilities": [
             "Build Menu"
           ],
           "materials": [
             {
-              "itemId": "gold-guthix",
+              "itemId": "gold-leaf",
               "quantity": 5
             },
             {
