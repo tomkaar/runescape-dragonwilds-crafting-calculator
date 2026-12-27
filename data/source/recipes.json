@@ -77858,8 +77858,7 @@
       "Scorch Leather",
       "Adamant Bar",
       "Refined Obsidian",
-      "Gypsum Wax",
-      "Garou Weave"
+      "Gypsum Wax"
     ],
     "uses_skill": [
       "Artisan"
@@ -77900,20 +77899,12 @@
           "image": "[[File:Refined Obsidian.png|30px|link=Refined Obsidian]]"
         },
         {
-          "quantity": "1",
+          "quantity": "2",
           "name": "Gypsum Wax",
           "link": "Gypsum Wax",
-          "qty": "1",
+          "qty": "2",
           "item": "Gypsum Wax",
           "image": "[[File:Gypsum Wax.png|30px|link=Gypsum Wax]]"
-        },
-        {
-          "quantity": "2",
-          "name": "Garou Weave",
-          "link": "Garou Weave",
-          "qty": "2",
-          "item": "Garou Weave",
-          "image": "[[File:Garou Weave.png|30px|link=Garou Weave]]"
         }
       ],
       "skills": [
@@ -77947,7 +77938,6 @@
       "Scorch Leather",
       "Adamant Bar",
       "Refined Obsidian",
-      "Gypsum Wax",
       "Garou Weave"
     ],
     "uses_skill": [
@@ -77989,18 +77979,10 @@
           "image": "[[File:Refined Obsidian.png|30px|link=Refined Obsidian]]"
         },
         {
-          "quantity": "3",
-          "name": "Gypsum Wax",
-          "link": "Gypsum Wax",
-          "qty": "3",
-          "item": "Gypsum Wax",
-          "image": "[[File:Gypsum Wax.png|30px|link=Gypsum Wax]]"
-        },
-        {
-          "quantity": "6",
+          "quantity": "12",
           "name": "Garou Weave",
           "link": "Garou Weave",
-          "qty": "6",
+          "qty": "12",
           "item": "Garou Weave",
           "image": "[[File:Garou Weave.png|30px|link=Garou Weave]]"
         }
@@ -78036,8 +78018,7 @@
       "Scorch Leather",
       "Adamant Bar",
       "Refined Obsidian",
-      "Gypsum Wax",
-      "Garou Weave"
+      "Gypsum Wax"
     ],
     "uses_skill": [
       "Artisan"
@@ -78078,20 +78059,12 @@
           "image": "[[File:Refined Obsidian.png|30px|link=Refined Obsidian]]"
         },
         {
-          "quantity": "2",
+          "quantity": "4",
           "name": "Gypsum Wax",
           "link": "Gypsum Wax",
-          "qty": "2",
+          "qty": "4",
           "item": "Gypsum Wax",
           "image": "[[File:Gypsum Wax.png|30px|link=Gypsum Wax]]"
-        },
-        {
-          "quantity": "4",
-          "name": "Garou Weave",
-          "link": "Garou Weave",
-          "qty": "4",
-          "item": "Garou Weave",
-          "image": "[[File:Garou Weave.png|30px|link=Garou Weave]]"
         }
       ],
       "skills": [
@@ -78397,7 +78370,6 @@
       "Artisan"
     ],
     "json": {
-      "recipe": "",
       "facility": "Mystic Forge",
       "materials": [
         {
@@ -78461,9 +78433,6 @@
     },
     "uses_facility": [
       "Mystic Forge"
-    ],
-    "uses_recipe": [
-      ""
     ],
     "output": [
       "Pharaoh's Sceptre"

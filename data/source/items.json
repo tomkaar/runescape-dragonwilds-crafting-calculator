@@ -19175,7 +19175,7 @@
     "item_name": "Pharaoh's Sceptre",
     "json": {
       "description": "This ancient and powerful weapon lets the wielder channel its sovereign authority into mind-controlling powers.",
-      "weight": "15",
+      "weight": "15.0",
       "image": "[[File:Pharaoh's Sceptre (Journal).png|32px]]",
       "name": "Pharaoh's Sceptre",
       "item_type": "Magic Weapon",
