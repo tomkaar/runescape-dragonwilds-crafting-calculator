@@ -58582,12 +58582,12 @@
     "image": "Infinity Robe Hat.png",
     "variants": [
       {
-        "id": "5581db1a0fe4",
+        "id": "609aecaca71b",
         "name": "Infinity Robe Hat",
         "image": "Infinity Robe Hat.png",
         "variantName": null,
         "recipe": {
-          "id": "dbe163ee6fa1",
+          "id": "194b6467c5aa",
           "facilities": [
             "Armour Bench"
           ],
@@ -58597,12 +58597,8 @@
               "quantity": 1
             },
             {
-              "itemId": "garou-weave",
-              "quantity": 2
-            },
-            {
               "itemId": "gypsum-wax",
-              "quantity": 1
+              "quantity": 2
             },
             {
               "itemId": "infinity-cloth",
@@ -58644,12 +58640,12 @@
     "image": "Infinity Robe Body.png",
     "variants": [
       {
-        "id": "3b1dc024b029",
+        "id": "e52e444ac659",
         "name": "Infinity Robe Body",
         "image": "Infinity Robe Body.png",
         "variantName": null,
         "recipe": {
-          "id": "2bfeb3881bf5",
+          "id": "8a372d84437e",
           "facilities": [
             "Armour Bench"
           ],
@@ -58660,11 +58656,7 @@
             },
             {
               "itemId": "garou-weave",
-              "quantity": 6
-            },
-            {
-              "itemId": "gypsum-wax",
-              "quantity": 3
+              "quantity": 12
             },
             {
               "itemId": "infinity-cloth",
@@ -58706,12 +58698,12 @@
     "image": "Infinity Robe Legs.png",
     "variants": [
       {
-        "id": "2e35cbe854d7",
+        "id": "3e50c57b30e4",
         "name": "Infinity Robe Legs",
         "image": "Infinity Robe Legs.png",
         "variantName": null,
         "recipe": {
-          "id": "479015e89500",
+          "id": "05816ca1fed2",
           "facilities": [
             "Armour Bench"
           ],
@@ -58721,12 +58713,8 @@
               "quantity": 2
             },
             {
-              "itemId": "garou-weave",
-              "quantity": 4
-            },
-            {
               "itemId": "gypsum-wax",
-              "quantity": 2
+              "quantity": 4
             },
             {
               "itemId": "infinity-cloth",
@@ -58963,9 +58951,7 @@
             }
           ]
         },
-        "usesRecipe": [
-          ""
-        ]
+        "usesRecipe": null
       }
     ],
     "skills": [
@@ -93216,7 +93202,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93244,7 +93230,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93272,7 +93258,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93300,7 +93286,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93328,7 +93314,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93356,7 +93342,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93384,7 +93370,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93412,7 +93398,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93440,7 +93426,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93468,7 +93454,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93496,7 +93482,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93524,7 +93510,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93552,7 +93538,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93580,7 +93566,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93608,7 +93594,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93636,7 +93622,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93664,7 +93650,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93692,7 +93678,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93720,7 +93706,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93748,7 +93734,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93776,7 +93762,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
@@ -93804,7 +93790,7 @@
     "weight": 0,
     "itemType": "Vestige",
     "stackLimit": 99,
-    "bought_by": [
+    "sold_by": [
       {
         "name": "Saer - Elven Crafter",
         "currency": "Harmonised Crystal",
