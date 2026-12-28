@@ -55768,18 +55768,18 @@
         "usesRecipe": null
       },
       {
-        "id": "836408212346",
+        "id": "949f0ee13563",
         "name": "Ascension Core",
         "image": "Ascension Core (Power Level 8).png",
         "variantName": "Power Level 8",
         "recipe": {
-          "id": "3e810d9e51e9",
+          "id": "7cfb55bbce38",
           "facilities": [
             "Mystic Forge"
           ],
           "materials": [
             {
-              "itemId": "ascension-shard-power-level-7",
+              "itemId": "ascension-shard-power-level-8",
               "quantity": 99
             },
             {
