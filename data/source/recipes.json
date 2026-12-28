@@ -74757,7 +74757,7 @@
   },
   {
     "uses_material": [
-      "Ascension Shard (Power Level 7)",
+      "Ascension Shard (Power Level 8)",
       "Rune Bar",
       "Black Dragon Leather",
       "Vis Cloth"
@@ -74770,11 +74770,11 @@
       "materials": [
         {
           "quantity": "99",
-          "name": "Ascension Shard (Power Level 7)",
-          "link": "Ascension Shard (Power Level 7)",
+          "name": "Ascension Shard (Power Level 8)",
+          "link": "Ascension Shard (Power Level 8)",
           "qty": "99",
-          "item": "Ascension Shard (Power Level 7)",
-          "image": "[[File:Ascension Shard (Power Level 7).png|30px|link=Ascension Shard (Power Level 7)]]"
+          "item": "Ascension Shard (Power Level 8)",
+          "image": "[[File:Ascension Shard (Power Level 8).png|30px|link=Ascension Shard (Power Level 8)]]"
         },
         {
           "quantity": "10",
