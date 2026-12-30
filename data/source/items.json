@@ -23898,10 +23898,10 @@
     "json": {
       "description": "A simple bronze helm that's seen more training grounds than battlefields.",
       "weight": "8.0",
-      "image": "[[File:Bronze Med Helm (Journal).png|32px]]",
+      "image": "[[File:Bronze Med Helm.png|32px]]",
       "name": "Bronze Med Helm",
       "item_type": "Melee Armour",
-      "image_raw": "Bronze Med Helm (Journal).png"
+      "image_raw": "Bronze Med Helm.png"
     },
     "item_weight": 8,
     "page_name_sub": "Bronze Med Helm"
@@ -27767,5 +27767,53 @@
     },
     "item_weight": 0,
     "page_name_sub": "An Unwanted Splinter"
+  },
+  {
+    "page_name": "Retro Bronze Full Helm",
+    "item_description": "A helmet forged from bronze.",
+    "item_type": "Melee Armour",
+    "item_name": "Retro Bronze Full Helm",
+    "json": {
+      "description": "A helmet forged from bronze.",
+      "weight": "8.0",
+      "image": "[[File:Retro Bronze Full Helm.png|32px]]",
+      "name": "Retro Bronze Full Helm",
+      "item_type": "Melee Armour",
+      "image_raw": "Retro Bronze Full Helm.png"
+    },
+    "item_weight": 8,
+    "page_name_sub": "Retro Bronze Full Helm"
+  },
+  {
+    "page_name": "Retro Bronze Platebody",
+    "item_description": "A heavy chestplate made from bronze.",
+    "item_type": "Melee Armour",
+    "item_name": "Retro Bronze Platebody",
+    "json": {
+      "description": "A heavy chestplate made from bronze.",
+      "weight": "16.0",
+      "image": "[[File:Retro Bronze Platebody.png|32px]]",
+      "name": "Retro Bronze Platebody",
+      "item_type": "Melee Armour",
+      "image_raw": "Retro Bronze Platebody.png"
+    },
+    "item_weight": 16,
+    "page_name_sub": "Retro Bronze Platebody"
+  },
+  {
+    "page_name": "Retro Bronze Platelegs",
+    "item_description": "Heavy platelegs made from bronze.",
+    "item_type": "Melee Armour",
+    "item_name": "Retro Bronze Platelegs",
+    "json": {
+      "description": "Heavy platelegs made from bronze.",
+      "weight": "12.0",
+      "image": "[[File:Retro Bronze Platelegs.png|32px]]",
+      "name": "Retro Bronze Platelegs",
+      "item_type": "Melee Armour",
+      "image_raw": "Retro Bronze Platelegs.png"
+    },
+    "item_weight": 12,
+    "page_name_sub": "Retro Bronze Platelegs"
   }
 ]
