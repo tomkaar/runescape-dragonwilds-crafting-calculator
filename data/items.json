@@ -7136,12 +7136,12 @@
     "image": "Anti-Dragon Shield.png",
     "variants": [
       {
-        "id": "e04d5537d6de",
+        "id": "4fde8e28e04f",
         "name": "Anti-Dragon Shield",
         "image": "Anti-Dragon Shield.png",
         "variantName": null,
         "recipe": {
-          "id": "fe116d86a929",
+          "id": "62d74b4b0fda",
           "facilities": [
             "Blacksmith's Bench"
           ],
@@ -7156,19 +7156,15 @@
             },
             {
               "itemId": "opal",
-              "quantity": 4
+              "quantity": 6
             },
             {
               "itemId": "vault-core",
               "quantity": 1
             },
             {
-              "itemId": "vault-shard",
-              "quantity": 8
-            },
-            {
               "itemId": "wild-anima",
-              "quantity": 4
+              "quantity": 6
             }
           ],
           "quantity": 1,
@@ -76193,6 +76189,156 @@
     "wikiLink": "Disgleiried_Crossbow_Limbs",
     "weight": 4.5,
     "itemType": "Component"
+  },
+  {
+    "id": "retro-bronze-full-helm",
+    "name": "Retro Bronze Full Helm",
+    "image": "Retro Bronze Full Helm.png",
+    "variants": [
+      {
+        "id": "a16c0a8f64b8",
+        "name": "Retro Bronze Full Helm",
+        "image": "Retro Bronze Full Helm.png",
+        "variantName": null,
+        "recipe": {
+          "id": "859b429dc6d7",
+          "facilities": [
+            "Armour Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "bronze-bar",
+              "quantity": 4
+            },
+            {
+              "itemId": "hard-leather",
+              "quantity": 2
+            },
+            {
+              "itemId": "wool-thread",
+              "quantity": 1
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 60
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Armour Bench"
+    ],
+    "wikiLink": "Retro_Bronze_Full_Helm",
+    "weight": 8,
+    "itemType": "Melee Armour"
+  },
+  {
+    "id": "retro-bronze-platebody",
+    "name": "Retro Bronze Platebody",
+    "image": "Retro Bronze Platebody.png",
+    "variants": [
+      {
+        "id": "cac386e77f80",
+        "name": "Retro Bronze Platebody",
+        "image": "Retro Bronze Platebody.png",
+        "variantName": null,
+        "recipe": {
+          "id": "d969ee8a5420",
+          "facilities": [
+            "Armour Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "bronze-bar",
+              "quantity": 10
+            },
+            {
+              "itemId": "hard-leather",
+              "quantity": 4
+            },
+            {
+              "itemId": "wool-thread",
+              "quantity": 2
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 60
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Armour Bench"
+    ],
+    "wikiLink": "Retro_Bronze_Platebody",
+    "weight": 16,
+    "itemType": "Melee Armour"
+  },
+  {
+    "id": "retro-bronze-platelegs",
+    "name": "Retro Bronze Platelegs",
+    "image": "Retro Bronze Platelegs.png",
+    "variants": [
+      {
+        "id": "9d9a295fc512",
+        "name": "Retro Bronze Platelegs",
+        "image": "Retro Bronze Platelegs.png",
+        "variantName": null,
+        "recipe": {
+          "id": "b0e04494f8e3",
+          "facilities": [
+            "Armour Bench"
+          ],
+          "materials": [
+            {
+              "itemId": "bronze-bar",
+              "quantity": 6
+            },
+            {
+              "itemId": "hard-leather",
+              "quantity": 2
+            },
+            {
+              "itemId": "wool-thread",
+              "quantity": 4
+            }
+          ],
+          "quantity": 1,
+          "skills": [
+            {
+              "name": "Artisan",
+              "experience": 60
+            }
+          ]
+        },
+        "usesRecipe": null
+      }
+    ],
+    "skills": [
+      "Artisan"
+    ],
+    "facilities": [
+      "Armour Bench"
+    ],
+    "wikiLink": "Retro_Bronze_Platelegs",
+    "weight": 12,
+    "itemType": "Melee Armour"
   },
   {
     "id": "goblin-pack",

@@ -7552,7 +7552,6 @@
       "Wild Anima",
       "Hard Leather",
       "Opal",
-      "Vault Shard",
       "Vault Core"
     ],
     "uses_skill": [
@@ -7570,10 +7569,10 @@
           "image": "[[File:Blightwood.png|30px|link=Blightwood]]"
         },
         {
-          "quantity": "4",
+          "quantity": "6",
           "name": "Wild Anima",
           "link": "Wild Anima",
-          "qty": "4",
+          "qty": "6",
           "item": "Wild Anima",
           "image": "[[File:Wild Anima.png|30px|link=Wild Anima]]"
         },
@@ -7586,26 +7585,18 @@
           "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
         },
         {
-          "quantity": "4",
+          "quantity": "6",
           "name": "Opal",
           "link": "Opal",
-          "qty": "4",
+          "qty": "6",
           "item": "Opal",
           "image": "[[File:Opal.png|30px|link=Opal]]"
         },
         {
-          "quantity": "8",
-          "name": "Vault Shard",
-          "link": "Vault Shard",
-          "qty": "8",
-          "item": "Vault Shard",
-          "image": "[[File:Vault Shard.png|30px|link=Vault Shard]]"
-        },
-        {
-          "quantity": 1,
+          "quantity": "1",
           "name": "Vault Core",
           "link": "Vault Core",
-          "qty": 1,
+          "qty": "1",
           "item": "Vault Core",
           "image": "[[File:Vault Core.png|30px|link=Vault Core]]"
         }
@@ -101360,6 +101351,192 @@
     ],
     "output": [
       "Disgleiried Crossbow Limbs"
+    ]
+  },
+  {
+    "uses_material": [
+      "Bronze Bar",
+      "Hard Leather",
+      "Wool Thread"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Armour Bench",
+      "materials": [
+        {
+          "quantity": "4",
+          "name": "Bronze Bar",
+          "link": "Bronze Bar",
+          "qty": "4",
+          "item": "Bronze Bar",
+          "image": "[[File:Bronze Bar.png|30px|link=Bronze Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "2",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "1",
+          "name": "Wool Thread",
+          "link": "Wool Thread",
+          "qty": "1",
+          "item": "Wool Thread",
+          "image": "[[File:Wool Thread.png|30px|link=Wool Thread]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "60"
+        }
+      ],
+      "outputs": [
+        "Retro Bronze Full Helm"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Retro Bronze Full Helm",
+        "link": "Retro Bronze Full Helm",
+        "qty": 1,
+        "item": "Retro Bronze Full Helm",
+        "image": "[[File:Retro Bronze Full Helm.png|30px|link=Retro Bronze Full Helm]]"
+      }
+    },
+    "uses_facility": [
+      "Armour Bench"
+    ],
+    "output": [
+      "Retro Bronze Full Helm"
+    ]
+  },
+  {
+    "uses_material": [
+      "Bronze Bar",
+      "Hard Leather",
+      "Wool Thread"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Armour Bench",
+      "materials": [
+        {
+          "quantity": "10",
+          "name": "Bronze Bar",
+          "link": "Bronze Bar",
+          "qty": "10",
+          "item": "Bronze Bar",
+          "image": "[[File:Bronze Bar.png|30px|link=Bronze Bar]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "4",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Wool Thread",
+          "link": "Wool Thread",
+          "qty": "2",
+          "item": "Wool Thread",
+          "image": "[[File:Wool Thread.png|30px|link=Wool Thread]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "60"
+        }
+      ],
+      "outputs": [
+        "Retro Bronze Platebody"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Retro Bronze Platebody",
+        "link": "Retro Bronze Platebody",
+        "qty": 1,
+        "item": "Retro Bronze Platebody",
+        "image": "[[File:Retro Bronze Platebody.png|30px|link=Retro Bronze Platebody]]"
+      }
+    },
+    "uses_facility": [
+      "Armour Bench"
+    ],
+    "output": [
+      "Retro Bronze Platebody"
+    ]
+  },
+  {
+    "uses_material": [
+      "Bronze Bar",
+      "Hard Leather",
+      "Wool Thread"
+    ],
+    "uses_skill": [
+      "Artisan"
+    ],
+    "json": {
+      "facility": "Armour Bench",
+      "materials": [
+        {
+          "quantity": "6",
+          "name": "Bronze Bar",
+          "link": "Bronze Bar",
+          "qty": "6",
+          "item": "Bronze Bar",
+          "image": "[[File:Bronze Bar.png|30px|link=Bronze Bar]]"
+        },
+        {
+          "quantity": "2",
+          "name": "Hard Leather",
+          "link": "Hard Leather",
+          "qty": "2",
+          "item": "Hard Leather",
+          "image": "[[File:Hard Leather.png|30px|link=Hard Leather]]"
+        },
+        {
+          "quantity": "4",
+          "name": "Wool Thread",
+          "link": "Wool Thread",
+          "qty": "4",
+          "item": "Wool Thread",
+          "image": "[[File:Wool Thread.png|30px|link=Wool Thread]]"
+        }
+      ],
+      "skills": [
+        {
+          "name": "Artisan",
+          "experience": "60"
+        }
+      ],
+      "outputs": [
+        "Retro Bronze Platelegs"
+      ],
+      "output": {
+        "quantity": 1,
+        "name": "Retro Bronze Platelegs",
+        "link": "Retro Bronze Platelegs",
+        "qty": 1,
+        "item": "Retro Bronze Platelegs",
+        "image": "[[File:Retro Bronze Platelegs.png|30px|link=Retro Bronze Platelegs]]"
+      }
+    },
+    "uses_facility": [
+      "Armour Bench"
+    ],
+    "output": [
+      "Retro Bronze Platelegs"
     ]
   }
 ]
