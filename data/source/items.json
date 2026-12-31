@@ -1655,22 +1655,22 @@
     "page_name_sub": "Iron Arrow"
   },
   {
-    "page_name": "Fang Arrow",
+    "page_name": "Bone Arrow",
     "item_stacklimit": 999,
-    "item_description": "Arrows with tips carved from animal fangs.",
+    "item_description": "Arrows with tips carved from bones.",
     "item_type": "Arrow",
-    "item_name": "Fang Arrow",
+    "item_name": "Bone Arrow",
     "json": {
-      "description": "Arrows with tips carved from animal fangs.",
+      "description": "Arrows with tips carved from bones.",
       "weight": "0.0",
-      "image": "[[File:Fang Arrow.png|32px]]",
-      "name": "Fang Arrow",
+      "image": "[[File:Bone Arrow.png|32px]]",
+      "name": "Bone Arrow",
       "item_type": "Arrow",
       "stacklimit": "999",
-      "image_raw": "Fang Arrow.png"
+      "image_raw": "Bone Arrow.png"
     },
     "item_weight": 0,
-    "page_name_sub": "Fang Arrow"
+    "page_name_sub": "Bone Arrow"
   },
   {
     "page_name": "Stone Arrow",
@@ -7003,22 +7003,22 @@
     "page_name_sub": "Iron Barbed Arrow"
   },
   {
-    "page_name": "Poisoned Fang Arrow",
+    "page_name": "Poisoned Bone Arrow",
     "item_stacklimit": 999,
-    "item_description": "Arrows with tips carved from animal fangs coated in weapon poison.",
+    "item_description": "Arrows with tips carved from bones coated in weapon poison.",
     "item_type": "Arrow",
-    "item_name": "Poisoned Fang Arrow",
+    "item_name": "Poisoned Bone Arrow",
     "json": {
-      "description": "Arrows with tips carved from animal fangs coated in weapon poison.",
+      "description": "Arrows with tips carved from bones coated in weapon poison.",
       "weight": "0.0",
       "image": "[[File:Poisoned Fang Arrow.png|32px]]",
-      "name": "Poisoned Fang Arrow",
+      "name": "Poisoned Bone Arrow",
       "item_type": "Arrow",
       "stacklimit": "999",
       "image_raw": "Poisoned Fang Arrow.png"
     },
     "item_weight": 0,
-    "page_name_sub": "Poisoned Fang Arrow"
+    "page_name_sub": "Poisoned Bone Arrow"
   },
   {
     "page_name": "Poisoned Bronze Arrow",

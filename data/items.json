@@ -5879,17 +5879,17 @@
     "stackLimit": 999
   },
   {
-    "id": "fang-arrow",
-    "name": "Fang Arrow",
-    "image": "Fang Arrow.png",
+    "id": "bone-arrow",
+    "name": "Bone Arrow",
+    "image": "Bone Arrow.png",
     "variants": [
       {
-        "id": "42741204b09c",
-        "name": "Fang Arrow",
-        "image": "Fang Arrow.png",
+        "id": "ed316d616d2a",
+        "name": "Bone Arrow",
+        "image": "Bone Arrow.png",
         "variantName": null,
         "recipe": {
-          "id": "0b515f1bc051",
+          "id": "3ec5ac4c8c53",
           "facilities": [
             "Crafting Table"
           ],
@@ -5924,7 +5924,7 @@
     "facilities": [
       "Crafting Table"
     ],
-    "wikiLink": "Fang_Arrow",
+    "wikiLink": "Bone_Arrow",
     "weight": 0,
     "itemType": "Arrow",
     "stackLimit": 999
@@ -30074,23 +30074,23 @@
     "stackLimit": 999
   },
   {
-    "id": "poisoned-fang-arrow",
-    "name": "Poisoned Fang Arrow",
-    "image": "Poisoned Fang Arrow.png",
+    "id": "poisoned-bone-arrow",
+    "name": "Poisoned Bone Arrow",
+    "image": "Poisoned Bone Arrow.png",
     "variants": [
       {
-        "id": "ec2140c78215",
-        "name": "Poisoned Fang Arrow",
-        "image": "Poisoned Fang Arrow.png",
+        "id": "fcdb680763ee",
+        "name": "Poisoned Bone Arrow",
+        "image": "Poisoned Bone Arrow.png",
         "variantName": null,
         "recipe": {
-          "id": "b31fdc186c92",
+          "id": "34f564756204",
           "facilities": [
             "Crafting Table"
           ],
           "materials": [
             {
-              "itemId": "fang-arrow",
+              "itemId": "bone-arrow",
               "quantity": 33
             },
             {
@@ -30115,7 +30115,7 @@
     "facilities": [
       "Crafting Table"
     ],
-    "wikiLink": "Poisoned_Fang_Arrow",
+    "wikiLink": "Poisoned_Bone_Arrow",
     "weight": 0,
     "itemType": "Arrow",
     "stackLimit": 999

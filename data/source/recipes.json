@@ -5847,22 +5847,22 @@
         }
       ],
       "outputs": [
-        "Fang Arrow"
+        "Bone Arrow"
       ],
       "output": {
         "quantity": "33",
-        "name": "Fang Arrow",
-        "link": "Fang Arrow",
+        "name": "Bone Arrow",
+        "link": "Bone Arrow",
         "qty": "33",
-        "item": "Fang Arrow",
-        "image": "[[File:Fang Arrow.png|30px|link=Fang Arrow]]"
+        "item": "Bone Arrow",
+        "image": "[[File:Bone Arrow.png|30px|link=Bone Arrow]]"
       }
     },
     "uses_facility": [
       "Crafting Table"
     ],
     "output": [
-      "Fang Arrow"
+      "Bone Arrow"
     ]
   },
   {
@@ -39227,7 +39227,7 @@
   },
   {
     "uses_material": [
-      "Fang Arrow",
+      "Bone Arrow",
       "Weapon Poison"
     ],
     "uses_skill": [
@@ -39238,11 +39238,11 @@
       "materials": [
         {
           "quantity": "33",
-          "name": "Fang Arrow",
-          "link": "Fang Arrow",
+          "name": "Bone Arrow",
+          "link": "Bone Arrow",
           "qty": "33",
-          "item": "Fang Arrow",
-          "image": "[[File:Fang Arrow.png|30px|link=Fang Arrow]]"
+          "item": "Bone Arrow",
+          "image": "[[File:Bone Arrow.png|30px|link=Bone Arrow]]"
         },
         {
           "quantity": "1",
@@ -39260,22 +39260,22 @@
         }
       ],
       "outputs": [
-        "Poisoned Fang Arrow"
+        "Poisoned Bone Arrow"
       ],
       "output": {
         "quantity": "33",
-        "name": "Poisoned Fang Arrow",
-        "link": "Poisoned Fang Arrow",
+        "name": "Poisoned Bone Arrow",
+        "link": "Poisoned Bone Arrow",
         "qty": "33",
-        "item": "Poisoned Fang Arrow",
-        "image": "[[File:Poisoned Fang Arrow.png|30px|link=Poisoned Fang Arrow]]"
+        "item": "Poisoned Bone Arrow",
+        "image": "[[File:Poisoned Bone Arrow.png|30px|link=Poisoned Bone Arrow]]"
       }
     },
     "uses_facility": [
       "Crafting Table"
     ],
     "output": [
-      "Poisoned Fang Arrow"
+      "Poisoned Bone Arrow"
     ]
   },
   {
