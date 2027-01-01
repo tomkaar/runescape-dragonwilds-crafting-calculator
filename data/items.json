@@ -73092,23 +73092,23 @@
     "image": "Symbol of Balance.png",
     "variants": [
       {
-        "id": "bb291e700a77",
+        "id": "62e429227cdb",
         "name": "Symbol of Balance",
         "image": "Symbol of Balance.png",
         "variantName": null,
         "recipe": {
-          "id": "eeb1e4c6ba97",
+          "id": "f63b8757e6be",
           "facilities": [
             "Jeweler's Bench"
           ],
           "materials": [
             {
               "itemId": "clay-mould",
-              "quantity": 2
+              "quantity": 1
             },
             {
               "itemId": "gold-bar",
-              "quantity": 2
+              "quantity": 1
             },
             {
               "itemId": "opal",
@@ -73116,7 +73116,7 @@
             },
             {
               "itemId": "silver-bar",
-              "quantity": 2
+              "quantity": 1
             },
             {
               "itemId": "vault-shard",
@@ -73495,7 +73495,9 @@
         "recipe": {
           "id": "53d78178b79c",
           "facilities": [
-            "Gilded Sanctifier"
+            "Gilded Holy Sanctifier",
+            "Gilded Sanctifier of Balance",
+            "Gilded Unholy Sanctifier"
           ],
           "materials": [
             {
@@ -73511,7 +73513,9 @@
     ],
     "skills": [],
     "facilities": [
-      "Gilded Sanctifier"
+      "Gilded Holy Sanctifier",
+      "Gilded Sanctifier of Balance",
+      "Gilded Unholy Sanctifier"
     ],
     "wikiLink": "Holy_Elixir",
     "weight": 1,
@@ -89199,12 +89203,12 @@
   {
     "id": "mirror-lens",
     "name": "Mirror Lens",
-    "image": null,
+    "image": "Mirror Lens.png",
     "variants": [
       {
         "id": "mirror-lens",
         "name": "Mirror Lens",
-        "image": null,
+        "image": "Mirror Lens.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -90244,12 +90248,12 @@
   {
     "id": "dragon-med-helm",
     "name": "Dragon Med Helm",
-    "image": "Dragon Med Helm (Journal).png",
+    "image": "Dragon Med Helm.png",
     "variants": [
       {
         "id": "dragon-med-helm",
         "name": "Dragon Med Helm",
-        "image": "Dragon Med Helm (Journal).png",
+        "image": "Dragon Med Helm.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null
@@ -90880,12 +90884,12 @@
   {
     "id": "plan-penguin-decorative-coin",
     "name": "PLAN: Penguin Decorative Coin",
-    "image": "PLAN: Penguin Decorative Coin.png",
+    "image": "Plan.png",
     "variants": [
       {
         "id": "plan-penguin-decorative-coin",
         "name": "PLAN: Penguin Decorative Coin",
-        "image": "PLAN: Penguin Decorative Coin.png",
+        "image": "Plan.png",
         "variantName": null,
         "recipe": null,
         "usesRecipe": null

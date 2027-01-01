@@ -60,8 +60,20 @@
     "name": "Furnace"
   },
   {
+    "id": "gilded-holy-sanctifier",
+    "name": "Gilded Holy Sanctifier"
+  },
+  {
     "id": "gilded-sanctifier",
     "name": "Gilded Sanctifier"
+  },
+  {
+    "id": "gilded-sanctifier-of-balance",
+    "name": "Gilded Sanctifier of Balance"
+  },
+  {
+    "id": "gilded-unholy-sanctifier",
+    "name": "Gilded Unholy Sanctifier"
   },
   {
     "id": "goblin-stove",
