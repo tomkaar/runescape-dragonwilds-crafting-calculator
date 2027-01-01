@@ -679,7 +679,7 @@
     "item_name": "Rune Essence",
     "json": {
       "description": "A mysterious porous rock used as a base for powerful runes.",
-      "weight": "0.2'\"`UNIQ--ref-00000008-QINU`\"'",
+      "weight": "0.2'\"`UNIQ--ref-00000007-QINU`\"'",
       "image": "[[File:Rune Essence.png|32px]]",
       "name": "Rune Essence",
       "item_type": "Basic Item",
@@ -2460,9 +2460,10 @@
     "json": {
       "description": "A cloak commemorating a dragon's vengeance.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Bloodblight Cape.png|32px]]",
       "name": "Bloodblight Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Bloodblight Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Bloodblight Cape"
@@ -2491,9 +2492,10 @@
     "json": {
       "description": "A cloak warning against the danger of hubris.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Fractured Cape.png|32px]]",
       "name": "Fractured Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Fractured Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Fractured Cape"
@@ -2540,9 +2542,10 @@
     "json": {
       "description": "A cloak to remember simpler times.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Bramblemead Cape.png|32px]]",
       "name": "Bramblemead Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Bramblemead Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Bramblemead Cape"
@@ -2555,9 +2558,10 @@
     "json": {
       "description": "A cloak depicting ancient monsters and a mage's fury.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Stormtouched Cape.png|32px]]",
       "name": "Stormtouched Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Stormtouched Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Stormtouched Cape"
@@ -3176,9 +3180,10 @@
     "json": {
       "description": "A cloak that makes you shiver, even as it protects against the cold.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Whispering Cape.png|32px]]",
       "name": "Whispering Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Whispering Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Whispering Cape"
@@ -7619,9 +7624,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Attack is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Attack Cape.png|32px]]",
       "name": "Attack Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Attack Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Attack Cape"
@@ -9670,9 +9676,10 @@
     "json": {
       "description": "A cloak depicting the ethereal beauty of Fellhollow.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Fellhollow Cape.png|32px]]",
       "name": "Fellhollow Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Fellhollow Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Fellhollow Cape"
@@ -9798,7 +9805,7 @@
     "item_name": "Pumpkin Spice Infusion",
     "json": {
       "description": "A seasonal treat, popular with some.",
-      "duration": "300 seconds",
+      "duration": "150 seconds",
       "weight": "1.0",
       "image": "[[File:Pumpkin Spice Infusion.png|32px]]",
       "name": "Pumpkin Spice Infusion",
@@ -13152,9 +13159,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Artisan is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Artisan Cape.png|32px]]",
       "name": "Artisan Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Artisan Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Artisan Cape"
@@ -13167,9 +13175,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Construction is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Construction Cape.png|32px]]",
       "name": "Construction Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Construction Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Construction Cape"
@@ -13182,9 +13191,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Cooking is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Cooking Cape.png|32px]]",
       "name": "Cooking Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Cooking Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Cooking Cape"
@@ -13197,9 +13207,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Farming is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Farming Cape.png|32px]]",
       "name": "Farming Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Farming Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Farming Cape"
@@ -13212,9 +13223,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Magic is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Magic Cape.png|32px]]",
       "name": "Magic Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Magic Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Magic Cape"
@@ -13227,9 +13239,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Ranged is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Ranged Cape.png|32px]]",
       "name": "Ranged Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Ranged Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Ranged Cape"
@@ -13242,9 +13255,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Runecrafting is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Runecrafting Cape.png|32px]]",
       "name": "Runecrafting Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Runecrafting Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Runecrafting Cape"
@@ -13257,9 +13271,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Woodcutting is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Woodcutting Cape.png|32px]]",
       "name": "Woodcutting Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Woodcutting Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Woodcutting Cape"
@@ -13354,9 +13369,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Mining is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Mining Cape.png|32px]]",
       "name": "Mining Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Mining Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Mining Cape"
@@ -13663,9 +13679,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Fishing is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Fishing Cape.png|32px]]",
       "name": "Fishing Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Fishing Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Fishing Cape"
@@ -13678,9 +13695,10 @@
     "json": {
       "description": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Prayer Cape.png|32px]]",
       "name": "Prayer Cape",
-      "item_type": "Basic Item"
+      "item_type": "Basic Item",
+      "image_raw": "Prayer Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Prayer Cape"
@@ -14287,9 +14305,10 @@
     "json": {
       "description": "There is no better display of mastery of the Dowdun Reach area.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Dowdun Reach Cape.png|32px]]",
       "name": "Dowdun Reach Cape",
-      "item_type": "Armour"
+      "item_type": "Armour",
+      "image_raw": "Dowdun Reach Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Dowdun Reach Cape"
@@ -17901,10 +17920,11 @@
     "item_name": "Ascension Core",
     "json": {
       "weight": "0.3",
-      "image": "",
+      "image": "[[File:Ascension Core.png|32px]]",
       "name": "Ascension Core",
       "item_type": "Basic Material",
-      "stacklimit": "99"
+      "stacklimit": "99",
+      "image_raw": "Ascension Core.png"
     },
     "item_weight": 0.3,
     "page_name_sub": "Ascension Core"
@@ -20809,9 +20829,10 @@
     "json": {
       "description": "A light desert cape designed to shield against sun and sand. Offers comfort during long journeys across the dunes.",
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Umbral Sands Cape.png|32px]]",
       "name": "Umbral Sands Cape",
-      "item_type": "Armour"
+      "item_type": "Armour",
+      "image_raw": "Umbral Sands Cape.png"
     },
     "item_weight": 0,
     "page_name_sub": "Umbral Sands Cape"
@@ -21859,10 +21880,11 @@
     "item_name": "Mirror Lens",
     "json": {
       "weight": "0.0",
-      "image": "",
+      "image": "[[File:Mirror Lens.png|32px]]",
       "name": "Mirror Lens",
       "item_type": "Quest Item",
-      "stacklimit": "1"
+      "stacklimit": "1",
+      "image_raw": "Mirror Lens.png"
     },
     "item_weight": 0,
     "page_name_sub": "Mirror Lens"
@@ -23669,10 +23691,10 @@
     "json": {
       "description": "An imposing helm forged from legendary dragon metal.",
       "weight": "9.0",
-      "image": "[[File:Dragon Med Helm (Journal).png|32px]]",
+      "image": "[[File:Dragon Med Helm.png|32px]]",
       "name": "Dragon Med Helm",
       "item_type": "Melee Armour",
-      "image_raw": "Dragon Med Helm (Journal).png"
+      "image_raw": "Dragon Med Helm.png"
     },
     "item_weight": 9,
     "page_name_sub": "Dragon Med Helm"
@@ -24555,11 +24577,11 @@
     "json": {
       "description": "Unlocks a new decoration for your home.",
       "weight": "0.0",
-      "image": "[[File:PLAN: Penguin Decorative Coin.png|32px]]",
+      "image": "[[File:Plan.png|32px]]",
       "name": "PLAN: Penguin Decorative Coin",
       "item_type": "Plan",
       "stacklimit": "99",
-      "image_raw": "PLAN: Penguin Decorative Coin.png"
+      "image_raw": "Plan.png"
     },
     "item_weight": 0,
     "page_name_sub": "PLAN: Penguin Decorative Coin"

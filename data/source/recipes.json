@@ -97183,26 +97183,26 @@
       "facility": "Jeweler's Bench",
       "materials": [
         {
-          "quantity": "2",
+          "quantity": "1",
           "name": "Clay Mould",
           "link": "Clay Mould",
-          "qty": "2",
+          "qty": "1",
           "item": "Clay Mould",
           "image": "[[File:Clay Mould.png|30px|link=Clay Mould]]"
         },
         {
-          "quantity": "2",
+          "quantity": "1",
           "name": "Gold Bar",
           "link": "Gold Bar",
-          "qty": "2",
+          "qty": "1",
           "item": "Gold Bar",
           "image": "[[File:Gold Bar.png|30px|link=Gold Bar]]"
         },
         {
-          "quantity": "2",
+          "quantity": "1",
           "name": "Silver Bar",
           "link": "Silver Bar",
-          "qty": "2",
+          "qty": "1",
           "item": "Silver Bar",
           "image": "[[File:Silver Bar.png|30px|link=Silver Bar]]"
         },
@@ -97676,7 +97676,7 @@
   },
   {
     "json": {
-      "facility": "Gilded Sanctifier",
+      "facility": "Gilded Holy Sanctifier",
       "materials": [
         {
           "quantity": "1",
@@ -97701,7 +97701,79 @@
       }
     },
     "uses_facility": [
-      "Gilded Sanctifier"
+      "Gilded Holy Sanctifier"
+    ],
+    "uses_material": [
+      "Elixir"
+    ],
+    "output": [
+      "Holy Elixir"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Gilded Sanctifier of Balance",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Elixir",
+          "link": "Elixir",
+          "qty": "1",
+          "item": "Elixir",
+          "image": "[[File:Elixir.png|30px|link=Elixir]]"
+        }
+      ],
+      "skills": [],
+      "outputs": [
+        "Holy Elixir"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Holy Elixir",
+        "link": "Holy Elixir",
+        "qty": "1",
+        "item": "Holy Elixir",
+        "image": "[[File:Holy Elixir.png|30px|link=Holy Elixir]]"
+      }
+    },
+    "uses_facility": [
+      "Gilded Sanctifier of Balance"
+    ],
+    "uses_material": [
+      "Elixir"
+    ],
+    "output": [
+      "Holy Elixir"
+    ]
+  },
+  {
+    "json": {
+      "facility": "Gilded Unholy Sanctifier",
+      "materials": [
+        {
+          "quantity": "1",
+          "name": "Elixir",
+          "link": "Elixir",
+          "qty": "1",
+          "item": "Elixir",
+          "image": "[[File:Elixir.png|30px|link=Elixir]]"
+        }
+      ],
+      "skills": [],
+      "outputs": [
+        "Holy Elixir"
+      ],
+      "output": {
+        "quantity": "1",
+        "name": "Holy Elixir",
+        "link": "Holy Elixir",
+        "qty": "1",
+        "item": "Holy Elixir",
+        "image": "[[File:Holy Elixir.png|30px|link=Holy Elixir]]"
+      }
+    },
+    "uses_facility": [
+      "Gilded Unholy Sanctifier"
     ],
     "uses_material": [
       "Elixir"
