@@ -12076,11 +12076,11 @@
   {
     "page_name": "Black Metal Scraps",
     "item_stacklimit": 99,
-    "item_description": "Dropped from Black Knights. Can be reforged into black metal at a Blast Furnace.",
+    "item_description": "Dropped from Black Knights. Can be reforged into black metal at a blast furnace.",
     "item_type": "Basic Material",
     "item_name": "Black Metal Scraps",
     "json": {
-      "description": "Dropped from Black Knights. Can be reforged into black metal at a Blast Furnace.",
+      "description": "Dropped from Black Knights. Can be reforged into black metal at a blast furnace.",
       "weight": "0.8",
       "image": "[[File:Black Metal Scraps.png|32px]]",
       "name": "Black Metal Scraps",
